@@ -1,0 +1,1891 @@
+year,province,ceads_sector,nonzero_energy_products,total_energy_tce_10k_tce_if_reported,source
+2022,Shanghai,Total Final Consumption,17,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",8,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Coal Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Petroleum and Naturl Gas Extraction,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Ferrous Metals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Nonferrous Metals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Nonmetal Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Other Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Food Processing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Food Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Beverage Production,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Tobacco Processing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Textile Industry,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Garments and Other Fiber Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,"Leather, Furs, Down and Related Products",7,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,"Timber Processing, Bamboo, Cane, Palm & Straw Products",6,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Furniture Manufacturing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Papermaking and Paper Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Printing and Record Medium Reproduction,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,"Cultural, Educational and Sports Articles",9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Petroleum Processing and Coking,11,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Raw Chemical Materials and Chemical Products,16,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Medical and Pharmaceutical Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Chemical Fiber,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Rubber Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Plastic Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Nonmetal Mineral Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Smelting and Pressing of Ferrous Metals,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Smelting and Pressing of Nonferrous Metals,13,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Metal Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Ordinary Machinery,13,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Equipment for Special Purpose,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Transportation Equipment,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Electric Equipment and Machinery,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Electronic and Telecommunications Equipment,11,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,"Instruments, Meters Cultural and Office Machinery",6,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Other Manufacturing Industry,11,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Scrap and waste,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,"Electric Power, Steam and Hot Water Production and Supply",7,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Gas Production and Supply,11,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Tap Water Production and Supply,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Construction,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,"Transport, Storage, Postal & Telecommunications Services",10,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,"Wholesale, Retail Trade and Catering Service",9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Other,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Urban,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Rural,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Inputs(+) outputs(-),18,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Thermal Power,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Heating Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Coal Washing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Gas Works,2,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Coke Input (-),3,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Briquettes,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Loss,5,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Total Consumption,18,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Non-Energy Use,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanghai,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",8,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Coal Mining and Dressing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Petroleum and Naturl Gas Extraction,1,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Ferrous Metals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Nonferrous Metals Mining and Dressing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Nonmetal Minerals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Other Minerals Mining and Dressing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Food Processing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Food Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Beverage Production,11,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Tobacco Processing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Textile Industry,9,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Garments and Other Fiber Products,4,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,"Leather, Furs, Down and Related Products",1,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,"Timber Processing, Bamboo, Cane, Palm & Straw Products",9,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Furniture Manufacturing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Papermaking and Paper Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Printing and Record Medium Reproduction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,"Cultural, Educational and Sports Articles",2,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Petroleum Processing and Coking,12,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Raw Chemical Materials and Chemical Products,19,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Medical and Pharmaceutical Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Chemical Fiber,3,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Rubber Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Plastic Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Nonmetal Mineral Products,16,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Smelting and Pressing of Ferrous Metals,16,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Smelting and Pressing of Nonferrous Metals,17,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Metal Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Ordinary Machinery,10,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Equipment for Special Purpose,11,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Transportation Equipment,9,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Electric Equipment and Machinery,11,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Electronic and Telecommunications Equipment,5,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,"Instruments, Meters Cultural and Office Machinery",4,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Other Manufacturing Industry,4,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Scrap and waste,6,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,"Electric Power, Steam and Hot Water Production and Supply",9,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Gas Production and Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Tap Water Production and Supply,4,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Construction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,"Transport, Storage, Postal & Telecommunications Services",7,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,"Wholesale, Retail Trade and Catering Service",9,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Other,11,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Urban,9,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Rural,9,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Thermal Power,8,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Heating Supply,10,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Petroleum Refineries,10,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Gas Works,4,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Briquettes,3,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Non-Energy Use,11,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Yunnan,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Total Final Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",6,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Coal Mining and Dressing,10,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Petroleum and Naturl Gas Extraction,6,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Ferrous Metals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Nonferrous Metals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Nonmetal Minerals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Other Minerals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Food Processing,10,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Food Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Beverage Production,6,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Tobacco Processing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Textile Industry,5,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Garments and Other Fiber Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,"Leather, Furs, Down and Related Products",3,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,"Timber Processing, Bamboo, Cane, Palm & Straw Products",6,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Furniture Manufacturing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Papermaking and Paper Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Printing and Record Medium Reproduction,5,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,"Cultural, Educational and Sports Articles",3,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Petroleum Processing and Coking,13,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Raw Chemical Materials and Chemical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Medical and Pharmaceutical Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Chemical Fiber,1,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Rubber Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Plastic Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Nonmetal Mineral Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Smelting and Pressing of Ferrous Metals,16,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Smelting and Pressing of Nonferrous Metals,13,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Metal Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Ordinary Machinery,10,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Equipment for Special Purpose,7,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Transportation Equipment,6,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Electric Equipment and Machinery,5,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Electronic and Telecommunications Equipment,3,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,"Instruments, Meters Cultural and Office Machinery",0,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Other Manufacturing Industry,2,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Scrap and waste,7,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,"Electric Power, Steam and Hot Water Production and Supply",11,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Gas Production and Supply,5,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Tap Water Production and Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Construction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,"Transport, Storage, Postal & Telecommunications Services",12,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,"Wholesale, Retail Trade and Catering Service",9,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Other,8,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Urban,9,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Rural,8,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Thermal Power,12,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Heating Supply,10,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Petroleum Refineries,12,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Gas Works,5,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Coke Input (-),2,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Briquettes,0,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Total Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Non-Energy Use,11,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Inner Mongolia,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Total Final Consumption,13,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",7,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Coal Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Petroleum and Naturl Gas Extraction,1,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Ferrous Metals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Nonferrous Metals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Nonmetal Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Other Minerals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Food Processing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Food Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Beverage Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Tobacco Processing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Textile Industry,6,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Garments and Other Fiber Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,"Leather, Furs, Down and Related Products",6,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,"Timber Processing, Bamboo, Cane, Palm & Straw Products",6,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Furniture Manufacturing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Papermaking and Paper Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Printing and Record Medium Reproduction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,"Cultural, Educational and Sports Articles",9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Petroleum Processing and Coking,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Raw Chemical Materials and Chemical Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Medical and Pharmaceutical Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Chemical Fiber,6,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Rubber Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Plastic Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Nonmetal Mineral Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Smelting and Pressing of Ferrous Metals,7,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Smelting and Pressing of Nonferrous Metals,7,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Metal Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Ordinary Machinery,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Equipment for Special Purpose,10,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Transportation Equipment,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Electric Equipment and Machinery,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Electronic and Telecommunications Equipment,8,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,"Instruments, Meters Cultural and Office Machinery",9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Other Manufacturing Industry,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Scrap and waste,8,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,"Electric Power, Steam and Hot Water Production and Supply",10,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Gas Production and Supply,8,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Tap Water Production and Supply,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Construction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,"Transport, Storage, Postal & Telecommunications Services",9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,"Wholesale, Retail Trade and Catering Service",7,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Other,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Urban,6,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Rural,5,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Inputs(+) outputs(-),13,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Thermal Power,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Heating Supply,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Coal Washing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Coking,0,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Gas Works,3,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Briquettes,0,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Loss,3,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Total Consumption,14,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Non-Energy Use,3,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Beijing,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",5,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Coal Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Petroleum and Naturl Gas Extraction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Ferrous Metals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Nonferrous Metals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Nonmetal Minerals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Other Minerals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Food Processing,10,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Food Production,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Beverage Production,7,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Tobacco Processing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Textile Industry,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Garments and Other Fiber Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,"Leather, Furs, Down and Related Products",2,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,"Timber Processing, Bamboo, Cane, Palm & Straw Products",8,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Furniture Manufacturing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Papermaking and Paper Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Printing and Record Medium Reproduction,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,"Cultural, Educational and Sports Articles",2,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Petroleum Processing and Coking,12,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Raw Chemical Materials and Chemical Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Medical and Pharmaceutical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Chemical Fiber,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Rubber Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Plastic Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Nonmetal Mineral Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Smelting and Pressing of Ferrous Metals,9,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Smelting and Pressing of Nonferrous Metals,10,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Metal Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Ordinary Machinery,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Equipment for Special Purpose,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Transportation Equipment,9,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Electric Equipment and Machinery,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Electronic and Telecommunications Equipment,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,"Instruments, Meters Cultural and Office Machinery",2,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Other Manufacturing Industry,3,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Scrap and waste,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,"Electric Power, Steam and Hot Water Production and Supply",9,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Gas Production and Supply,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Tap Water Production and Supply,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Construction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,"Transport, Storage, Postal & Telecommunications Services",9,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,"Wholesale, Retail Trade and Catering Service",7,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Other,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Urban,7,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Rural,7,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Inputs(+) outputs(-),19,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Thermal Power,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Heating Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Coal Washing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Gas Works,1,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Briquettes,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Loss,2,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Total Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Non-Energy Use,6,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jilin,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",12,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Coal Mining and Dressing,15,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Petroleum and Naturl Gas Extraction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Ferrous Metals Mining and Dressing,11,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Nonferrous Metals Mining and Dressing,11,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Nonmetal Minerals Mining and Dressing,11,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Other Minerals Mining and Dressing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Food Processing,15,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Food Production,13,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Beverage Production,14,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Tobacco Processing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Textile Industry,14,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Garments and Other Fiber Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,"Leather, Furs, Down and Related Products",11,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,"Timber Processing, Bamboo, Cane, Palm & Straw Products",9,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Furniture Manufacturing,10,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Papermaking and Paper Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Printing and Record Medium Reproduction,12,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,"Cultural, Educational and Sports Articles",7,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Petroleum Processing and Coking,13,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Raw Chemical Materials and Chemical Products,17,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Medical and Pharmaceutical Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Chemical Fiber,8,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Rubber Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Plastic Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Nonmetal Mineral Products,18,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Smelting and Pressing of Ferrous Metals,18,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Smelting and Pressing of Nonferrous Metals,15,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Metal Products,16,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Ordinary Machinery,15,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Equipment for Special Purpose,13,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Transportation Equipment,17,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Electric Equipment and Machinery,14,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Electronic and Telecommunications Equipment,11,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,"Instruments, Meters Cultural and Office Machinery",8,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Other Manufacturing Industry,9,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Scrap and waste,8,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,"Electric Power, Steam and Hot Water Production and Supply",14,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Gas Production and Supply,8,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Tap Water Production and Supply,8,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Construction,11,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,"Transport, Storage, Postal & Telecommunications Services",11,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,"Wholesale, Retail Trade and Catering Service",9,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Other,7,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Urban,7,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Rural,9,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Thermal Power,12,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Heating Supply,9,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Petroleum Refineries,10,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Gas Works,1,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Briquettes,3,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Loss,3,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Non-Energy Use,13,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Sichuan,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Total Final Consumption,18,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",6,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Coal Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Petroleum and Naturl Gas Extraction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Ferrous Metals Mining and Dressing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Nonferrous Metals Mining and Dressing,1,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Nonmetal Minerals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Other Minerals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Food Processing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Food Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Beverage Production,6,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Tobacco Processing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Textile Industry,8,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Garments and Other Fiber Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,"Leather, Furs, Down and Related Products",3,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,"Timber Processing, Bamboo, Cane, Palm & Straw Products",7,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Furniture Manufacturing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Papermaking and Paper Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Printing and Record Medium Reproduction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,"Cultural, Educational and Sports Articles",8,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Petroleum Processing and Coking,15,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Raw Chemical Materials and Chemical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Medical and Pharmaceutical Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Chemical Fiber,1,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Rubber Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Plastic Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Nonmetal Mineral Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Smelting and Pressing of Ferrous Metals,14,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Smelting and Pressing of Nonferrous Metals,9,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Metal Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Ordinary Machinery,9,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Equipment for Special Purpose,9,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Transportation Equipment,10,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Electric Equipment and Machinery,9,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Electronic and Telecommunications Equipment,9,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,"Instruments, Meters Cultural and Office Machinery",4,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Other Manufacturing Industry,7,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Scrap and waste,9,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,"Electric Power, Steam and Hot Water Production and Supply",9,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Gas Production and Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Tap Water Production and Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Construction,10,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,"Transport, Storage, Postal & Telecommunications Services",9,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,"Wholesale, Retail Trade and Catering Service",10,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Other,10,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Urban,8,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Rural,7,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Inputs(+) outputs(-),19,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Thermal Power,11,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Heating Supply,8,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Coal Washing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Petroleum Refineries,10,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Gas Works,2,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Briquettes,0,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Loss,2,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Total Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Non-Energy Use,7,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Tianjin,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Total Final Consumption,17,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",4,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Coal Mining and Dressing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Petroleum and Naturl Gas Extraction,6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Ferrous Metals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Nonferrous Metals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Nonmetal Minerals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Other Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Food Processing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Food Production,6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Beverage Production,5,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Tobacco Processing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Textile Industry,5,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Garments and Other Fiber Products,3,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,"Leather, Furs, Down and Related Products",3,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,"Timber Processing, Bamboo, Cane, Palm & Straw Products",4,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Furniture Manufacturing,1,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Papermaking and Paper Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Printing and Record Medium Reproduction,6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,"Cultural, Educational and Sports Articles",1,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Petroleum Processing and Coking,15,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Raw Chemical Materials and Chemical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Medical and Pharmaceutical Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Chemical Fiber,4,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Rubber Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Plastic Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Nonmetal Mineral Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Smelting and Pressing of Ferrous Metals,8,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Smelting and Pressing of Nonferrous Metals,9,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Metal Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Ordinary Machinery,8,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Equipment for Special Purpose,6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Transportation Equipment,3,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Electric Equipment and Machinery,6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Electronic and Telecommunications Equipment,7,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,"Instruments, Meters Cultural and Office Machinery",5,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Other Manufacturing Industry,0,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Scrap and waste,6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,"Electric Power, Steam and Hot Water Production and Supply",11,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Gas Production and Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Tap Water Production and Supply,5,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Construction,6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,"Transport, Storage, Postal & Telecommunications Services",6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,"Wholesale, Retail Trade and Catering Service",7,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Other,6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Urban,6,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Rural,7,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Thermal Power,11,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Heating Supply,10,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Petroleum Refineries,10,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Gas Works,3,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Coke Input (-),2,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Briquettes,0,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Non-Energy Use,10,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Ningxia,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",3,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Coal Mining and Dressing,10,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Petroleum and Naturl Gas Extraction,0,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Ferrous Metals Mining and Dressing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Nonferrous Metals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Nonmetal Minerals Mining and Dressing,11,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Other Minerals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Food Processing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Food Production,15,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Beverage Production,14,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Tobacco Processing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Textile Industry,11,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Garments and Other Fiber Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,"Leather, Furs, Down and Related Products",11,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,"Timber Processing, Bamboo, Cane, Palm & Straw Products",12,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Furniture Manufacturing,11,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Papermaking and Paper Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Printing and Record Medium Reproduction,11,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,"Cultural, Educational and Sports Articles",12,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Petroleum Processing and Coking,13,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Raw Chemical Materials and Chemical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Medical and Pharmaceutical Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Chemical Fiber,7,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Rubber Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Plastic Products,3,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Nonmetal Mineral Products,19,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Smelting and Pressing of Ferrous Metals,17,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Smelting and Pressing of Nonferrous Metals,15,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Metal Products,17,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Ordinary Machinery,14,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Equipment for Special Purpose,14,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Transportation Equipment,12,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Electric Equipment and Machinery,14,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Electronic and Telecommunications Equipment,10,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,"Instruments, Meters Cultural and Office Machinery",9,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Other Manufacturing Industry,9,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Scrap and waste,12,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,"Electric Power, Steam and Hot Water Production and Supply",12,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Gas Production and Supply,9,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Tap Water Production and Supply,8,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Construction,3,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,"Transport, Storage, Postal & Telecommunications Services",8,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,"Wholesale, Retail Trade and Catering Service",5,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Other,4,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Urban,7,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Rural,6,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Thermal Power,11,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Heating Supply,10,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Gas Works,3,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Coke Input (-),0,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Briquettes,2,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Total Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Non-Energy Use,8,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Anhui,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",5,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Coal Mining and Dressing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Petroleum and Naturl Gas Extraction,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Ferrous Metals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Nonferrous Metals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Nonmetal Minerals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Other Minerals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Food Processing,15,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Food Production,13,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Beverage Production,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Tobacco Processing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Textile Industry,16,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Garments and Other Fiber Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,"Leather, Furs, Down and Related Products",9,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,"Timber Processing, Bamboo, Cane, Palm & Straw Products",8,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Furniture Manufacturing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Papermaking and Paper Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Printing and Record Medium Reproduction,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,"Cultural, Educational and Sports Articles",10,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Petroleum Processing and Coking,18,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Raw Chemical Materials and Chemical Products,19,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Medical and Pharmaceutical Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Chemical Fiber,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Rubber Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Plastic Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Nonmetal Mineral Products,17,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Smelting and Pressing of Ferrous Metals,14,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Smelting and Pressing of Nonferrous Metals,16,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Metal Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Ordinary Machinery,17,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Equipment for Special Purpose,13,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Transportation Equipment,16,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Electric Equipment and Machinery,14,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Electronic and Telecommunications Equipment,11,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,"Instruments, Meters Cultural and Office Machinery",8,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Other Manufacturing Industry,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Scrap and waste,6,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,"Electric Power, Steam and Hot Water Production and Supply",17,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Gas Production and Supply,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Tap Water Production and Supply,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Construction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,"Transport, Storage, Postal & Telecommunications Services",9,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,"Wholesale, Retail Trade and Catering Service",7,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Other,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Urban,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Rural,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Thermal Power,15,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Heating Supply,14,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Coking,6,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Gas Works,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Coke Input (-),3,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Briquettes,3,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Non-Energy Use,15,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shandong,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Total Final Consumption,17,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",5,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Coal Mining and Dressing,16,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Petroleum and Naturl Gas Extraction,5,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Ferrous Metals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Nonferrous Metals Mining and Dressing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Nonmetal Minerals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Other Minerals Mining and Dressing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Food Processing,14,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Food Production,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Beverage Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Tobacco Processing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Textile Industry,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Garments and Other Fiber Products,3,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,"Leather, Furs, Down and Related Products",1,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,"Timber Processing, Bamboo, Cane, Palm & Straw Products",2,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Furniture Manufacturing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Papermaking and Paper Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Printing and Record Medium Reproduction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,"Cultural, Educational and Sports Articles",5,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Petroleum Processing and Coking,16,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Raw Chemical Materials and Chemical Products,16,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Medical and Pharmaceutical Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Chemical Fiber,2,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Rubber Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Plastic Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Nonmetal Mineral Products,17,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Smelting and Pressing of Ferrous Metals,16,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Smelting and Pressing of Nonferrous Metals,16,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Metal Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Ordinary Machinery,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Equipment for Special Purpose,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Transportation Equipment,13,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Electric Equipment and Machinery,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Electronic and Telecommunications Equipment,11,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,"Instruments, Meters Cultural and Office Machinery",4,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Other Manufacturing Industry,3,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Scrap and waste,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,"Electric Power, Steam and Hot Water Production and Supply",11,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Gas Production and Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Tap Water Production and Supply,5,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Construction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,"Transport, Storage, Postal & Telecommunications Services",8,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,"Wholesale, Retail Trade and Catering Service",9,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Other,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Urban,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Rural,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Inputs(+) outputs(-),16,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Thermal Power,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Heating Supply,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Petroleum Refineries,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Gas Works,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Briquettes,3,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Total Consumption,18,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Non-Energy Use,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shanxi,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Total Final Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",7,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Coal Mining and Dressing,1,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Petroleum and Naturl Gas Extraction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Ferrous Metals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Nonferrous Metals Mining and Dressing,10,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Nonmetal Minerals Mining and Dressing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Other Minerals Mining and Dressing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Food Processing,16,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Food Production,14,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Beverage Production,13,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Tobacco Processing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Textile Industry,16,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Garments and Other Fiber Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,"Leather, Furs, Down and Related Products",15,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,"Timber Processing, Bamboo, Cane, Palm & Straw Products",12,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Furniture Manufacturing,14,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Papermaking and Paper Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Printing and Record Medium Reproduction,13,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,"Cultural, Educational and Sports Articles",13,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Petroleum Processing and Coking,12,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Raw Chemical Materials and Chemical Products,18,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Medical and Pharmaceutical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Chemical Fiber,10,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Rubber Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Plastic Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Nonmetal Mineral Products,16,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Smelting and Pressing of Ferrous Metals,16,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Smelting and Pressing of Nonferrous Metals,17,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Metal Products,16,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Ordinary Machinery,16,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Equipment for Special Purpose,13,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Transportation Equipment,14,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Electric Equipment and Machinery,15,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Electronic and Telecommunications Equipment,14,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,"Instruments, Meters Cultural and Office Machinery",13,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Other Manufacturing Industry,14,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Scrap and waste,11,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,"Electric Power, Steam and Hot Water Production and Supply",14,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Gas Production and Supply,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Tap Water Production and Supply,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Construction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,"Transport, Storage, Postal & Telecommunications Services",10,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,"Wholesale, Retail Trade and Catering Service",8,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Other,6,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Urban,10,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Rural,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Thermal Power,12,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Heating Supply,12,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Coal Washing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Petroleum Refineries,10,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Gas Works,4,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Briquettes,2,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Loss,11,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Total Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Non-Energy Use,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guangdong,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",3,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Coal Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Petroleum and Naturl Gas Extraction,1,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Ferrous Metals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Nonferrous Metals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Nonmetal Minerals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Other Minerals Mining and Dressing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Food Processing,16,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Food Production,11,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Beverage Production,10,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Tobacco Processing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Textile Industry,12,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Garments and Other Fiber Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,"Leather, Furs, Down and Related Products",6,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,"Timber Processing, Bamboo, Cane, Palm & Straw Products",9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Furniture Manufacturing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Papermaking and Paper Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Printing and Record Medium Reproduction,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,"Cultural, Educational and Sports Articles",4,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Petroleum Processing and Coking,11,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Raw Chemical Materials and Chemical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Medical and Pharmaceutical Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Chemical Fiber,3,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Rubber Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Plastic Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Nonmetal Mineral Products,17,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Smelting and Pressing of Ferrous Metals,13,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Smelting and Pressing of Nonferrous Metals,14,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Metal Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Ordinary Machinery,11,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Equipment for Special Purpose,10,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Transportation Equipment,14,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Electric Equipment and Machinery,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Electronic and Telecommunications Equipment,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,"Instruments, Meters Cultural and Office Machinery",5,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Other Manufacturing Industry,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Scrap and waste,6,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,"Electric Power, Steam and Hot Water Production and Supply",9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Gas Production and Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Tap Water Production and Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Construction,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,"Transport, Storage, Postal & Telecommunications Services",7,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,"Wholesale, Retail Trade and Catering Service",4,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Other,3,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Urban,5,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Rural,4,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Thermal Power,10,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Heating Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Coal Washing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Gas Works,2,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Coke Input (-),0,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Briquettes,2,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Non-Energy Use,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guangxi,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",9,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Coal Mining and Dressing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Petroleum and Naturl Gas Extraction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Ferrous Metals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Nonferrous Metals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Nonmetal Minerals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Other Minerals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Food Processing,10,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Food Production,8,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Beverage Production,6,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Tobacco Processing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Textile Industry,7,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Garments and Other Fiber Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,"Leather, Furs, Down and Related Products",2,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,"Timber Processing, Bamboo, Cane, Palm & Straw Products",7,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Furniture Manufacturing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Papermaking and Paper Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Printing and Record Medium Reproduction,4,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,"Cultural, Educational and Sports Articles",2,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Petroleum Processing and Coking,14,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Raw Chemical Materials and Chemical Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Medical and Pharmaceutical Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Chemical Fiber,6,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Rubber Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Plastic Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Nonmetal Mineral Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Smelting and Pressing of Ferrous Metals,11,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Smelting and Pressing of Nonferrous Metals,9,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Metal Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Ordinary Machinery,6,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Equipment for Special Purpose,6,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Transportation Equipment,6,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Electric Equipment and Machinery,7,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Electronic and Telecommunications Equipment,3,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,"Instruments, Meters Cultural and Office Machinery",2,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Other Manufacturing Industry,3,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Scrap and waste,4,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,"Electric Power, Steam and Hot Water Production and Supply",9,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Gas Production and Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Tap Water Production and Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Construction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,"Transport, Storage, Postal & Telecommunications Services",9,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,"Wholesale, Retail Trade and Catering Service",8,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Other,8,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Urban,8,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Rural,7,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Thermal Power,10,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Heating Supply,11,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Petroleum Refineries,10,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Gas Works,5,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Coke Input (-),2,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Briquettes,3,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Total Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Non-Energy Use,12,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Xinjiang,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",5,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Coal Mining and Dressing,11,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Petroleum and Naturl Gas Extraction,10,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Ferrous Metals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Nonferrous Metals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Nonmetal Minerals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Other Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Food Processing,15,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Food Production,12,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Beverage Production,11,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Tobacco Processing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Textile Industry,15,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Garments and Other Fiber Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,"Leather, Furs, Down and Related Products",13,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,"Timber Processing, Bamboo, Cane, Palm & Straw Products",12,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Furniture Manufacturing,11,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Papermaking and Paper Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Printing and Record Medium Reproduction,10,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,"Cultural, Educational and Sports Articles",11,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Petroleum Processing and Coking,15,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Raw Chemical Materials and Chemical Products,19,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Medical and Pharmaceutical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Chemical Fiber,13,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Rubber Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Plastic Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Nonmetal Mineral Products,19,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Smelting and Pressing of Ferrous Metals,16,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Smelting and Pressing of Nonferrous Metals,15,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Metal Products,16,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Ordinary Machinery,18,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Equipment for Special Purpose,17,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Transportation Equipment,16,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Electric Equipment and Machinery,16,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Electronic and Telecommunications Equipment,14,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,"Instruments, Meters Cultural and Office Machinery",13,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Other Manufacturing Industry,13,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Scrap and waste,10,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,"Electric Power, Steam and Hot Water Production and Supply",16,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Gas Production and Supply,12,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Tap Water Production and Supply,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Construction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,"Transport, Storage, Postal & Telecommunications Services",9,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,"Wholesale, Retail Trade and Catering Service",3,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Other,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Urban,6,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Rural,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Thermal Power,10,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Heating Supply,10,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Coal Washing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Gas Works,3,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Briquettes,3,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Loss,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Total Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Non-Energy Use,10,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangsu,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",4,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Coal Mining and Dressing,13,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Petroleum and Naturl Gas Extraction,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Ferrous Metals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Nonferrous Metals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Nonmetal Minerals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Other Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Food Processing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Food Production,11,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Beverage Production,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Tobacco Processing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Textile Industry,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Garments and Other Fiber Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,"Leather, Furs, Down and Related Products",7,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,"Timber Processing, Bamboo, Cane, Palm & Straw Products",5,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Furniture Manufacturing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Papermaking and Paper Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Printing and Record Medium Reproduction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,"Cultural, Educational and Sports Articles",8,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Petroleum Processing and Coking,13,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Raw Chemical Materials and Chemical Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Medical and Pharmaceutical Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Chemical Fiber,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Rubber Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Plastic Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Nonmetal Mineral Products,17,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Smelting and Pressing of Ferrous Metals,15,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Smelting and Pressing of Nonferrous Metals,17,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Metal Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Ordinary Machinery,13,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Equipment for Special Purpose,13,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Transportation Equipment,9,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Electric Equipment and Machinery,9,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Electronic and Telecommunications Equipment,12,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,"Instruments, Meters Cultural and Office Machinery",6,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Other Manufacturing Industry,6,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Scrap and waste,9,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,"Electric Power, Steam and Hot Water Production and Supply",11,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Gas Production and Supply,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Tap Water Production and Supply,4,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Construction,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,"Transport, Storage, Postal & Telecommunications Services",8,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,"Wholesale, Retail Trade and Catering Service",6,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Other,6,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Urban,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Rural,8,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Thermal Power,11,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Heating Supply,10,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Coal Washing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Gas Works,3,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Coke Input (-),0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Briquettes,3,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Total Consumption,18,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Non-Energy Use,5,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Jiangxi,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",3,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Coal Mining and Dressing,15,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Petroleum and Naturl Gas Extraction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Ferrous Metals Mining and Dressing,11,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Nonferrous Metals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Nonmetal Minerals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Other Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Food Processing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Food Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Beverage Production,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Tobacco Processing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Textile Industry,17,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Garments and Other Fiber Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,"Leather, Furs, Down and Related Products",9,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,"Timber Processing, Bamboo, Cane, Palm & Straw Products",8,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Furniture Manufacturing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Papermaking and Paper Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Printing and Record Medium Reproduction,11,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,"Cultural, Educational and Sports Articles",7,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Petroleum Processing and Coking,17,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Raw Chemical Materials and Chemical Products,18,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Medical and Pharmaceutical Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Chemical Fiber,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Rubber Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Plastic Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Nonmetal Mineral Products,18,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Smelting and Pressing of Ferrous Metals,17,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Smelting and Pressing of Nonferrous Metals,15,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Metal Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Ordinary Machinery,17,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Equipment for Special Purpose,13,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Transportation Equipment,15,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Electric Equipment and Machinery,13,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Electronic and Telecommunications Equipment,13,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,"Instruments, Meters Cultural and Office Machinery",8,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Other Manufacturing Industry,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Scrap and waste,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,"Electric Power, Steam and Hot Water Production and Supply",12,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Gas Production and Supply,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Tap Water Production and Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Construction,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,"Transport, Storage, Postal & Telecommunications Services",7,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,"Wholesale, Retail Trade and Catering Service",7,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Other,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Urban,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Rural,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Thermal Power,13,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Heating Supply,13,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Coking,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Gas Works,2,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Coke Input (-),3,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Briquettes,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Non-Energy Use,10,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hebei,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Total Final Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",6,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Coal Mining and Dressing,15,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Petroleum and Naturl Gas Extraction,10,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Ferrous Metals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Nonferrous Metals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Nonmetal Minerals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Other Minerals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Food Processing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Food Production,10,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Beverage Production,10,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Tobacco Processing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Textile Industry,13,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Garments and Other Fiber Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,"Leather, Furs, Down and Related Products",7,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,"Timber Processing, Bamboo, Cane, Palm & Straw Products",9,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Furniture Manufacturing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Papermaking and Paper Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Printing and Record Medium Reproduction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,"Cultural, Educational and Sports Articles",2,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Petroleum Processing and Coking,16,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Raw Chemical Materials and Chemical Products,17,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Medical and Pharmaceutical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Chemical Fiber,9,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Rubber Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Plastic Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Nonmetal Mineral Products,17,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Smelting and Pressing of Ferrous Metals,15,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Smelting and Pressing of Nonferrous Metals,15,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Metal Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Ordinary Machinery,11,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Equipment for Special Purpose,12,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Transportation Equipment,10,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Electric Equipment and Machinery,11,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Electronic and Telecommunications Equipment,10,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,"Instruments, Meters Cultural and Office Machinery",8,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Other Manufacturing Industry,8,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Scrap and waste,6,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,"Electric Power, Steam and Hot Water Production and Supply",13,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Gas Production and Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Tap Water Production and Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Construction,10,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,"Transport, Storage, Postal & Telecommunications Services",10,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,"Wholesale, Retail Trade and Catering Service",8,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Other,9,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Urban,10,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Rural,9,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Thermal Power,13,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Heating Supply,11,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Petroleum Refineries,11,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Gas Works,6,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Coke Input (-),3,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Briquettes,2,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Non-Energy Use,11,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Henan,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Total Final Consumption,18,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",3,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Coal Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Petroleum and Naturl Gas Extraction,0,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Ferrous Metals Mining and Dressing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Nonferrous Metals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Nonmetal Minerals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Other Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Food Processing,14,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Food Production,14,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Beverage Production,11,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Tobacco Processing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Textile Industry,14,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Garments and Other Fiber Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,"Leather, Furs, Down and Related Products",11,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,"Timber Processing, Bamboo, Cane, Palm & Straw Products",12,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Furniture Manufacturing,13,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Papermaking and Paper Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Printing and Record Medium Reproduction,13,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,"Cultural, Educational and Sports Articles",14,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Petroleum Processing and Coking,12,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Raw Chemical Materials and Chemical Products,17,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Medical and Pharmaceutical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Chemical Fiber,13,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Rubber Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Plastic Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Nonmetal Mineral Products,16,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Smelting and Pressing of Ferrous Metals,16,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Smelting and Pressing of Nonferrous Metals,14,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Metal Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Ordinary Machinery,15,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Equipment for Special Purpose,17,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Transportation Equipment,16,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Electric Equipment and Machinery,16,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Electronic and Telecommunications Equipment,15,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,"Instruments, Meters Cultural and Office Machinery",14,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Other Manufacturing Industry,15,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Scrap and waste,10,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,"Electric Power, Steam and Hot Water Production and Supply",11,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Gas Production and Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Tap Water Production and Supply,4,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Construction,4,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,"Transport, Storage, Postal & Telecommunications Services",8,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,"Wholesale, Retail Trade and Catering Service",9,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Other,7,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Urban,7,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Rural,7,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Thermal Power,11,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Heating Supply,9,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Coal Washing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Gas Works,6,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Coke Input (-),0,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Briquettes,2,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Loss,2,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Non-Energy Use,10,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Zhejiang,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Total Final Consumption,14,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",3,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Coal Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Petroleum and Naturl Gas Extraction,2,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Ferrous Metals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Nonferrous Metals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Nonmetal Minerals Mining and Dressing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Other Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Food Processing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Food Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Beverage Production,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Tobacco Processing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Textile Industry,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Garments and Other Fiber Products,3,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,"Leather, Furs, Down and Related Products",1,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,"Timber Processing, Bamboo, Cane, Palm & Straw Products",5,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Furniture Manufacturing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Papermaking and Paper Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Printing and Record Medium Reproduction,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,"Cultural, Educational and Sports Articles",0,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Petroleum Processing and Coking,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Raw Chemical Materials and Chemical Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Medical and Pharmaceutical Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Chemical Fiber,2,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Rubber Products,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Plastic Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Nonmetal Mineral Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Smelting and Pressing of Ferrous Metals,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Smelting and Pressing of Nonferrous Metals,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Metal Products,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Ordinary Machinery,5,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Equipment for Special Purpose,3,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Transportation Equipment,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Electric Equipment and Machinery,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Electronic and Telecommunications Equipment,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,"Instruments, Meters Cultural and Office Machinery",1,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Other Manufacturing Industry,2,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Scrap and waste,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,"Electric Power, Steam and Hot Water Production and Supply",6,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Gas Production and Supply,3,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Tap Water Production and Supply,3,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Construction,3,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,"Transport, Storage, Postal & Telecommunications Services",6,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,"Wholesale, Retail Trade and Catering Service",5,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Other,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Urban,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Rural,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Inputs(+) outputs(-),13,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Thermal Power,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Heating Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Coal Washing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Coking,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Gas Works,1,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Briquettes,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Total Consumption,14,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Non-Energy Use,3,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hainan,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Total Final Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",4,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Coal Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Petroleum and Naturl Gas Extraction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Ferrous Metals Mining and Dressing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Nonferrous Metals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Nonmetal Minerals Mining and Dressing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Other Minerals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Food Processing,15,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Food Production,13,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Beverage Production,14,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Tobacco Processing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Textile Industry,16,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Garments and Other Fiber Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,"Leather, Furs, Down and Related Products",3,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,"Timber Processing, Bamboo, Cane, Palm & Straw Products",11,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Furniture Manufacturing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Papermaking and Paper Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Printing and Record Medium Reproduction,11,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,"Cultural, Educational and Sports Articles",6,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Petroleum Processing and Coking,16,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Raw Chemical Materials and Chemical Products,17,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Medical and Pharmaceutical Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Chemical Fiber,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Rubber Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Plastic Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Nonmetal Mineral Products,18,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Smelting and Pressing of Ferrous Metals,18,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Smelting and Pressing of Nonferrous Metals,15,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Metal Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Ordinary Machinery,17,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Equipment for Special Purpose,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Transportation Equipment,15,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Electric Equipment and Machinery,15,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Electronic and Telecommunications Equipment,11,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,"Instruments, Meters Cultural and Office Machinery",6,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Other Manufacturing Industry,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Scrap and waste,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,"Electric Power, Steam and Hot Water Production and Supply",15,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Gas Production and Supply,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Tap Water Production and Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Construction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,"Transport, Storage, Postal & Telecommunications Services",9,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,"Wholesale, Retail Trade and Catering Service",7,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Other,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Urban,10,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Rural,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Thermal Power,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Heating Supply,10,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Coal Washing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Petroleum Refineries,10,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Gas Works,2,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Coke Input (-),2,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Briquettes,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Total Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Non-Energy Use,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hubei,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Coal Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Petroleum and Naturl Gas Extraction,1,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Ferrous Metals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Nonferrous Metals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Nonmetal Minerals Mining and Dressing,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Other Minerals Mining and Dressing,1,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Food Processing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Food Production,11,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Beverage Production,13,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Tobacco Processing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Textile Industry,11,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Garments and Other Fiber Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,"Leather, Furs, Down and Related Products",10,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,"Timber Processing, Bamboo, Cane, Palm & Straw Products",10,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Furniture Manufacturing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Papermaking and Paper Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Printing and Record Medium Reproduction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,"Cultural, Educational and Sports Articles",9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Petroleum Processing and Coking,14,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Raw Chemical Materials and Chemical Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Medical and Pharmaceutical Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Chemical Fiber,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Rubber Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Plastic Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Nonmetal Mineral Products,18,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Smelting and Pressing of Ferrous Metals,13,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Smelting and Pressing of Nonferrous Metals,15,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Metal Products,16,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Ordinary Machinery,13,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Equipment for Special Purpose,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Transportation Equipment,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Electric Equipment and Machinery,11,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Electronic and Telecommunications Equipment,10,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,"Instruments, Meters Cultural and Office Machinery",8,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Other Manufacturing Industry,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Scrap and waste,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,"Electric Power, Steam and Hot Water Production and Supply",12,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Gas Production and Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Tap Water Production and Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Construction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,"Transport, Storage, Postal & Telecommunications Services",10,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,"Wholesale, Retail Trade and Catering Service",11,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Other,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Urban,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Rural,8,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Thermal Power,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Heating Supply,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Gas Works,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Coke Input (-),0,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Briquettes,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Non-Energy Use,12,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Hunan,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",5,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Coal Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Petroleum and Naturl Gas Extraction,7,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Ferrous Metals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Nonferrous Metals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Nonmetal Minerals Mining and Dressing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Other Minerals Mining and Dressing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Food Processing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Food Production,5,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Beverage Production,5,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Tobacco Processing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Textile Industry,4,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Garments and Other Fiber Products,2,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,"Leather, Furs, Down and Related Products",2,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,"Timber Processing, Bamboo, Cane, Palm & Straw Products",2,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Furniture Manufacturing,1,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Papermaking and Paper Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Printing and Record Medium Reproduction,4,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,"Cultural, Educational and Sports Articles",1,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Petroleum Processing and Coking,12,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Raw Chemical Materials and Chemical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Medical and Pharmaceutical Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Chemical Fiber,3,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Rubber Products,4,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Plastic Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Nonmetal Mineral Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Smelting and Pressing of Ferrous Metals,12,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Smelting and Pressing of Nonferrous Metals,13,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Metal Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Ordinary Machinery,8,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Equipment for Special Purpose,7,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Transportation Equipment,3,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Electric Equipment and Machinery,5,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Electronic and Telecommunications Equipment,3,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,"Instruments, Meters Cultural and Office Machinery",1,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Other Manufacturing Industry,2,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Scrap and waste,6,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,"Electric Power, Steam and Hot Water Production and Supply",10,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Gas Production and Supply,4,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Tap Water Production and Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Construction,6,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,"Transport, Storage, Postal & Telecommunications Services",7,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,"Wholesale, Retail Trade and Catering Service",7,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Other,6,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Urban,9,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Rural,6,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Thermal Power,10,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Heating Supply,10,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Petroleum Refineries,10,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Gas Works,4,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Briquettes,3,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Total Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Non-Energy Use,11,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Gansu,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",8,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Coal Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Petroleum and Naturl Gas Extraction,0,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Ferrous Metals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Nonferrous Metals Mining and Dressing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Nonmetal Minerals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Other Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Food Processing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Food Production,11,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Beverage Production,10,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Tobacco Processing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Textile Industry,12,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Garments and Other Fiber Products,12,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,"Leather, Furs, Down and Related Products",9,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,"Timber Processing, Bamboo, Cane, Palm & Straw Products",9,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Furniture Manufacturing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Papermaking and Paper Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Printing and Record Medium Reproduction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,"Cultural, Educational and Sports Articles",11,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Petroleum Processing and Coking,12,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Raw Chemical Materials and Chemical Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Medical and Pharmaceutical Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Chemical Fiber,8,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Rubber Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Plastic Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Nonmetal Mineral Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Smelting and Pressing of Ferrous Metals,14,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Smelting and Pressing of Nonferrous Metals,11,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Metal Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Ordinary Machinery,12,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Equipment for Special Purpose,8,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Transportation Equipment,9,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Electric Equipment and Machinery,12,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Electronic and Telecommunications Equipment,10,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,"Instruments, Meters Cultural and Office Machinery",10,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Other Manufacturing Industry,9,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Scrap and waste,6,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,"Electric Power, Steam and Hot Water Production and Supply",8,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Gas Production and Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Tap Water Production and Supply,3,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Construction,7,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,"Transport, Storage, Postal & Telecommunications Services",9,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,"Wholesale, Retail Trade and Catering Service",6,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Other,6,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Urban,6,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Rural,6,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Inputs(+) outputs(-),19,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Thermal Power,11,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Heating Supply,11,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Coal Washing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Petroleum Refineries,9,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Gas Works,3,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Coke Input (-),0,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Briquettes,2,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Total Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Non-Energy Use,9,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Fujian,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Total Final Consumption,17,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",6,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Coal Mining and Dressing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Petroleum and Naturl Gas Extraction,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Ferrous Metals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Nonferrous Metals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Nonmetal Minerals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Other Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Food Processing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Food Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Beverage Production,6,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Tobacco Processing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Textile Industry,6,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Garments and Other Fiber Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,"Leather, Furs, Down and Related Products",4,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,"Timber Processing, Bamboo, Cane, Palm & Straw Products",5,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Furniture Manufacturing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Papermaking and Paper Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Printing and Record Medium Reproduction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,"Cultural, Educational and Sports Articles",4,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Petroleum Processing and Coking,8,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Raw Chemical Materials and Chemical Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Medical and Pharmaceutical Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Chemical Fiber,3,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Rubber Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Plastic Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Nonmetal Mineral Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Smelting and Pressing of Ferrous Metals,14,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Smelting and Pressing of Nonferrous Metals,12,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Metal Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Ordinary Machinery,10,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Equipment for Special Purpose,8,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Transportation Equipment,12,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Electric Equipment and Machinery,10,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Electronic and Telecommunications Equipment,8,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,"Instruments, Meters Cultural and Office Machinery",6,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Other Manufacturing Industry,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Scrap and waste,4,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,"Electric Power, Steam and Hot Water Production and Supply",9,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Gas Production and Supply,9,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Tap Water Production and Supply,5,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Construction,5,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,"Transport, Storage, Postal & Telecommunications Services",5,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,"Wholesale, Retail Trade and Catering Service",6,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Other,6,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Urban,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Rural,7,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Inputs(+) outputs(-),13,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Thermal Power,10,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Heating Supply,2,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Petroleum Refineries,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Gas Works,3,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Briquettes,2,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Total Consumption,18,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Non-Energy Use,8,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Guizhou,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",5,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Coal Mining and Dressing,12,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Petroleum and Naturl Gas Extraction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Ferrous Metals Mining and Dressing,10,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Nonferrous Metals Mining and Dressing,11,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Nonmetal Minerals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Other Minerals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Food Processing,15,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Food Production,12,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Beverage Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Tobacco Processing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Textile Industry,12,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Garments and Other Fiber Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,"Leather, Furs, Down and Related Products",6,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,"Timber Processing, Bamboo, Cane, Palm & Straw Products",10,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Furniture Manufacturing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Papermaking and Paper Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Printing and Record Medium Reproduction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,"Cultural, Educational and Sports Articles",8,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Petroleum Processing and Coking,15,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Raw Chemical Materials and Chemical Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Medical and Pharmaceutical Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Chemical Fiber,7,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Rubber Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Plastic Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Nonmetal Mineral Products,19,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Smelting and Pressing of Ferrous Metals,15,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Smelting and Pressing of Nonferrous Metals,12,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Metal Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Ordinary Machinery,17,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Equipment for Special Purpose,15,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Transportation Equipment,15,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Electric Equipment and Machinery,14,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Electronic and Telecommunications Equipment,9,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,"Instruments, Meters Cultural and Office Machinery",9,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Other Manufacturing Industry,12,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Scrap and waste,8,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,"Electric Power, Steam and Hot Water Production and Supply",13,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Gas Production and Supply,8,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Tap Water Production and Supply,8,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Construction,8,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,"Transport, Storage, Postal & Telecommunications Services",12,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,"Wholesale, Retail Trade and Catering Service",7,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Other,7,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Urban,11,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Rural,11,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Thermal Power,11,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Heating Supply,13,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Coal Washing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Petroleum Refineries,10,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Gas Works,4,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Briquettes,3,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Non-Energy Use,12,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Liaoning,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Total Final Consumption,17,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",6,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Coal Mining and Dressing,11,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Petroleum and Naturl Gas Extraction,4,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Ferrous Metals Mining and Dressing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Nonferrous Metals Mining and Dressing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Nonmetal Minerals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Other Minerals Mining and Dressing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Food Processing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Food Production,10,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Beverage Production,6,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Tobacco Processing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Textile Industry,7,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Garments and Other Fiber Products,4,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,"Leather, Furs, Down and Related Products",5,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,"Timber Processing, Bamboo, Cane, Palm & Straw Products",6,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Furniture Manufacturing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Papermaking and Paper Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Printing and Record Medium Reproduction,5,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,"Cultural, Educational and Sports Articles",4,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Petroleum Processing and Coking,8,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Raw Chemical Materials and Chemical Products,16,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Medical and Pharmaceutical Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Chemical Fiber,5,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Rubber Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Plastic Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Nonmetal Mineral Products,17,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Smelting and Pressing of Ferrous Metals,10,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Smelting and Pressing of Nonferrous Metals,14,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Metal Products,11,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Ordinary Machinery,13,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Equipment for Special Purpose,8,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Transportation Equipment,15,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Electric Equipment and Machinery,8,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Electronic and Telecommunications Equipment,6,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,"Instruments, Meters Cultural and Office Machinery",7,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Other Manufacturing Industry,4,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Scrap and waste,5,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,"Electric Power, Steam and Hot Water Production and Supply",10,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Gas Production and Supply,4,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Tap Water Production and Supply,4,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Construction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,"Transport, Storage, Postal & Telecommunications Services",8,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,"Wholesale, Retail Trade and Catering Service",7,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Other,6,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Urban,6,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Rural,6,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Inputs(+) outputs(-),13,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Thermal Power,9,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Heating Supply,5,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Coal Washing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Petroleum Refineries,0,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Gas Works,2,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Coke Input (-),1,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Briquettes,0,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Loss,2,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Total Consumption,17,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Non-Energy Use,7,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Chongqing,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Total Final Consumption,18,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",5,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Coal Mining and Dressing,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Petroleum and Naturl Gas Extraction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Ferrous Metals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Nonferrous Metals Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Nonmetal Minerals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Other Minerals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Food Processing,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Food Production,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Beverage Production,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Tobacco Processing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Textile Industry,6,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Garments and Other Fiber Products,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,"Leather, Furs, Down and Related Products",4,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,"Timber Processing, Bamboo, Cane, Palm & Straw Products",6,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Furniture Manufacturing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Papermaking and Paper Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Printing and Record Medium Reproduction,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,"Cultural, Educational and Sports Articles",5,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Petroleum Processing and Coking,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Raw Chemical Materials and Chemical Products,15,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Medical and Pharmaceutical Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Chemical Fiber,2,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Rubber Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Plastic Products,6,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Nonmetal Mineral Products,14,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Smelting and Pressing of Ferrous Metals,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Smelting and Pressing of Nonferrous Metals,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Metal Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Ordinary Machinery,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Equipment for Special Purpose,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Transportation Equipment,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Electric Equipment and Machinery,9,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Electronic and Telecommunications Equipment,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,"Instruments, Meters Cultural and Office Machinery",6,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Other Manufacturing Industry,5,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Scrap and waste,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,"Electric Power, Steam and Hot Water Production and Supply",11,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Gas Production and Supply,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Tap Water Production and Supply,5,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Construction,11,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,"Transport, Storage, Postal & Telecommunications Services",10,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,"Wholesale, Retail Trade and Catering Service",11,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Other,11,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Urban,8,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Rural,7,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Thermal Power,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Heating Supply,10,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Petroleum Refineries,12,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Gas Works,3,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Coke Input (-),3,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Briquettes,3,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Non-Energy Use,11,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Shaanxi,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Total Final Consumption,18,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",5,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Coal Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Petroleum and Naturl Gas Extraction,7,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Ferrous Metals Mining and Dressing,6,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Nonferrous Metals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Nonmetal Minerals Mining and Dressing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Other Minerals Mining and Dressing,3,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Food Processing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Food Production,7,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Beverage Production,7,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Tobacco Processing,2,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Textile Industry,3,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Garments and Other Fiber Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,"Leather, Furs, Down and Related Products",2,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,"Timber Processing, Bamboo, Cane, Palm & Straw Products",2,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Furniture Manufacturing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Papermaking and Paper Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Printing and Record Medium Reproduction,5,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,"Cultural, Educational and Sports Articles",3,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Petroleum Processing and Coking,6,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Raw Chemical Materials and Chemical Products,13,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Medical and Pharmaceutical Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Chemical Fiber,4,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Rubber Products,2,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Plastic Products,4,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Nonmetal Mineral Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Smelting and Pressing of Ferrous Metals,11,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Smelting and Pressing of Nonferrous Metals,13,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Metal Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Ordinary Machinery,9,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Equipment for Special Purpose,7,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Transportation Equipment,4,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Electric Equipment and Machinery,5,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Electronic and Telecommunications Equipment,2,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,"Instruments, Meters Cultural and Office Machinery",4,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Other Manufacturing Industry,4,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Scrap and waste,2,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,"Electric Power, Steam and Hot Water Production and Supply",9,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Gas Production and Supply,3,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Tap Water Production and Supply,6,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Construction,7,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,"Transport, Storage, Postal & Telecommunications Services",7,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,"Wholesale, Retail Trade and Catering Service",7,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Other,7,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Urban,7,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Rural,6,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Inputs(+) outputs(-),18,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Thermal Power,6,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Heating Supply,5,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Coal Washing,0,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Coking,5,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Petroleum Refineries,8,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Gas Works,0,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Coke Input (-),0,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Briquettes,0,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Loss,2,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Total Consumption,18,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Non-Energy Use,8,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Qinghai,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Total Final Consumption,19,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy",4,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Coal Mining and Dressing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Petroleum and Naturl Gas Extraction,6,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Ferrous Metals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Nonferrous Metals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Nonmetal Minerals Mining and Dressing,5,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Other Minerals Mining and Dressing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Logging and Transport of Wood and Bamboo,0,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Food Processing,8,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Food Production,8,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Beverage Production,8,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Tobacco Processing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Textile Industry,4,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Garments and Other Fiber Products,4,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,"Leather, Furs, Down and Related Products",3,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,"Timber Processing, Bamboo, Cane, Palm & Straw Products",5,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Furniture Manufacturing,7,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Papermaking and Paper Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Printing and Record Medium Reproduction,7,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,"Cultural, Educational and Sports Articles",6,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Petroleum Processing and Coking,15,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Raw Chemical Materials and Chemical Products,10,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Medical and Pharmaceutical Products,8,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Chemical Fiber,3,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Rubber Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Plastic Products,5,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Nonmetal Mineral Products,9,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Smelting and Pressing of Ferrous Metals,10,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Smelting and Pressing of Nonferrous Metals,8,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Metal Products,7,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Ordinary Machinery,9,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Equipment for Special Purpose,9,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Transportation Equipment,8,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Electric Equipment and Machinery,7,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Electronic and Telecommunications Equipment,6,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,"Instruments, Meters Cultural and Office Machinery",7,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Other Manufacturing Industry,6,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Scrap and waste,4,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,"Electric Power, Steam and Hot Water Production and Supply",9,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Gas Production and Supply,7,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Tap Water Production and Supply,5,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Construction,4,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,"Transport, Storage, Postal & Telecommunications Services",7,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,"Wholesale, Retail Trade and Catering Service",6,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Other,6,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Urban,6,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Rural,5,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Inputs(+) outputs(-),20,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Thermal Power,12,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Heating Supply,10,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Coal Washing,4,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Coking,4,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Petroleum Refineries,10,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Gas Works,4,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Coke Input (-),2,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Briquettes,2,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Loss,1,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,% Loss,0,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Total Consumption,20,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Non-Energy Use,12,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,China Airplanes&ships Refueling in Abroad,0,0.0,CEADs 2022 provincial energy inventory
+2022,Heilongjiang,Foreign Airplanes&ships Refueling in China,0,0.0,CEADs 2022 provincial energy inventory

@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.log
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+
+# Large local-only data and manuscript working products
+data/raw/
+raw/
+*.docx
+*.pptx
+*.ppt
+*.opju
+*.zip
+*.7z
+*.rar
+
+# Avoid accidentally adding large regenerated intermediates
+hourly_energy_profiles_optimistic_proxy_*.csv
+*_full_matrix.csv
+*_full_allocations.csv
+*_monte_carlo_draws.csv

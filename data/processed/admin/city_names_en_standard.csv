@@ -1,0 +1,371 @@
+city_id,city_name_en,standard_source,note
+110000,Beijing,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+120000,Tianjin,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+130100,Shijiazhuang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+130200,Tangshan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+130300,Qinhuangdao,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+130400,Handan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+130500,Xingtai,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+130600,Baoding,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+130700,Zhangjiakou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+130800,Chengde,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+130900,Cangzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+131000,Langfang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+131100,Hengshui,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+140100,Taiyuan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+140200,Datong,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+140300,Yangquan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+140400,Changzhi,curated_common_english_name,standardized for manuscript figures and public interactive map
+140500,Jincheng,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+140600,Shuozhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+140700,Jinzhong,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+140800,Yuncheng,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+140900,Xinzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+141000,Linfen,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+141100,Lvliang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+150100,Hohhot,curated_common_english_name,standardized for manuscript figures and public interactive map
+150200,Baotou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+150300,Wuhai,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+150400,Chifeng,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+150500,Tongliao,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+150600,Ordos,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+150700,Hulunbuir,curated_common_english_name,standardized for manuscript figures and public interactive map
+150800,Bayannur,curated_common_english_name,standardized for manuscript figures and public interactive map
+150900,Ulanqab,curated_common_english_name,standardized for manuscript figures and public interactive map
+152200,Hinggan League,curated_common_english_name,standardized for manuscript figures and public interactive map
+152500,Xilingol League,curated_common_english_name,standardized for manuscript figures and public interactive map
+152900,Alxa League,curated_common_english_name,standardized for manuscript figures and public interactive map
+210100,Shenyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+210200,Dalian,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+210300,Anshan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+210400,Fushun,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+210500,Benxi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+210600,Dandong,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+210700,Jinzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+210800,Yingkou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+210900,Fuxin,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+211000,Liaoyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+211100,Panjin,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+211200,Tieling,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+211300,Chaoyang,curated_common_english_name,standardized for manuscript figures and public interactive map
+211400,Huludao,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+220100,Changchun,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+220200,Jilin,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+220300,Siping,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+220400,Liaoyuan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+220500,Tonghua,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+220600,Baishan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+220700,Songyuan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+220800,Baicheng,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+222400,Yanbianchaoxianzu,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+230100,Harbin,curated_common_english_name,standardized for manuscript figures and public interactive map
+230200,Qiqihar,curated_common_english_name,standardized for manuscript figures and public interactive map
+230300,Jixi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+230400,Hegang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+230500,Shuangyashan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+230600,Daqing,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+230700,Yichun,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+230800,Jiamusi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+230900,Qitaihe,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+231000,Mudanjiang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+231100,Heihe,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+231200,Suihua,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+232700,Daxing'anling,curated_common_english_name,standardized for manuscript figures and public interactive map
+310000,Shanghai,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+320100,Nanjing,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+320200,Wuxi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+320300,Xuzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+320400,Changzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+320500,Suzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+320600,Nantong,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+320700,Lianyungang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+320800,Huai'an,curated_common_english_name,standardized for manuscript figures and public interactive map
+320900,Yancheng,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+321000,Yangzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+321100,Zhenjiang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+321200,Taizhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+321300,Suqian,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+330100,Hangzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+330200,Ningbo,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+330300,Wenzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+330400,Jiaxing,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+330500,Huzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+330600,Shaoxing,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+330700,Jinhua,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+330800,Quzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+330900,Zhoushan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+331000,Taizhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+331100,Lishui,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+340100,Hefei,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+340200,Wuhu,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+340300,Bengbu,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+340400,Huainan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+340500,Ma'anshan,curated_common_english_name,standardized for manuscript figures and public interactive map
+340600,Huaibei,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+340700,Tongling,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+340800,Anqing,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+341000,Huangshan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+341100,Chuzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+341200,Fuyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+341300,Suzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+341500,Lu'an,curated_common_english_name,standardized for manuscript figures and public interactive map
+341600,Bozhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+341700,Chizhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+341800,Xuancheng,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+350100,Fuzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+350200,Xiamen,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+350300,Putian,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+350400,Sanming,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+350500,Quanzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+350600,Zhangzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+350700,Nanping,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+350800,Longyan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+350900,Ningde,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+360100,Nanchang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+360200,Jingdezhen,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+360300,Pingxiang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+360400,Jiujiang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+360500,Xinyu,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+360600,Yingtan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+360700,Ganzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+360800,Ji'an,curated_common_english_name,standardized for manuscript figures and public interactive map
+360900,Yichun,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+361000,Fuzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+361100,Shangrao,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+370100,Jinan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+370200,Qingdao,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+370300,Zibo,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+370400,Zaozhuang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+370500,Dongying,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+370600,Yantai,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+370700,Weifang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+370800,Jining,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+370900,Tai'an,curated_common_english_name,standardized for manuscript figures and public interactive map
+371000,Weihai,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+371100,Rizhao,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+371300,Linyi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+371400,Dezhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+371500,Liaocheng,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+371600,Binzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+371700,Heze,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+410100,Zhengzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+410200,Kaifeng,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+410300,Luoyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+410400,Pingdingshan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+410500,Anyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+410600,Hebi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+410700,Xinxiang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+410800,Jiaozuo,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+410900,Puyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+411000,Xuchang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+411100,Luohe,curated_common_english_name,standardized for manuscript figures and public interactive map
+411200,Sanmenxia,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+411300,Nanyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+411400,Shangqiu,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+411500,Xinyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+411600,Zhoukou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+411700,Zhumadian,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+419001,Jiyuan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+420100,Wuhan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+420200,Huangshi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+420300,Shiyan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+420500,Yichang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+420600,Xiangyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+420700,Ezhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+420800,Jingmen,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+420900,Xiaogan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+421000,Jingzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+421100,Huanggang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+421200,Xianning,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+421300,Suizhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+422800,Enshi Tujia and Miao Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+429004,Xiantao,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+429005,Qianjiang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+429006,Tianmen,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+429021,Shennongjia Forestry District,curated_common_english_name,standardized for manuscript figures and public interactive map
+430100,Changsha,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+430200,Zhuzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+430300,Xiangtan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+430400,Hengyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+430500,Shaoyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+430600,Yueyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+430700,Changde,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+430800,Zhangjiajie,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+430900,Yiyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+431000,Chenzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+431100,Yongzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+431200,Huaihua,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+431300,Loudi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+433100,Xiangxi Tujia and Miao Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+440100,Guangzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+440200,Shaoguan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+440300,Shenzhen,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+440400,Zhuhai,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+440500,Shantou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+440600,Foshan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+440700,Jiangmen,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+440800,Zhanjiang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+440900,Maoming,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+441200,Zhaoqing,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+441300,Huizhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+441400,Meizhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+441500,Shanwei,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+441600,Heyuan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+441700,Yangjiang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+441800,Qingyuan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+441900,Dongguan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+442000,Zhongshan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+445100,Chaozhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+445200,Jieyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+445300,Yunfu,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+450100,Nanning,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+450200,Liuzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+450300,Guilin,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+450400,Wuzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+450500,Beihai,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+450600,Fangchenggang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+450700,Qinzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+450800,Guigang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+450900,Yulin,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+451000,Baise,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+451100,Hezhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+451200,Hechi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+451300,Laibin,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+451400,Chongzuo,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+460100,Haikou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+460200,Sanya,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+460300,Sansha,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+460400,Danzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+469001,Wuzhishan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+469002,Qionghai,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+469005,Wenchang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+469006,Wanning,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+469007,Dongfang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+469021,Ding'an,curated_common_english_name,standardized for manuscript figures and public interactive map
+469022,Tunchang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+469023,Chengmai,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+469024,Lingao,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+469025,Baisha Li County,curated_common_english_name,standardized for manuscript figures and public interactive map
+469026,Changjiang Li County,curated_common_english_name,standardized for manuscript figures and public interactive map
+469027,Ledong Li County,curated_common_english_name,standardized for manuscript figures and public interactive map
+469028,Lingshui Li County,curated_common_english_name,standardized for manuscript figures and public interactive map
+469029,Baoting Li and Miao County,curated_common_english_name,standardized for manuscript figures and public interactive map
+469030,Qiongzhong Li and Miao County,curated_common_english_name,standardized for manuscript figures and public interactive map
+500000,Chongqing,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+510100,Chengdu,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+510300,Zigong,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+510400,Panzhihua,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+510500,Luzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+510600,Deyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+510700,Mianyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+510800,Guangyuan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+510900,Suining,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+511000,Neijiang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+511100,Leshan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+511300,Nanchong,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+511400,Meishan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+511500,Yibin,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+511600,Guang'an,curated_common_english_name,standardized for manuscript figures and public interactive map
+511700,Dazhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+511800,Ya'an,curated_common_english_name,standardized for manuscript figures and public interactive map
+511900,Bazhong,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+512000,Ziyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+513200,Aba Tibetan and Qiang Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+513300,Garze Tibetan Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+513400,Liangshan Yi Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+520100,Guiyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+520200,Liupanshui,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+520300,Zunyi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+520400,Anshun,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+520500,Bijie,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+520600,Tongren,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+522300,Qianxinan Buyi and Miao Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+522600,Qiandongnan Miao and Dong Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+522700,Qiannan Buyi and Miao Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+530100,Kunming,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+530300,Qujing,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+530400,Yuxi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+530500,Baoshan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+530600,Zhaotong,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+530700,Lijiang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+530800,Pu'er,curated_common_english_name,standardized for manuscript figures and public interactive map
+530900,Lincang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+532300,Chuxiong Yi Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+532500,Honghe Hani and Yi Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+532600,Wenshan Zhuang and Miao Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+532800,Xishuangbanna Dai Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+532900,Dali Bai Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+533100,Dehong Dai and Jingpo Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+533300,Nujiang Lisu Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+533400,Diqing Tibetan Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+540100,Lhasa,curated_common_english_name,standardized for manuscript figures and public interactive map
+540200,Shigatse,curated_common_english_name,standardized for manuscript figures and public interactive map
+540300,Qamdo,curated_common_english_name,standardized for manuscript figures and public interactive map
+540400,Nyingchi,curated_common_english_name,standardized for manuscript figures and public interactive map
+540500,Shannan,curated_common_english_name,standardized for manuscript figures and public interactive map
+540600,Nagqu,curated_common_english_name,standardized for manuscript figures and public interactive map
+542500,Ngari,curated_common_english_name,standardized for manuscript figures and public interactive map
+610100,Xi'an,curated_common_english_name,standardized for manuscript figures and public interactive map
+610200,Tongchuan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+610300,Baoji,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+610400,Xianyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+610500,Weinan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+610600,Yan'an,curated_common_english_name,standardized for manuscript figures and public interactive map
+610700,Hanzhong,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+610800,Yulin,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+610900,Ankang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+611000,Shangluo,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+620100,Lanzhou,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+620200,Jiayuguan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+620300,Jinchang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+620400,Baiyin,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+620500,Tianshui,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+620600,Wuwei,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+620700,Zhangye,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+620800,Pingliang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+620900,Jiuquan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+621000,Qingyang,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+621100,Dingxi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+621200,Longnan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+622900,Linxia Hui Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+623000,Gannan Tibetan Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+630100,Xining,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+630200,Haidong,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+632200,Haibei Tibetan Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+632300,Huangnan Tibetan Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+632500,Hainan Tibetan Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+632600,Golog Tibetan Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+632700,Yushu Tibetan Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+632800,Haixi Mongol and Tibetan Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+640100,Yinchuan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+640200,Shizuishan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+640300,Wuzhong,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+640400,Guyuan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+640500,Zhongwei,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+650100,Urumqi,curated_common_english_name,standardized for manuscript figures and public interactive map
+650200,Karamay,curated_common_english_name,standardized for manuscript figures and public interactive map
+650400,Turpan,curated_common_english_name,standardized for manuscript figures and public interactive map
+650500,Hami,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+652300,Changji Hui Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+652700,Bortala Mongol Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+652800,Bayingolin Mongol Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+652900,Aksu Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+653000,Kizilsu Kyrgyz Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+653100,Kashgar Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+653200,Hotan Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+654000,Ili Kazakh Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+654200,Tacheng Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+654300,Altay Prefecture,curated_common_english_name,standardized for manuscript figures and public interactive map
+659001,Shihezi,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+659002,Alar,curated_common_english_name,standardized for manuscript figures and public interactive map
+659003,Tumxuk,curated_common_english_name,standardized for manuscript figures and public interactive map
+659004,Wujiaqu,curated_common_english_name,standardized for manuscript figures and public interactive map
+659005,Beitun,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+659006,Tiemenguan,curated_common_english_name,standardized for manuscript figures and public interactive map
+659007,Shuanghe,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+659008,Kokdala,curated_common_english_name,standardized for manuscript figures and public interactive map
+659009,Kunyu,curated_common_english_name,standardized for manuscript figures and public interactive map
+659010,Huyanghe,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+710000,Taiwan,generated_existing_name_reviewed,standardized for manuscript figures and public interactive map
+810000,Hong Kong,curated_common_english_name,standardized for manuscript figures and public interactive map
+820000,Macao,curated_common_english_name,standardized for manuscript figures and public interactive map

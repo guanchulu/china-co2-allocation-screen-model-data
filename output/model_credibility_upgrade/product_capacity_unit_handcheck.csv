@@ -1,0 +1,3 @@
+check,market_mt_product_per_year,yield_kg_product_per_tco2,expected_mtco2_per_year,reported_mtco2_per_year,pass,interpretation,run_id,generated_at,source_lp_summary_hash,source_lp_allocations_hash,source_final_matrix_hash
+fixed_reference_saf_unit_handcheck,80.0,162.678,491.7690160931411,,1,"80 Mt product divided by 0.162678 t product per tCO2 is about 491.8 MtCO2, not 0.492.",model_credibility_upgrade_20260512222156,2026-05-12T22:21:56,69691763fdd2e4d2,694c3abc6d066c56,76f194447241fdc2
+model_saf_capacity_table_handcheck,76.0,162.6780763244299,467.1803460992047,467.1803460992047,1,"Product-market audit uses t product per tCO2, not kg/t directly.",model_credibility_upgrade_20260512222156,2026-05-12T22:21:56,69691763fdd2e4d2,694c3abc6d066c56,76f194447241fdc2

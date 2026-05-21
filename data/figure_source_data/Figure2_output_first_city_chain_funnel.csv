@@ -1,0 +1,11 @@
+group,count,color
+"Lower-threshold
+source cities",338,#2E7FA5
+"Micro-source
+cities",228,#6F7F87
+"Tier-2 priority
+cities",52,#8D6BB8
+"DAC fallback
+cities",56,#BC5C67
+"Selected LP
+city chains",9,#4C9A6A

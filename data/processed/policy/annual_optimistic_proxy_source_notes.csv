@@ -1,0 +1,2 @@
+source_id,claim,model_use,scenario_name,scenario_type,assumption_level
+annual_optimistic_proxy_caveat,"The optimistic proxy case is reported annually from 2030 to 2060 and represents an upper-bound sensitivity for uncertain future inputs. It does not replace measured market prices, project-specific CAPEX/OPEX, dispatch-modeled marginal electricity, or numerical reservoir simulations.",required manuscript caveat and audit guardrail,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed

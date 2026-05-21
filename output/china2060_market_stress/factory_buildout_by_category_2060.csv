@@ -1,0 +1,44 @@
+year,scenario,category,category_label,allocated_mtco2_per_year,durable_allocated_mtco2_per_year,profit_busd_per_year,capture_factory_count,plant_size_mtco2_per_year,source_count,destination_count
+2060,policy_supported_effort,synthetic_fuels,SAF / synthetic fuels,51.7356504,0.0,83.67051506403521,52,1.0,5,2
+2060,policy_supported_effort,chemicals,Chemicals,21.8169528,0.0,14.153661985213596,22,1.0,1,1
+2060,policy_supported_effort,mineral_products,Mineral products,41.997552,41.997552,12.921629442134687,21,2.0,4,1
+2060,policy_supported_effort,geological_storage,Geological storage,44.231923720000005,44.231923720000005,4.209650623347141,9,5.0,8,6
+2060,policy_exit_green_premium,synthetic_fuels,SAF / synthetic fuels,51.7356504,0.0,77.44082861844038,52,1.0,4,2
+2060,policy_exit_green_premium,chemicals,Chemicals,21.8169528,0.0,20.44093556453853,22,1.0,1,1
+2060,policy_exit_green_premium,mineral_products,Mineral products,41.997552,41.997552,5.628695606866616,21,2.0,4,1
+2060,commodity_only_no_support,synthetic_fuels,SAF / synthetic fuels,17.9856504,0.0,7.9441586030432765,18,1.0,2,1
+2060,commodity_only_no_support,chemicals,Chemicals,55.566952799999996,0.0,23.12710752054552,56,1.0,3,2
+2060,accelerated_clean_energy_low_h2,synthetic_fuels,SAF / synthetic fuels,55.874502432,0.0,101.86573575906107,56,1.0,5,2
+2060,accelerated_clean_energy_low_h2,chemicals,Chemicals,23.562309024,0.0,17.235780402954635,24,1.0,1,1
+2060,accelerated_clean_energy_low_h2,mineral_products,Mineral products,45.35735616,45.35735616,14.538816346083067,23,2.0,4,1
+2060,accelerated_clean_energy_low_h2,geological_storage,Geological storage,42.58372131160001,42.58372131160001,4.267251807381504,9,5.0,11,3
+2060,slow_clean_energy_high_h2,synthetic_fuels,SAF / synthetic fuels,49.14886788,0.0,66.22125100994043,50,1.0,5,2
+2060,slow_clean_energy_high_h2,chemicals,Chemicals,20.72610516,0.0,11.10382374026988,21,1.0,1,1
+2060,slow_clean_energy_high_h2,mineral_products,Mineral products,39.8976744,39.8976744,11.47942160615846,20,2.0,4,1
+2060,slow_clean_energy_high_h2,geological_storage,Geological storage,45.1467813176,45.1467813176,3.7089910771034615,10,5.0,8,6
+2060,weak_product_markets,synthetic_fuels,SAF / synthetic fuels,49.666224383999996,0.0,58.75452772799042,50,1.0,5,2
+2060,weak_product_markets,chemicals,Chemicals,20.944274688,0.0,8.322349052561528,21,1.0,1,1
+2060,weak_product_markets,mineral_products,Mineral products,40.31764992,40.31764992,10.076158053453804,21,2.0,4,1
+2060,weak_product_markets,geological_storage,Geological storage,46.631251815999995,46.631251815999995,3.866664694741666,10,5.0,8,6
+2060,strong_product_markets_hub_scale,synthetic_fuels,SAF / synthetic fuels,59.49599796,0.0,121.76324174564219,60,1.0,5,2
+2060,strong_product_markets_hub_scale,chemicals,Chemicals,25.08949572,0.0,22.491499314196055,26,1.0,1,1
+2060,strong_product_markets_hub_scale,mineral_products,Mineral products,48.2971848,48.2971848,17.39859069922493,25,2.0,4,1
+2060,strong_product_markets_hub_scale,geological_storage,Geological storage,43.49361918400001,43.49361918400001,4.172134740617345,9,5.0,14,3
+2060,strict_storage_pressure_slow_wells,synthetic_fuels,SAF / synthetic fuels,32.076103247999995,0.0,52.83260017296254,33,1.0,3,2
+2060,strict_storage_pressure_slow_wells,chemicals,Chemicals,13.526510735999999,0.0,8.506700018362546,14,1.0,1,1
+2060,strict_storage_pressure_slow_wells,mineral_products,Mineral products,26.03848224,26.03848224,7.719910231582677,14,2.0,3,1
+2060,strict_storage_pressure_slow_wells,geological_storage,Geological storage,63.5483413576,63.5483413576,3.264197289726265,13,5.0,10,12
+2060,war_energy_security_shock,synthetic_fuels,SAF / synthetic fuels,45.8895219048,0.0,79.13767085777086,46,1.0,5,2
+2060,war_energy_security_shock,chemicals,Chemicals,19.3516371336,0.0,14.690059567921471,20,1.0,1,1
+2060,war_energy_security_shock,mineral_products,Mineral products,37.251828624,37.251828624,12.136611533726702,19,2.0,4,1
+2060,war_energy_security_shock,geological_storage,Geological storage,34.544035664240006,34.544035664240006,2.666620130535506,7,5.0,8,3
+2060,earthquake_pipeline_disruption,synthetic_fuels,SAF / synthetic fuels,39.422565604800006,0.0,62.50041429157012,40,1.0,5,2
+2060,earthquake_pipeline_disruption,chemicals,Chemicals,16.6245180336,0.0,10.169214952964772,17,1.0,1,1
+2060,earthquake_pipeline_disruption,mineral_products,Mineral products,32.002134624,32.002134624,9.331218506509762,17,2.0,4,1
+2060,earthquake_pipeline_disruption,geological_storage,Geological storage,43.74156715216,43.74156715216,3.008401487309268,9,5.0,7,7
+2060,pandemic_demand_slump,synthetic_fuels,SAF / synthetic fuels,45.8377862544,0.0,49.19535562345037,46,1.0,5,2
+2060,pandemic_demand_slump,chemicals,Chemicals,19.3298201808,0.0,6.391551662794754,20,1.0,1,1
+2060,pandemic_demand_slump,mineral_products,Mineral products,37.209831072,37.209831072,8.606073140299337,19,2.0,4,1
+2060,pandemic_demand_slump,geological_storage,Geological storage,42.00329282116,42.00329282116,3.182868904775629,9,5.0,8,6
+2060,compound_stress_no_support,chemicals,Chemicals,40.6194424968,0.0,6.1621511574005865,41,1.0,3,2
+2060,compound_stress_no_support,synthetic_fuels,SAF / synthetic fuels,9.4976,0.0,1.9057539212129506,10,1.0,1,1

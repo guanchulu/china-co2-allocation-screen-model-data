@@ -1,0 +1,241 @@
+year,province,source_type,emissions_mtco2,ceads_sector,calculation,evidence_grade,source
+2022,Anhui,gas_power,9.918263,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Anhui,coal_power,251.329512,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Anhui,gas_power,0.056589,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Anhui,steel,58.16042,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Anhui,aluminum,0.795553,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Anhui,chemicals,0.740023,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Anhui,chemicals,0.890101,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Anhui,chemicals,0.045479,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Beijing,gas_power,29.568103,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Beijing,coal_power,1.721576,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Beijing,gas_power,0.117779,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Beijing,steel,0.016357,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Beijing,aluminum,0.008572,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Beijing,chemicals,0.059366,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Beijing,chemicals,0.128511,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Beijing,chemicals,0.002486,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Chongqing,gas_power,7.389821,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Chongqing,coal_power,69.149222,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Chongqing,gas_power,1.254172,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Chongqing,steel,14.655397,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Chongqing,aluminum,2.301323,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Chongqing,chemicals,3.839449,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Chongqing,chemicals,0.155933,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Chongqing,chemicals,0.013342,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Fujian,gas_power,9.860357,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Fujian,coal_power,154.588683,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Fujian,gas_power,1.107097,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Fujian,steel,38.380191,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Fujian,aluminum,4.271999,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Fujian,chemicals,0.379239,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Fujian,chemicals,5.309188,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Fujian,chemicals,0.029231,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Gansu,gas_power,2.332757,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Gansu,coal_power,119.986973,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Gansu,gas_power,0.07338,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Gansu,steel,23.033626,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Gansu,aluminum,3.821485,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Gansu,chemicals,0.166608,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Gansu,chemicals,4.460235,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Gansu,chemicals,0.002314,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guangdong,gas_power,55.673792,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Guangdong,coal_power,323.49702,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Guangdong,gas_power,2.027715,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Guangdong,steel,34.728753,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Guangdong,aluminum,14.024135,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guangdong,chemicals,0.507353,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guangdong,chemicals,8.108553,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guangdong,chemicals,0.103147,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guangxi,gas_power,9.722849,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Guangxi,coal_power,105.069546,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Guangxi,gas_power,0.115974,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Guangxi,steel,49.178297,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Guangxi,aluminum,28.244636,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guangxi,chemicals,0.277034,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guangxi,chemicals,1.532785,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guangxi,chemicals,4e-06,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guangxi,lime,44.944901,Nonmetal Mineral Products,Nonmetal Mineral Products split by current cement/lime source share,A/B,CEADs 2022 30-province emission inventory
+2022,Guizhou,gas_power,2.755891,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Guizhou,coal_power,134.016161,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Guizhou,gas_power,0.130579,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Guizhou,steel,10.100024,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Guizhou,aluminum,0.647014,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guizhou,chemicals,2.468901,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guizhou,chemicals,1.894657,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Guizhou,chemicals,7e-06,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hainan,gas_power,6.471895,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Hainan,coal_power,19.035358,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Hainan,gas_power,0.00046,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Hainan,steel,0.017499,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Hainan,aluminum,0.001447,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hainan,chemicals,0.061794,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hainan,chemicals,1.014482,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hainan,chemicals,3.5e-05,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hebei,gas_power,70.361483,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Hebei,coal_power,264.61291,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Hebei,gas_power,0.054772,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Hebei,steel,373.267321,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Hebei,aluminum,0.522113,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hebei,chemicals,8.433232,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hebei,chemicals,6.213973,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hebei,chemicals,0.006273,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,gas_power,5.217417,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,coal_power,167.197532,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,gas_power,0.083887,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,steel,12.659804,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,aluminum,2.787743,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,chemicals,1.605665,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,chemicals,7.827547,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,chemicals,0.0031,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Henan,gas_power,16.045657,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Henan,coal_power,272.305141,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Henan,gas_power,0.723419,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Henan,steel,49.983781,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Henan,aluminum,11.396248,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Henan,chemicals,1.694547,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Henan,chemicals,2.52002,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Henan,chemicals,0.022325,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hubei,gas_power,11.582858,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Hubei,coal_power,158.763338,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Hubei,gas_power,0.039047,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Hubei,steel,45.888391,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Hubei,aluminum,1.100431,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hubei,chemicals,8.232936,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hubei,chemicals,3.858585,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hubei,chemicals,0.010353,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hunan,gas_power,14.064511,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Hunan,coal_power,102.18122,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Hunan,gas_power,0.304409,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Hunan,steel,38.085791,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Hunan,aluminum,2.467506,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hunan,chemicals,2.727466,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hunan,chemicals,3.275319,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Hunan,chemicals,0.062134,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,gas_power,10.538,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,coal_power,676.919708,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,gas_power,3.176207,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,steel,32.651933,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,aluminum,9.153651,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,chemicals,3.89032,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,chemicals,14.503149,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangsu,gas_power,71.111336,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangsu,coal_power,400.754356,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangsu,gas_power,2.915832,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangsu,steel,177.929541,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangsu,aluminum,1.665313,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangsu,chemicals,14.286001,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangsu,chemicals,3.269764,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangsu,chemicals,2.139425,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangsu,cement,49.770202,Nonmetal Mineral Products,Nonmetal Mineral Products split by current cement/lime source share,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangxi,gas_power,10.544886,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangxi,coal_power,111.914275,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangxi,gas_power,0.008469,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangxi,steel,37.662015,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangxi,aluminum,5.233429,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangxi,chemicals,0.680607,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangxi,chemicals,2.771046,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangxi,chemicals,0.00648,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jiangxi,lime,10.730758,Nonmetal Mineral Products,Nonmetal Mineral Products split by current cement/lime source share,A/B,CEADs 2022 30-province emission inventory
+2022,Jilin,gas_power,2.932411,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Jilin,coal_power,122.035265,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Jilin,gas_power,0.141829,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Jilin,steel,29.196914,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Jilin,aluminum,0.069454,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jilin,chemicals,0.577686,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jilin,chemicals,3.119341,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Jilin,chemicals,0.016592,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Liaoning,gas_power,23.205457,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Liaoning,coal_power,217.520441,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Liaoning,gas_power,2.079668,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Liaoning,steel,154.641453,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Liaoning,aluminum,1.242316,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Liaoning,chemicals,0.959946,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Liaoning,chemicals,21.684222,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Liaoning,chemicals,0.00897,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Ningxia,gas_power,5.374165,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Ningxia,coal_power,193.598149,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Ningxia,gas_power,1.64305,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Ningxia,steel,19.038906,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Ningxia,aluminum,0.261659,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Ningxia,chemicals,2.000909,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Ningxia,chemicals,8.545016,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Ningxia,chemicals,0.00094,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Qinghai,gas_power,0.847862,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Qinghai,coal_power,17.699678,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Qinghai,gas_power,0.000293,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Qinghai,steel,7.317268,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Qinghai,aluminum,0.678754,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Qinghai,chemicals,4.594597,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Qinghai,chemicals,0.231037,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Qinghai,chemicals,0.123284,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shaanxi,gas_power,11.935324,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Shaanxi,coal_power,213.528665,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Shaanxi,gas_power,5.290422,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Shaanxi,steel,24.183186,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Shaanxi,aluminum,6.284391,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shaanxi,chemicals,0.433616,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shaanxi,chemicals,17.883769,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shandong,gas_power,21.036162,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Shandong,coal_power,509.646796,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Shandong,gas_power,0.56737,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Shandong,steel,107.561432,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Shandong,aluminum,48.320127,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shandong,chemicals,7.081008,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shandong,chemicals,44.192468,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shandong,chemicals,0.11183,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shanghai,gas_power,12.016988,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Shanghai,coal_power,60.167128,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Shanghai,gas_power,2.365118,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Shanghai,steel,21.735141,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Shanghai,aluminum,3.7071,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shanghai,chemicals,1.779891,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shanghai,chemicals,4.949704,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shanghai,chemicals,0.010788,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shanxi,gas_power,20.84024,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Shanxi,coal_power,382.917074,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Shanxi,gas_power,0.199722,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Shanxi,steel,101.770139,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Shanxi,aluminum,13.545005,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shanxi,chemicals,0.976954,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shanxi,chemicals,37.148547,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Shanxi,chemicals,0.003209,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Sichuan,gas_power,10.444365,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Sichuan,coal_power,67.172648,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Sichuan,gas_power,0.492737,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Sichuan,steel,40.802079,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Sichuan,aluminum,1.7858,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Sichuan,chemicals,10.320516,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Sichuan,chemicals,4.595506,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Sichuan,chemicals,0.098033,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Tianjin,gas_power,18.285112,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Tianjin,coal_power,52.180496,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Tianjin,gas_power,0.08698,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Tianjin,steel,39.946419,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Tianjin,aluminum,0.468414,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Tianjin,chemicals,1.258134,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Tianjin,chemicals,4.739723,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Xinjiang,gas_power,10.873397,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Xinjiang,coal_power,387.296746,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Xinjiang,gas_power,1.617799,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Xinjiang,steel,27.557465,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Xinjiang,aluminum,4.956199,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Xinjiang,chemicals,4.594581,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Xinjiang,chemicals,16.503267,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Xinjiang,chemicals,0.00083,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Yunnan,gas_power,5.514733,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Yunnan,coal_power,65.2895,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Yunnan,gas_power,0.276673,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Yunnan,steel,40.902531,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Yunnan,aluminum,3.215643,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Yunnan,chemicals,4.506232,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Yunnan,chemicals,4.119588,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Yunnan,chemicals,4.2e-05,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Zhejiang,gas_power,25.783953,"Production and Supply of Electric Power, Steam and Hot Water",Natural_Gas + Other_Gas in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Zhejiang,coal_power,269.173517,"Production and Supply of Electric Power, Steam and Hot Water",Scope_1_Total minus gas fuels in power/heat sector,A/B,CEADs 2022 30-province emission inventory
+2022,Zhejiang,gas_power,0.143681,Production and Supply of Gas,Gas supply sector added to gas-power/gas-system calibration,A/B,CEADs 2022 30-province emission inventory
+2022,Zhejiang,steel,16.892788,Smelting and Pressing of Ferrous Metals,Scope_1_Total,A/B,CEADs 2022 30-province emission inventory
+2022,Zhejiang,aluminum,1.249427,Smelting and Pressing of Nonferrous Metals,Scope_1_Total; proxy for nonferrous/aluminium source class,A/B,CEADs 2022 30-province emission inventory
+2022,Zhejiang,chemicals,1.850735,Raw Chemical Materials and Chemical Products,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Zhejiang,chemicals,8.725317,Petroleum Processing and Coking,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory
+2022,Zhejiang,chemicals,0.503326,Chemical Fiber,Scope_1_Total added to chemicals source class,A/B,CEADs 2022 30-province emission inventory

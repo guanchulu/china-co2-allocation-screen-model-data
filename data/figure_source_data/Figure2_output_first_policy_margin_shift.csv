@@ -1,0 +1,5 @@
+pathway_label,category,commodity_margin,policy_margin,commodity_managed,policy_managed,total_managed,delta_margin
+Mineralization,mineral_products,16.04992,367.97375999999997,25.0,25.0,50.0,351.92384
+RWGS-CO,chemicals,341.0222000775065,1023.0673752975697,18.063,18.063,36.126,682.0451752200631
+Storage,geological_storage,,213.59455717999796,,29.617,29.617,
+E-formate,chemicals,564.7537324355972,1161.6084288354898,13.664000000000001,13.525,27.189,596.8546963998926

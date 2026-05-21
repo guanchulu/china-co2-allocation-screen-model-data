@@ -1,0 +1,125 @@
+year,electricity_profile_case,electricity_price_usd_per_mwh,grid_emissions_kgco2e_per_mwh,description,scenario_name,scenario_type,assumption_level
+2030,average_grid,28.0,120.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2030,low_carbon_contract,30.24,42.0,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2030,marginal_proxy,25.76,141.6,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2030,high_renewable_curtailment,17.36,14.4,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2031,average_grid,26.8,110.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2031,low_carbon_contract,28.944,38.5,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2031,marginal_proxy,24.656,129.8,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2031,high_renewable_curtailment,16.616,13.2,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2032,average_grid,25.6,100.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2032,low_carbon_contract,27.648,35.0,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2032,marginal_proxy,23.552,118.0,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2032,high_renewable_curtailment,15.872,12.0,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2033,average_grid,24.4,90.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2033,low_carbon_contract,26.352,31.5,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2033,marginal_proxy,22.448,106.2,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2033,high_renewable_curtailment,15.128,10.8,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2034,average_grid,23.2,80.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2034,low_carbon_contract,25.056,28.0,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2034,marginal_proxy,21.344,94.4,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2034,high_renewable_curtailment,14.384,9.6,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2035,average_grid,22.0,70.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2035,low_carbon_contract,23.76,24.5,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2035,marginal_proxy,20.24,82.6,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2035,high_renewable_curtailment,13.64,8.4,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2036,average_grid,21.2,65.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2036,low_carbon_contract,22.896,22.75,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2036,marginal_proxy,19.504,76.7,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2036,high_renewable_curtailment,13.144,7.8,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2037,average_grid,20.4,60.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2037,low_carbon_contract,22.032,21.0,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2037,marginal_proxy,18.768,70.8,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2037,high_renewable_curtailment,12.648,7.2,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2038,average_grid,19.6,55.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2038,low_carbon_contract,21.168,19.25,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2038,marginal_proxy,18.032,64.9,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2038,high_renewable_curtailment,12.152,6.6,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2039,average_grid,18.8,50.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2039,low_carbon_contract,20.304,17.5,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2039,marginal_proxy,17.296,59.0,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2039,high_renewable_curtailment,11.656,6.0,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2040,average_grid,18.0,45.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2040,low_carbon_contract,19.44,15.75,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2040,marginal_proxy,16.56,53.1,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2040,high_renewable_curtailment,11.16,5.4,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2041,average_grid,17.2,41.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2041,low_carbon_contract,18.576,14.35,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2041,marginal_proxy,15.824,48.38,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2041,high_renewable_curtailment,10.664,4.92,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2042,average_grid,16.4,37.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2042,low_carbon_contract,17.712,12.95,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2042,marginal_proxy,15.088,43.66,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2042,high_renewable_curtailment,10.168,4.44,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2043,average_grid,15.6,33.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2043,low_carbon_contract,16.848,11.55,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2043,marginal_proxy,14.352,38.94,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2043,high_renewable_curtailment,9.672,3.96,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2044,average_grid,14.8,29.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2044,low_carbon_contract,15.984,10.15,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2044,marginal_proxy,13.616,34.22,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2044,high_renewable_curtailment,9.176,3.48,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2045,average_grid,14.0,25.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2045,low_carbon_contract,15.12,8.75,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2045,marginal_proxy,12.88,29.5,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2045,high_renewable_curtailment,8.68,3.0,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2046,average_grid,13.4,23.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2046,low_carbon_contract,14.472,8.05,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2046,marginal_proxy,12.328,27.14,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2046,high_renewable_curtailment,8.308,2.76,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2047,average_grid,12.8,21.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2047,low_carbon_contract,13.824,7.35,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2047,marginal_proxy,11.776,24.78,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2047,high_renewable_curtailment,7.936,2.52,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2048,average_grid,12.2,19.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2048,low_carbon_contract,13.176,6.65,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2048,marginal_proxy,11.224,22.42,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2048,high_renewable_curtailment,7.564,2.28,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2049,average_grid,11.6,17.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2049,low_carbon_contract,12.528,5.95,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2049,marginal_proxy,10.672,20.06,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2049,high_renewable_curtailment,7.192,2.04,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2050,average_grid,11.0,15.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2050,low_carbon_contract,11.88,5.25,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2050,marginal_proxy,10.12,17.7,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2050,high_renewable_curtailment,6.82,1.8,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2051,average_grid,10.6,13.6,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2051,low_carbon_contract,11.448,4.76,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2051,marginal_proxy,9.752,16.048,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2051,high_renewable_curtailment,6.572,1.632,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2052,average_grid,10.2,12.2,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2052,low_carbon_contract,11.016,4.27,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2052,marginal_proxy,9.384,14.396,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2052,high_renewable_curtailment,6.324,1.464,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2053,average_grid,9.8,10.8,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2053,low_carbon_contract,10.584,3.78,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2053,marginal_proxy,9.016,12.744,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2053,high_renewable_curtailment,6.076,1.296,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2054,average_grid,9.4,9.4,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2054,low_carbon_contract,10.152,3.29,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2054,marginal_proxy,8.648,11.092,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2054,high_renewable_curtailment,5.828,1.128,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2055,average_grid,9.0,8.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2055,low_carbon_contract,9.72,2.8,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2055,marginal_proxy,8.28,9.44,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2055,high_renewable_curtailment,5.58,0.96,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2056,average_grid,8.8,7.4,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2056,low_carbon_contract,9.504,2.59,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2056,marginal_proxy,8.096,8.732,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2056,high_renewable_curtailment,5.456,0.888,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2057,average_grid,8.6,6.8,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2057,low_carbon_contract,9.288,2.38,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2057,marginal_proxy,7.912,8.024,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2057,high_renewable_curtailment,5.332,0.816,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2058,average_grid,8.4,6.2,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2058,low_carbon_contract,9.072,2.17,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2058,marginal_proxy,7.728,7.316,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2058,high_renewable_curtailment,5.208,0.744,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2059,average_grid,8.2,5.6,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2059,low_carbon_contract,8.856,1.96,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2059,marginal_proxy,7.544,6.608,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2059,high_renewable_curtailment,5.084,0.672,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2060,average_grid,8.0,5.0,average annual grid proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2060,low_carbon_contract,8.64,1.75,contracted low-carbon procurement proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2060,marginal_proxy,7.36,5.9,screening marginal proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed
+2060,high_renewable_curtailment,4.96,0.6,curtailment-rich flexible operation proxy,optimistic_proxy,upper_bound_sensitivity,proxy_not_observed

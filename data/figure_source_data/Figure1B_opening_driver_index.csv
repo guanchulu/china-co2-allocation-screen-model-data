@@ -1,0 +1,8 @@
+label,parameter,color,index_2060_to_2030
+Source,capturable_source_pool,#6F7F87,0.13899057786636318
+Outlet,destination_capacity_pool,#2E7FA5,4.78524044053243
+Power,electricity_price_usd_per_mwh,#2E7FA5,0.2857142857142857
+Grid CI,grid_emissions_kgco2e_per_mwh,#BC5C67,0.041666666666666664
+H$_2$,h2_price_usd_per_kg,#8D6BB8,0.23636363636363636
+Carbon,carbon_price_usd_per_tco2,#D58B35,6.0
+Removal,durable_removal_credit_usd_per_tco2,#4C9A6A,4.0

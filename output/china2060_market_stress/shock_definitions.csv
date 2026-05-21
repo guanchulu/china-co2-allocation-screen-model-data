@@ -1,0 +1,13 @@
+scenario,label,policy_multiplier,price_case,product_price_multiplier,market_volume_multiplier,source_capacity_multiplier,destination_capacity_multiplier,transport_cost_multiplier,capture_energy_cost_multiplier,h2_price_multiplier,extra_risk_cost_usd_per_tco2,notes
+policy_supported_effort,Policy-supported effort,1.0,high,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,China 2030/2060 optimistic effort case with policy-backed high offtake.
+policy_exit_green_premium,"Policy exit, green premium remains",0.0,high,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,"Carbon tax, carbon credit, and removal credit removed; high-product offtake retained."
+commodity_only_no_support,"Commodity only, no support",0.0,base,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,Policy revenue removed and product prices revert to base commodity case.
+accelerated_clean_energy_low_h2,Accelerated clean energy / low H2,1.0,high,1.04,1.1,1.03,1.08,0.92,0.82,0.68,0.0,Low-cost clean power and H2 learning case; tests whether energy learning alone opens routes.
+slow_clean_energy_high_h2,Slow clean energy / high H2,1.0,high,0.96,0.95,0.98,0.95,1.12,1.35,1.45,5.8,High electricity and H2 cost case; tests energy-sensitive SAF and chemical routes.
+weak_product_markets,Weak product markets,1.0,high,0.82,0.55,1.0,0.96,1.05,1.04,1.06,6.2,Low product price and offtake case; tests product-market ceilings independent of policy.
+strong_product_markets_hub_scale,Strong products / hub scale,1.0,high,1.18,1.35,1.04,1.15,0.85,0.95,0.92,0.0,High offtake and hub scale-economy case; tests upside product-market deployment.
+strict_storage_pressure_slow_wells,Strict storage pressure / slow wells,1.0,high,1.0,1.0,0.98,0.62,1.24,1.05,1.02,9.5,"Conservative storage/wellfield buildout case; tests pressure, injection and infrastructure bottlenecks."
+war_energy_security_shock,War / energy-security shock,1.0,high,1.137,0.873,0.842,0.887,1.632,1.318,1.472,11.6,Energy and hydrogen shock; transport disruption; some product scarcity premium.
+earthquake_pipeline_disruption,Earthquake / pipeline disruption,1.0,high,1.0,0.934,0.884,0.762,1.764,1.127,1.086,7.4,Network derating and rerouting stress; strongest effect on long-distance storage.
+pandemic_demand_slump,Pandemic demand slump,1.0,high,0.783,0.642,0.913,0.886,1.074,1.116,1.093,13.7,"Product demand, utilization, and construction-finance stress."
+compound_stress_no_support,"Compound stress, no support",0.0,base,0.768,0.583,0.742,0.731,1.684,1.374,1.557,28.6,"Simultaneous policy exit, demand slump, energy shock, and infrastructure derating."

@@ -1,0 +1,4 @@
+run_id,generated_at,source_lp_summary_hash,source_lp_allocations_hash,source_final_matrix_hash,source_file,source_exists,source_mtime,source_size_bytes
+model_credibility_upgrade_20260512222156,2026-05-12T22:21:56,69691763fdd2e4d2,694c3abc6d066c56,76f194447241fdc2,output\china2060_deployment_optimization\lp_deployment_summary.csv,1,2026-05-12T20:17:28,438935
+model_credibility_upgrade_20260512222156,2026-05-12T22:21:56,69691763fdd2e4d2,694c3abc6d066c56,76f194447241fdc2,output\china2060_deployment_optimization\lp_top_allocations.csv,1,2026-05-12T20:16:38,6017463
+model_credibility_upgrade_20260512222156,2026-05-12T22:21:56,69691763fdd2e4d2,694c3abc6d066c56,76f194447241fdc2,output\final_multiscenario_regression\final_scenario_matrix.csv,1,2026-05-12T21:36:23,386227

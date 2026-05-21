@@ -1,0 +1,13 @@
+check,points_possible,points_awarded,pass,evidence
+Old review findings mitigated,10,10,1,old P1/P2 review risks have code-level mitigations
+City archetype classifier complete,10,10,1,"167 2060 cities, 4 archetypes, 154 with CEADs history"
+Buildout frontier and durable target optimization complete,15,0,0,162 frontier rows; 500Mt feasible=0; 1000Mt feasible=0
+"Policy ROI, demand saturation, storage proxy, SAF process, robust analysis complete",12,12,1,all frontier extension outputs exist
+"Policy-exit, shock and EOR accounting complete",10,10,1,7 stress scenarios; EOR durable zero=True
+Monte Carlo uncertainty and driver ranking complete,10,10,1,12 probability rows; 48 driver rows
+Redesigned storyline figures complete,13,0,0,0 storyline SVGs
+Original composite figure set retained,3,0,0,2 composite SVGs
+Interactive city map app complete,2,2,1,167 cities; click handler=True; fusion layer=True; true layers=True; CEADs layer=True; English UI=True; boundary bytes=1610924
+Multimodal evidence-fusion layer complete,5,0,0,"missing: modality_manifest.csv, city_multimodal_features.csv, city_multimodal_scores.csv, city_modality_contributions.csv, pathway_multimodal_summary.csv, multimodal_upgrade_gaps.csv, fusion_architecture.csv, multimodal_evidence_key_findings.md, policy_text_embeddings.csv, city_policy_embedding_features.csv, city_visual_remote_sensing_features.csv, city_process_flowsheet_features.csv, city_reservoir_simulator_features.csv, city_true_multimodal_feature_inputs.csv, source_registry.csv"
+Submission-upgrade v2 closure gates complete,5,0,0,"missing: industrial_source_balance_v2.csv, industrial_source_targets_v2.csv, saf_process_upgrade_requirements_v2.csv, saf_price_process_cases_v2.csv, product_market_upgrade_requirements_v2.csv, product_market_capacity_v2.csv, storage_simulation_queue_v2.csv, storage_pressure_screen_v2.csv, revision_closure_gate_v2.csv, evidence_sources_v2.csv, submission_upgrade_v2_summary.md, real_data_search_v3_summary.md, ceads_2022_inventory_summary.md, ceads_additional_data_summary.md, ceads_city_crosswalk_summary.md"
+"Manuscript, SI, captions and reproducibility updated",5,0,0,"missing docs: figure_captions.md, reproducibility.md, literature_benchmark.md, next_model_and_figure_upgrade_plan.md, model_reasonableness_audit.md, submission_upgrade_v2_summary.md"

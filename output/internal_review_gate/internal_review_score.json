@@ -1,0 +1,98 @@
+{
+  "score": 54,
+  "pass": false,
+  "failures": [
+    "Buildout frontier and durable target optimization complete",
+    "Redesigned storyline figures complete",
+    "Original composite figure set retained",
+    "Multimodal evidence-fusion layer complete",
+    "Submission-upgrade v2 closure gates complete",
+    "Manuscript, SI, captions and reproducibility updated"
+  ],
+  "checks": [
+    {
+      "check": "Old review findings mitigated",
+      "points_possible": 10,
+      "points_awarded": 10,
+      "pass": 1,
+      "evidence": "old P1/P2 review risks have code-level mitigations"
+    },
+    {
+      "check": "City archetype classifier complete",
+      "points_possible": 10,
+      "points_awarded": 10,
+      "pass": 1,
+      "evidence": "167 2060 cities, 4 archetypes, 154 with CEADs history"
+    },
+    {
+      "check": "Buildout frontier and durable target optimization complete",
+      "points_possible": 15,
+      "points_awarded": 0,
+      "pass": 0,
+      "evidence": "162 frontier rows; 500Mt feasible=0; 1000Mt feasible=0"
+    },
+    {
+      "check": "Policy ROI, demand saturation, storage proxy, SAF process, robust analysis complete",
+      "points_possible": 12,
+      "points_awarded": 12,
+      "pass": 1,
+      "evidence": "all frontier extension outputs exist"
+    },
+    {
+      "check": "Policy-exit, shock and EOR accounting complete",
+      "points_possible": 10,
+      "points_awarded": 10,
+      "pass": 1,
+      "evidence": "7 stress scenarios; EOR durable zero=True"
+    },
+    {
+      "check": "Monte Carlo uncertainty and driver ranking complete",
+      "points_possible": 10,
+      "points_awarded": 10,
+      "pass": 1,
+      "evidence": "12 probability rows; 48 driver rows"
+    },
+    {
+      "check": "Redesigned storyline figures complete",
+      "points_possible": 13,
+      "points_awarded": 0,
+      "pass": 0,
+      "evidence": "0 storyline SVGs"
+    },
+    {
+      "check": "Original composite figure set retained",
+      "points_possible": 3,
+      "points_awarded": 0,
+      "pass": 0,
+      "evidence": "2 composite SVGs"
+    },
+    {
+      "check": "Interactive city map app complete",
+      "points_possible": 2,
+      "points_awarded": 2,
+      "pass": 1,
+      "evidence": "167 cities; click handler=True; fusion layer=True; true layers=True; CEADs layer=True; English UI=True; boundary bytes=1610924"
+    },
+    {
+      "check": "Multimodal evidence-fusion layer complete",
+      "points_possible": 5,
+      "points_awarded": 0,
+      "pass": 0,
+      "evidence": "missing: modality_manifest.csv, city_multimodal_features.csv, city_multimodal_scores.csv, city_modality_contributions.csv, pathway_multimodal_summary.csv, multimodal_upgrade_gaps.csv, fusion_architecture.csv, multimodal_evidence_key_findings.md, policy_text_embeddings.csv, city_policy_embedding_features.csv, city_visual_remote_sensing_features.csv, city_process_flowsheet_features.csv, city_reservoir_simulator_features.csv, city_true_multimodal_feature_inputs.csv, source_registry.csv"
+    },
+    {
+      "check": "Submission-upgrade v2 closure gates complete",
+      "points_possible": 5,
+      "points_awarded": 0,
+      "pass": 0,
+      "evidence": "missing: industrial_source_balance_v2.csv, industrial_source_targets_v2.csv, saf_process_upgrade_requirements_v2.csv, saf_price_process_cases_v2.csv, product_market_upgrade_requirements_v2.csv, product_market_capacity_v2.csv, storage_simulation_queue_v2.csv, storage_pressure_screen_v2.csv, revision_closure_gate_v2.csv, evidence_sources_v2.csv, submission_upgrade_v2_summary.md, real_data_search_v3_summary.md, ceads_2022_inventory_summary.md, ceads_additional_data_summary.md, ceads_city_crosswalk_summary.md"
+    },
+    {
+      "check": "Manuscript, SI, captions and reproducibility updated",
+      "points_possible": 5,
+      "points_awarded": 0,
+      "pass": 0,
+      "evidence": "missing docs: figure_captions.md, reproducibility.md, literature_benchmark.md, next_model_and_figure_upgrade_plan.md, model_reasonableness_audit.md, submission_upgrade_v2_summary.md"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+year,scenario,target_durable_mtco2_per_year,profitable_durable_capacity_mtco2_per_year,durable_gap_mtco2_per_year,durable_capture_factory_count,durable_profit_busd_per_year,all_profitable_managed_co2_mtco2_per_year,all_capture_factory_count,all_profit_busd_per_year,interpretation
+2060,policy_supported_effort,500.0,86.22947572000001,413.77052428,30,17.13128006548183,159.78207892,104,114.95545711473063,durable_policy_or_storage_gap
+2060,policy_supported_effort,1000.0,86.22947572000001,913.77052428,30,17.13128006548183,159.78207892,104,114.95545711473063,durable_policy_or_storage_gap
+2060,policy_supported_effort,1500.0,86.22947572000001,1413.77052428,30,17.13128006548183,159.78207892,104,114.95545711473063,durable_policy_or_storage_gap
+2060,commodity_only_no_support,500.0,0.0,500.0,0,0,73.5526032,74,31.071266123588796,durable_policy_or_storage_gap
+2060,commodity_only_no_support,1000.0,0.0,1000.0,0,0,73.5526032,74,31.071266123588796,durable_policy_or_storage_gap
+2060,commodity_only_no_support,1500.0,0.0,1500.0,0,0,73.5526032,74,31.071266123588796,durable_policy_or_storage_gap

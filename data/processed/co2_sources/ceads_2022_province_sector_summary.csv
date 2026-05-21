@@ -1,0 +1,1441 @@
+year,province,ceads_sector,scope1_total_mtco2,process_mtco2,energy_mtco2,source
+2022,Shanghai,TotalEmissions,178.588614,1.048572,177.540042,CEADs 2022 30-province emission inventory
+2022,Shanghai,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0.827771,0.0,0.827771,CEADs 2022 30-province emission inventory
+2022,Shanghai,Coal Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shanghai,Petroleum and Natural Gas Extraction,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shanghai,Ferrous Metals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shanghai,Nonferrous Metals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shanghai,Nonmetal Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shanghai,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shanghai,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shanghai,Food Processing,0.112066,0.0,0.112066,CEADs 2022 30-province emission inventory
+2022,Shanghai,Food Production,0.205572,0.0,0.205572,CEADs 2022 30-province emission inventory
+2022,Shanghai,Beverage Production,0.115452,0.0,0.115452,CEADs 2022 30-province emission inventory
+2022,Shanghai,Tobacco Processing,0.14608,0.0,0.14608,CEADs 2022 30-province emission inventory
+2022,Shanghai,Textile Industry,0.383689,0.0,0.383689,CEADs 2022 30-province emission inventory
+2022,Shanghai,Garments and Other Fiber Products,0.0777,0.0,0.0777,CEADs 2022 30-province emission inventory
+2022,Shanghai,"Leather, Furs, Down and Related Products",0.123674,0.0,0.123674,CEADs 2022 30-province emission inventory
+2022,Shanghai,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.044916,0.0,0.044916,CEADs 2022 30-province emission inventory
+2022,Shanghai,Furniture Manufacturing,0.055932,0.0,0.055932,CEADs 2022 30-province emission inventory
+2022,Shanghai,Papermaking and Paper Products,0.138048,0.0,0.138048,CEADs 2022 30-province emission inventory
+2022,Shanghai,Printing and Record Medium Reproduction,0.346851,0.0,0.346851,CEADs 2022 30-province emission inventory
+2022,Shanghai,"Cultural, Educational and Sports Articles",0.038366,0.0,0.038366,CEADs 2022 30-province emission inventory
+2022,Shanghai,Petroleum Processing and Coking,4.949704,0.0,4.949704,CEADs 2022 30-province emission inventory
+2022,Shanghai,Raw Chemical Materials and Chemical Products,1.779891,0.0,1.779891,CEADs 2022 30-province emission inventory
+2022,Shanghai,Medical and Pharmaceutical Products,0.04758,0.0,0.04758,CEADs 2022 30-province emission inventory
+2022,Shanghai,Chemical Fiber,0.010788,0.0,0.010788,CEADs 2022 30-province emission inventory
+2022,Shanghai,Rubber Products,0.07543,0.0,0.07543,CEADs 2022 30-province emission inventory
+2022,Shanghai,Plastic Products,0.074127,0.0,0.074127,CEADs 2022 30-province emission inventory
+2022,Shanghai,Nonmetal Mineral Products,2.130642,1.048572,1.08207,CEADs 2022 30-province emission inventory
+2022,Shanghai,Smelting and Pressing of Ferrous Metals,21.735141,0.0,21.735141,CEADs 2022 30-province emission inventory
+2022,Shanghai,Smelting and Pressing of Nonferrous Metals,3.7071,0.0,3.7071,CEADs 2022 30-province emission inventory
+2022,Shanghai,Metal Products,0.375423,0.0,0.375423,CEADs 2022 30-province emission inventory
+2022,Shanghai,Ordinary Machinery,5.073552,0.0,5.073552,CEADs 2022 30-province emission inventory
+2022,Shanghai,Equipment for Special Purposes,0.12767,0.0,0.12767,CEADs 2022 30-province emission inventory
+2022,Shanghai,Transportation Equipment,1.004963,0.0,1.004963,CEADs 2022 30-province emission inventory
+2022,Shanghai,Electric Equipment and Machinery,0.202106,0.0,0.202106,CEADs 2022 30-province emission inventory
+2022,Shanghai,Electronic and Telecommunications Equipment,0.198894,0.0,0.198894,CEADs 2022 30-province emission inventory
+2022,Shanghai,"Instruments, Meters, Cultural and Office Machinery",0.005549,0.0,0.005549,CEADs 2022 30-province emission inventory
+2022,Shanghai,Other Manufacturing Industry,0.040392,0.0,0.040392,CEADs 2022 30-province emission inventory
+2022,Shanghai,Scrap and waste,0.015754,0.0,0.015754,CEADs 2022 30-province emission inventory
+2022,Shanghai,"Production and Supply of Electric Power, Steam and Hot Water",72.184116,0.0,72.184116,CEADs 2022 30-province emission inventory
+2022,Shanghai,Production and Supply of Gas,2.365118,0.0,2.365118,CEADs 2022 30-province emission inventory
+2022,Shanghai,Production and Supply of Tap Water,0.003734,0.0,0.003734,CEADs 2022 30-province emission inventory
+2022,Shanghai,Construction,1.881879,0.0,1.881879,CEADs 2022 30-province emission inventory
+2022,Shanghai,"Transportation, Storage, Post and Telecommunication Services",37.450509,0.0,37.450509,CEADs 2022 30-province emission inventory
+2022,Shanghai,"Wholesale, Retail Trade and Catering Services",4.944026,0.0,4.944026,CEADs 2022 30-province emission inventory
+2022,Shanghai,Others,6.014437,0.0,6.014437,CEADs 2022 30-province emission inventory
+2022,Shanghai,Urban,7.486347,0.0,7.486347,CEADs 2022 30-province emission inventory
+2022,Shanghai,Rural,2.087627,0.0,2.087627,CEADs 2022 30-province emission inventory
+2022,Yunnan,TotalEmissions,220.046746,28.042144,192.004602,CEADs 2022 30-province emission inventory
+2022,Yunnan,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",4.066095,0.0,4.066095,CEADs 2022 30-province emission inventory
+2022,Yunnan,Coal Mining and Dressing,12.356771,0.0,12.356771,CEADs 2022 30-province emission inventory
+2022,Yunnan,Petroleum and Natural Gas Extraction,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Yunnan,Ferrous Metals Mining and Dressing,0.577853,0.0,0.577853,CEADs 2022 30-province emission inventory
+2022,Yunnan,Nonferrous Metals Mining and Dressing,0.117063,0.0,0.117063,CEADs 2022 30-province emission inventory
+2022,Yunnan,Nonmetal Minerals Mining and Dressing,0.198182,0.0,0.198182,CEADs 2022 30-province emission inventory
+2022,Yunnan,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Yunnan,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Yunnan,Food Processing,0.120183,0.0,0.120183,CEADs 2022 30-province emission inventory
+2022,Yunnan,Food Production,0.449826,0.0,0.449826,CEADs 2022 30-province emission inventory
+2022,Yunnan,Beverage Production,0.060384,0.0,0.060384,CEADs 2022 30-province emission inventory
+2022,Yunnan,Tobacco Processing,0.021317,0.0,0.021317,CEADs 2022 30-province emission inventory
+2022,Yunnan,Textile Industry,0.005303,0.0,0.005303,CEADs 2022 30-province emission inventory
+2022,Yunnan,Garments and Other Fiber Products,0.001177,0.0,0.001177,CEADs 2022 30-province emission inventory
+2022,Yunnan,"Leather, Furs, Down and Related Products",0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Yunnan,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.00362,0.0,0.00362,CEADs 2022 30-province emission inventory
+2022,Yunnan,Furniture Manufacturing,0.000301,0.0,0.000301,CEADs 2022 30-province emission inventory
+2022,Yunnan,Papermaking and Paper Products,0.424484,0.0,0.424484,CEADs 2022 30-province emission inventory
+2022,Yunnan,Printing and Record Medium Reproduction,0.003317,0.0,0.003317,CEADs 2022 30-province emission inventory
+2022,Yunnan,"Cultural, Educational and Sports Articles",1.5e-05,0.0,1.5e-05,CEADs 2022 30-province emission inventory
+2022,Yunnan,Petroleum Processing and Coking,4.119588,0.0,4.119588,CEADs 2022 30-province emission inventory
+2022,Yunnan,Raw Chemical Materials and Chemical Products,4.506232,0.0,4.506232,CEADs 2022 30-province emission inventory
+2022,Yunnan,Medical and Pharmaceutical Products,0.004651,0.0,0.004651,CEADs 2022 30-province emission inventory
+2022,Yunnan,Chemical Fiber,4.2e-05,0.0,4.2e-05,CEADs 2022 30-province emission inventory
+2022,Yunnan,Rubber Products,6.1e-05,0.0,6.1e-05,CEADs 2022 30-province emission inventory
+2022,Yunnan,Plastic Products,0.005818,0.0,0.005818,CEADs 2022 30-province emission inventory
+2022,Yunnan,Nonmetal Mineral Products,35.254298,28.042144,7.212153,CEADs 2022 30-province emission inventory
+2022,Yunnan,Smelting and Pressing of Ferrous Metals,40.902531,0.0,40.902531,CEADs 2022 30-province emission inventory
+2022,Yunnan,Smelting and Pressing of Nonferrous Metals,3.215643,0.0,3.215643,CEADs 2022 30-province emission inventory
+2022,Yunnan,Metal Products,0.0116,0.0,0.0116,CEADs 2022 30-province emission inventory
+2022,Yunnan,Ordinary Machinery,0.009557,0.0,0.009557,CEADs 2022 30-province emission inventory
+2022,Yunnan,Equipment for Special Purposes,0.015785,0.0,0.015785,CEADs 2022 30-province emission inventory
+2022,Yunnan,Transportation Equipment,0.025865,0.0,0.025865,CEADs 2022 30-province emission inventory
+2022,Yunnan,Electric Equipment and Machinery,0.019129,0.0,0.019129,CEADs 2022 30-province emission inventory
+2022,Yunnan,Electronic and Telecommunications Equipment,2.5e-05,0.0,2.5e-05,CEADs 2022 30-province emission inventory
+2022,Yunnan,"Instruments, Meters, Cultural and Office Machinery",0.000329,0.0,0.000329,CEADs 2022 30-province emission inventory
+2022,Yunnan,Other Manufacturing Industry,0.001495,0.0,0.001495,CEADs 2022 30-province emission inventory
+2022,Yunnan,Scrap and waste,0.227564,0.0,0.227564,CEADs 2022 30-province emission inventory
+2022,Yunnan,"Production and Supply of Electric Power, Steam and Hot Water",70.804233,0.0,70.804233,CEADs 2022 30-province emission inventory
+2022,Yunnan,Production and Supply of Gas,0.276673,0.0,0.276673,CEADs 2022 30-province emission inventory
+2022,Yunnan,Production and Supply of Tap Water,0.000418,0.0,0.000418,CEADs 2022 30-province emission inventory
+2022,Yunnan,Construction,2.331283,0.0,2.331283,CEADs 2022 30-province emission inventory
+2022,Yunnan,"Transportation, Storage, Post and Telecommunication Services",24.566411,0.0,24.566411,CEADs 2022 30-province emission inventory
+2022,Yunnan,"Wholesale, Retail Trade and Catering Services",3.53822,0.0,3.53822,CEADs 2022 30-province emission inventory
+2022,Yunnan,Others,1.794877,0.0,1.794877,CEADs 2022 30-province emission inventory
+2022,Yunnan,Urban,3.288235,0.0,3.288235,CEADs 2022 30-province emission inventory
+2022,Yunnan,Rural,6.720294,0.0,6.720294,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,TotalEmissions,878.769745,10.239872,868.529872,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",4.801081,0.0,4.801081,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Coal Mining and Dressing,12.361024,0.0,12.361024,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Petroleum and Natural Gas Extraction,0.053037,0.0,0.053037,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Ferrous Metals Mining and Dressing,0.318033,0.0,0.318033,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Nonferrous Metals Mining and Dressing,0.106565,0.0,0.106565,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Nonmetal Minerals Mining and Dressing,0.09911,0.0,0.09911,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Other Minerals Mining and Dressing,0.002858,0.0,0.002858,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Food Processing,0.607661,0.0,0.607661,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Food Production,1.259432,0.0,1.259432,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Beverage Production,0.175266,0.0,0.175266,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Tobacco Processing,0.029631,0.0,0.029631,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Textile Industry,0.012108,0.0,0.012108,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Garments and Other Fiber Products,0.030731,0.0,0.030731,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,"Leather, Furs, Down and Related Products",2.9e-05,0.0,2.9e-05,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.0087,0.0,0.0087,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Furniture Manufacturing,0.000572,0.0,0.000572,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Papermaking and Paper Products,0.080827,0.0,0.080827,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Printing and Record Medium Reproduction,0.008213,0.0,0.008213,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,"Cultural, Educational and Sports Articles",7.7e-05,0.0,7.7e-05,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Petroleum Processing and Coking,14.503149,0.0,14.503149,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Raw Chemical Materials and Chemical Products,3.89032,0.0,3.89032,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Medical and Pharmaceutical Products,0.026849,0.0,0.026849,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Chemical Fiber,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Rubber Products,0.00099,0.0,0.00099,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Plastic Products,0.00099,0.0,0.00099,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Nonmetal Mineral Products,59.861718,10.239872,49.621845,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Smelting and Pressing of Ferrous Metals,32.651933,0.0,32.651933,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Smelting and Pressing of Nonferrous Metals,9.153651,0.0,9.153651,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Metal Products,4.557115,0.0,4.557115,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Ordinary Machinery,0.059682,0.0,0.059682,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Equipment for Special Purposes,0.022551,0.0,0.022551,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Transportation Equipment,0.175093,0.0,0.175093,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Electric Equipment and Machinery,0.054593,0.0,0.054593,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Electronic and Telecommunications Equipment,0.008993,0.0,0.008993,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,"Instruments, Meters, Cultural and Office Machinery",0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Other Manufacturing Industry,0.00032,0.0,0.00032,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Scrap and waste,0.02508,0.0,0.02508,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,"Production and Supply of Electric Power, Steam and Hot Water",687.457708,0.0,687.457708,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Production and Supply of Gas,3.176207,0.0,3.176207,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Production and Supply of Tap Water,0.013945,0.0,0.013945,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Construction,3.764639,0.0,3.764639,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,"Transportation, Storage, Post and Telecommunication Services",16.266542,0.0,16.266542,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,"Wholesale, Retail Trade and Catering Services",2.116384,0.0,2.116384,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Others,6.009612,0.0,6.009612,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Urban,4.176342,0.0,4.176342,CEADs 2022 30-province emission inventory
+2022,Inner Mongolia,Rural,10.840384,0.0,10.840384,CEADs 2022 30-province emission inventory
+2022,Beijing,TotalEmissions,71.554467,0.656756,70.897711,CEADs 2022 30-province emission inventory
+2022,Beijing,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0.13092,0.0,0.13092,CEADs 2022 30-province emission inventory
+2022,Beijing,Coal Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Beijing,Petroleum and Natural Gas Extraction,0.001649,0.0,0.001649,CEADs 2022 30-province emission inventory
+2022,Beijing,Ferrous Metals Mining and Dressing,0.004061,0.0,0.004061,CEADs 2022 30-province emission inventory
+2022,Beijing,Nonferrous Metals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Beijing,Nonmetal Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Beijing,Other Minerals Mining and Dressing,0.0167,0.0,0.0167,CEADs 2022 30-province emission inventory
+2022,Beijing,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Beijing,Food Processing,0.084527,0.0,0.084527,CEADs 2022 30-province emission inventory
+2022,Beijing,Food Production,0.073986,0.0,0.073986,CEADs 2022 30-province emission inventory
+2022,Beijing,Beverage Production,0.065693,0.0,0.065693,CEADs 2022 30-province emission inventory
+2022,Beijing,Tobacco Processing,0.0006,0.0,0.0006,CEADs 2022 30-province emission inventory
+2022,Beijing,Textile Industry,0.004061,0.0,0.004061,CEADs 2022 30-province emission inventory
+2022,Beijing,Garments and Other Fiber Products,0.055195,0.0,0.055195,CEADs 2022 30-province emission inventory
+2022,Beijing,"Leather, Furs, Down and Related Products",0.004061,0.0,0.004061,CEADs 2022 30-province emission inventory
+2022,Beijing,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.020907,0.0,0.020907,CEADs 2022 30-province emission inventory
+2022,Beijing,Furniture Manufacturing,0.070542,0.0,0.070542,CEADs 2022 30-province emission inventory
+2022,Beijing,Papermaking and Paper Products,0.035491,0.0,0.035491,CEADs 2022 30-province emission inventory
+2022,Beijing,Printing and Record Medium Reproduction,0.120774,0.0,0.120774,CEADs 2022 30-province emission inventory
+2022,Beijing,"Cultural, Educational and Sports Articles",0.016698,0.0,0.016698,CEADs 2022 30-province emission inventory
+2022,Beijing,Petroleum Processing and Coking,0.128511,0.0,0.128511,CEADs 2022 30-province emission inventory
+2022,Beijing,Raw Chemical Materials and Chemical Products,0.059366,0.0,0.059366,CEADs 2022 30-province emission inventory
+2022,Beijing,Medical and Pharmaceutical Products,0.084579,0.0,0.084579,CEADs 2022 30-province emission inventory
+2022,Beijing,Chemical Fiber,0.002486,0.0,0.002486,CEADs 2022 30-province emission inventory
+2022,Beijing,Rubber Products,0.014327,0.0,0.014327,CEADs 2022 30-province emission inventory
+2022,Beijing,Plastic Products,0.014327,0.0,0.014327,CEADs 2022 30-province emission inventory
+2022,Beijing,Nonmetal Mineral Products,1.163014,0.656756,0.506258,CEADs 2022 30-province emission inventory
+2022,Beijing,Smelting and Pressing of Ferrous Metals,0.016357,0.0,0.016357,CEADs 2022 30-province emission inventory
+2022,Beijing,Smelting and Pressing of Nonferrous Metals,0.008572,0.0,0.008572,CEADs 2022 30-province emission inventory
+2022,Beijing,Metal Products,0.274793,0.0,0.274793,CEADs 2022 30-province emission inventory
+2022,Beijing,Ordinary Machinery,0.170577,0.0,0.170577,CEADs 2022 30-province emission inventory
+2022,Beijing,Equipment for Special Purposes,0.245482,0.0,0.245482,CEADs 2022 30-province emission inventory
+2022,Beijing,Transportation Equipment,0.212927,0.0,0.212927,CEADs 2022 30-province emission inventory
+2022,Beijing,Electric Equipment and Machinery,0.166502,0.0,0.166502,CEADs 2022 30-province emission inventory
+2022,Beijing,Electronic and Telecommunications Equipment,0.132341,0.0,0.132341,CEADs 2022 30-province emission inventory
+2022,Beijing,"Instruments, Meters, Cultural and Office Machinery",0.094006,0.0,0.094006,CEADs 2022 30-province emission inventory
+2022,Beijing,Other Manufacturing Industry,0.029044,0.0,0.029044,CEADs 2022 30-province emission inventory
+2022,Beijing,Scrap and waste,0.009778,0.0,0.009778,CEADs 2022 30-province emission inventory
+2022,Beijing,"Production and Supply of Electric Power, Steam and Hot Water",31.289679,0.0,31.289679,CEADs 2022 30-province emission inventory
+2022,Beijing,Production and Supply of Gas,0.117779,0.0,0.117779,CEADs 2022 30-province emission inventory
+2022,Beijing,Production and Supply of Tap Water,0.053399,0.0,0.053399,CEADs 2022 30-province emission inventory
+2022,Beijing,Construction,0.660959,0.0,0.660959,CEADs 2022 30-province emission inventory
+2022,Beijing,"Transportation, Storage, Post and Telecommunication Services",13.473669,0.0,13.473669,CEADs 2022 30-province emission inventory
+2022,Beijing,"Wholesale, Retail Trade and Catering Services",1.830881,0.0,1.830881,CEADs 2022 30-province emission inventory
+2022,Beijing,Others,6.966513,0.0,6.966513,CEADs 2022 30-province emission inventory
+2022,Beijing,Urban,12.808026,0.0,12.808026,CEADs 2022 30-province emission inventory
+2022,Beijing,Rural,0.820708,0.0,0.820708,CEADs 2022 30-province emission inventory
+2022,Jilin,TotalEmissions,186.839589,4.991084,181.848505,CEADs 2022 30-province emission inventory
+2022,Jilin,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",2.775011,0.0,2.775011,CEADs 2022 30-province emission inventory
+2022,Jilin,Coal Mining and Dressing,0.500046,0.0,0.500046,CEADs 2022 30-province emission inventory
+2022,Jilin,Petroleum and Natural Gas Extraction,0.571059,0.0,0.571059,CEADs 2022 30-province emission inventory
+2022,Jilin,Ferrous Metals Mining and Dressing,0.453478,0.0,0.453478,CEADs 2022 30-province emission inventory
+2022,Jilin,Nonferrous Metals Mining and Dressing,0.024556,0.0,0.024556,CEADs 2022 30-province emission inventory
+2022,Jilin,Nonmetal Minerals Mining and Dressing,0.02736,0.0,0.02736,CEADs 2022 30-province emission inventory
+2022,Jilin,Other Minerals Mining and Dressing,0.307022,0.0,0.307022,CEADs 2022 30-province emission inventory
+2022,Jilin,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Jilin,Food Processing,0.252781,0.0,0.252781,CEADs 2022 30-province emission inventory
+2022,Jilin,Food Production,0.363281,0.0,0.363281,CEADs 2022 30-province emission inventory
+2022,Jilin,Beverage Production,0.163533,0.0,0.163533,CEADs 2022 30-province emission inventory
+2022,Jilin,Tobacco Processing,0.007588,0.0,0.007588,CEADs 2022 30-province emission inventory
+2022,Jilin,Textile Industry,0.003843,0.0,0.003843,CEADs 2022 30-province emission inventory
+2022,Jilin,Garments and Other Fiber Products,0.002313,0.0,0.002313,CEADs 2022 30-province emission inventory
+2022,Jilin,"Leather, Furs, Down and Related Products",0.000144,0.0,0.000144,CEADs 2022 30-province emission inventory
+2022,Jilin,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.005133,0.0,0.005133,CEADs 2022 30-province emission inventory
+2022,Jilin,Furniture Manufacturing,0.000593,0.0,0.000593,CEADs 2022 30-province emission inventory
+2022,Jilin,Papermaking and Paper Products,0.033197,0.0,0.033197,CEADs 2022 30-province emission inventory
+2022,Jilin,Printing and Record Medium Reproduction,0.00096,0.0,0.00096,CEADs 2022 30-province emission inventory
+2022,Jilin,"Cultural, Educational and Sports Articles",0.000268,0.0,0.000268,CEADs 2022 30-province emission inventory
+2022,Jilin,Petroleum Processing and Coking,3.119341,0.0,3.119341,CEADs 2022 30-province emission inventory
+2022,Jilin,Raw Chemical Materials and Chemical Products,0.577686,0.0,0.577686,CEADs 2022 30-province emission inventory
+2022,Jilin,Medical and Pharmaceutical Products,0.173009,0.0,0.173009,CEADs 2022 30-province emission inventory
+2022,Jilin,Chemical Fiber,0.016592,0.0,0.016592,CEADs 2022 30-province emission inventory
+2022,Jilin,Rubber Products,0.009241,0.0,0.009241,CEADs 2022 30-province emission inventory
+2022,Jilin,Plastic Products,0.00958,0.0,0.00958,CEADs 2022 30-province emission inventory
+2022,Jilin,Nonmetal Mineral Products,5.818416,4.991084,0.827332,CEADs 2022 30-province emission inventory
+2022,Jilin,Smelting and Pressing of Ferrous Metals,29.196914,0.0,29.196914,CEADs 2022 30-province emission inventory
+2022,Jilin,Smelting and Pressing of Nonferrous Metals,0.069454,0.0,0.069454,CEADs 2022 30-province emission inventory
+2022,Jilin,Metal Products,0.038646,0.0,0.038646,CEADs 2022 30-province emission inventory
+2022,Jilin,Ordinary Machinery,0.012913,0.0,0.012913,CEADs 2022 30-province emission inventory
+2022,Jilin,Equipment for Special Purposes,0.013957,0.0,0.013957,CEADs 2022 30-province emission inventory
+2022,Jilin,Transportation Equipment,0.813412,0.0,0.813412,CEADs 2022 30-province emission inventory
+2022,Jilin,Electric Equipment and Machinery,0.005424,0.0,0.005424,CEADs 2022 30-province emission inventory
+2022,Jilin,Electronic and Telecommunications Equipment,0.016303,0.0,0.016303,CEADs 2022 30-province emission inventory
+2022,Jilin,"Instruments, Meters, Cultural and Office Machinery",0.000268,0.0,0.000268,CEADs 2022 30-province emission inventory
+2022,Jilin,Other Manufacturing Industry,0.000565,0.0,0.000565,CEADs 2022 30-province emission inventory
+2022,Jilin,Scrap and waste,0.001904,0.0,0.001904,CEADs 2022 30-province emission inventory
+2022,Jilin,"Production and Supply of Electric Power, Steam and Hot Water",124.967676,0.0,124.967676,CEADs 2022 30-province emission inventory
+2022,Jilin,Production and Supply of Gas,0.141829,0.0,0.141829,CEADs 2022 30-province emission inventory
+2022,Jilin,Production and Supply of Tap Water,0.001676,0.0,0.001676,CEADs 2022 30-province emission inventory
+2022,Jilin,Construction,1.027189,0.0,1.027189,CEADs 2022 30-province emission inventory
+2022,Jilin,"Transportation, Storage, Post and Telecommunication Services",7.639256,0.0,7.639256,CEADs 2022 30-province emission inventory
+2022,Jilin,"Wholesale, Retail Trade and Catering Services",0.762053,0.0,0.762053,CEADs 2022 30-province emission inventory
+2022,Jilin,Others,2.354449,0.0,2.354449,CEADs 2022 30-province emission inventory
+2022,Jilin,Urban,1.870688,0.0,1.870688,CEADs 2022 30-province emission inventory
+2022,Jilin,Rural,2.688984,0.0,2.688984,CEADs 2022 30-province emission inventory
+2022,Sichuan,TotalEmissions,307.863676,37.981478,269.882198,CEADs 2022 30-province emission inventory
+2022,Sichuan,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",4.865105,0.0,4.865105,CEADs 2022 30-province emission inventory
+2022,Sichuan,Coal Mining and Dressing,11.462723,0.0,11.462723,CEADs 2022 30-province emission inventory
+2022,Sichuan,Petroleum and Natural Gas Extraction,5.515428,0.0,5.515428,CEADs 2022 30-province emission inventory
+2022,Sichuan,Ferrous Metals Mining and Dressing,2.78633,0.0,2.78633,CEADs 2022 30-province emission inventory
+2022,Sichuan,Nonferrous Metals Mining and Dressing,0.763006,0.0,0.763006,CEADs 2022 30-province emission inventory
+2022,Sichuan,Nonmetal Minerals Mining and Dressing,0.730257,0.0,0.730257,CEADs 2022 30-province emission inventory
+2022,Sichuan,Other Minerals Mining and Dressing,0.003457,0.0,0.003457,CEADs 2022 30-province emission inventory
+2022,Sichuan,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Sichuan,Food Processing,1.167908,0.0,1.167908,CEADs 2022 30-province emission inventory
+2022,Sichuan,Food Production,0.568738,0.0,0.568738,CEADs 2022 30-province emission inventory
+2022,Sichuan,Beverage Production,1.117546,0.0,1.117546,CEADs 2022 30-province emission inventory
+2022,Sichuan,Tobacco Processing,0.037419,0.0,0.037419,CEADs 2022 30-province emission inventory
+2022,Sichuan,Textile Industry,1.116703,0.0,1.116703,CEADs 2022 30-province emission inventory
+2022,Sichuan,Garments and Other Fiber Products,0.026038,0.0,0.026038,CEADs 2022 30-province emission inventory
+2022,Sichuan,"Leather, Furs, Down and Related Products",0.323548,0.0,0.323548,CEADs 2022 30-province emission inventory
+2022,Sichuan,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.144577,0.0,0.144577,CEADs 2022 30-province emission inventory
+2022,Sichuan,Furniture Manufacturing,0.169349,0.0,0.169349,CEADs 2022 30-province emission inventory
+2022,Sichuan,Papermaking and Paper Products,0.958098,0.0,0.958098,CEADs 2022 30-province emission inventory
+2022,Sichuan,Printing and Record Medium Reproduction,0.093859,0.0,0.093859,CEADs 2022 30-province emission inventory
+2022,Sichuan,"Cultural, Educational and Sports Articles",0.043788,0.0,0.043788,CEADs 2022 30-province emission inventory
+2022,Sichuan,Petroleum Processing and Coking,4.595506,0.0,4.595506,CEADs 2022 30-province emission inventory
+2022,Sichuan,Raw Chemical Materials and Chemical Products,10.320516,0.0,10.320516,CEADs 2022 30-province emission inventory
+2022,Sichuan,Medical and Pharmaceutical Products,0.491655,0.0,0.491655,CEADs 2022 30-province emission inventory
+2022,Sichuan,Chemical Fiber,0.098033,0.0,0.098033,CEADs 2022 30-province emission inventory
+2022,Sichuan,Rubber Products,0.105086,0.0,0.105086,CEADs 2022 30-province emission inventory
+2022,Sichuan,Plastic Products,0.103864,0.0,0.103864,CEADs 2022 30-province emission inventory
+2022,Sichuan,Nonmetal Mineral Products,56.225475,37.981478,18.243997,CEADs 2022 30-province emission inventory
+2022,Sichuan,Smelting and Pressing of Ferrous Metals,40.802079,0.0,40.802079,CEADs 2022 30-province emission inventory
+2022,Sichuan,Smelting and Pressing of Nonferrous Metals,1.7858,0.0,1.7858,CEADs 2022 30-province emission inventory
+2022,Sichuan,Metal Products,0.693177,0.0,0.693177,CEADs 2022 30-province emission inventory
+2022,Sichuan,Ordinary Machinery,1.884336,0.0,1.884336,CEADs 2022 30-province emission inventory
+2022,Sichuan,Equipment for Special Purposes,1.251699,0.0,1.251699,CEADs 2022 30-province emission inventory
+2022,Sichuan,Transportation Equipment,1.165742,0.0,1.165742,CEADs 2022 30-province emission inventory
+2022,Sichuan,Electric Equipment and Machinery,0.63234,0.0,0.63234,CEADs 2022 30-province emission inventory
+2022,Sichuan,Electronic and Telecommunications Equipment,0.195132,0.0,0.195132,CEADs 2022 30-province emission inventory
+2022,Sichuan,"Instruments, Meters, Cultural and Office Machinery",0.022774,0.0,0.022774,CEADs 2022 30-province emission inventory
+2022,Sichuan,Other Manufacturing Industry,0.086751,0.0,0.086751,CEADs 2022 30-province emission inventory
+2022,Sichuan,Scrap and waste,0.01923,0.0,0.01923,CEADs 2022 30-province emission inventory
+2022,Sichuan,"Production and Supply of Electric Power, Steam and Hot Water",77.617013,0.0,77.617013,CEADs 2022 30-province emission inventory
+2022,Sichuan,Production and Supply of Gas,0.492737,0.0,0.492737,CEADs 2022 30-province emission inventory
+2022,Sichuan,Production and Supply of Tap Water,0.02022,0.0,0.02022,CEADs 2022 30-province emission inventory
+2022,Sichuan,Construction,5.029211,0.0,5.029211,CEADs 2022 30-province emission inventory
+2022,Sichuan,"Transportation, Storage, Post and Telecommunication Services",29.737468,0.0,29.737468,CEADs 2022 30-province emission inventory
+2022,Sichuan,"Wholesale, Retail Trade and Catering Services",6.735271,0.0,6.735271,CEADs 2022 30-province emission inventory
+2022,Sichuan,Others,6.910676,0.0,6.910676,CEADs 2022 30-province emission inventory
+2022,Sichuan,Urban,19.727613,0.0,19.727613,CEADs 2022 30-province emission inventory
+2022,Sichuan,Rural,9.220391,0.0,9.220391,CEADs 2022 30-province emission inventory
+2022,Tianjin,TotalEmissions,152.678504,1.709568,150.968937,CEADs 2022 30-province emission inventory
+2022,Tianjin,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",1.267021,0.0,1.267021,CEADs 2022 30-province emission inventory
+2022,Tianjin,Coal Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Tianjin,Petroleum and Natural Gas Extraction,0.900445,0.0,0.900445,CEADs 2022 30-province emission inventory
+2022,Tianjin,Ferrous Metals Mining and Dressing,0.827886,0.0,0.827886,CEADs 2022 30-province emission inventory
+2022,Tianjin,Nonferrous Metals Mining and Dressing,1e-06,0.0,1e-06,CEADs 2022 30-province emission inventory
+2022,Tianjin,Nonmetal Minerals Mining and Dressing,0.00598,0.0,0.00598,CEADs 2022 30-province emission inventory
+2022,Tianjin,Other Minerals Mining and Dressing,0.621092,0.0,0.621092,CEADs 2022 30-province emission inventory
+2022,Tianjin,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Tianjin,Food Processing,0.102856,0.0,0.102856,CEADs 2022 30-province emission inventory
+2022,Tianjin,Food Production,0.198931,0.0,0.198931,CEADs 2022 30-province emission inventory
+2022,Tianjin,Beverage Production,0.04564,0.0,0.04564,CEADs 2022 30-province emission inventory
+2022,Tianjin,Tobacco Processing,0.004321,0.0,0.004321,CEADs 2022 30-province emission inventory
+2022,Tianjin,Textile Industry,0.052696,0.0,0.052696,CEADs 2022 30-province emission inventory
+2022,Tianjin,Garments and Other Fiber Products,0.007946,0.0,0.007946,CEADs 2022 30-province emission inventory
+2022,Tianjin,"Leather, Furs, Down and Related Products",0.002161,0.0,0.002161,CEADs 2022 30-province emission inventory
+2022,Tianjin,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.003984,0.0,0.003984,CEADs 2022 30-province emission inventory
+2022,Tianjin,Furniture Manufacturing,0.074128,0.0,0.074128,CEADs 2022 30-province emission inventory
+2022,Tianjin,Papermaking and Paper Products,0.115719,0.0,0.115719,CEADs 2022 30-province emission inventory
+2022,Tianjin,Printing and Record Medium Reproduction,0.027733,0.0,0.027733,CEADs 2022 30-province emission inventory
+2022,Tianjin,"Cultural, Educational and Sports Articles",0.010723,0.0,0.010723,CEADs 2022 30-province emission inventory
+2022,Tianjin,Petroleum Processing and Coking,4.739723,0.0,4.739723,CEADs 2022 30-province emission inventory
+2022,Tianjin,Raw Chemical Materials and Chemical Products,1.258134,0.0,1.258134,CEADs 2022 30-province emission inventory
+2022,Tianjin,Medical and Pharmaceutical Products,0.116384,0.0,0.116384,CEADs 2022 30-province emission inventory
+2022,Tianjin,Chemical Fiber,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Tianjin,Rubber Products,0.106772,0.0,0.106772,CEADs 2022 30-province emission inventory
+2022,Tianjin,Plastic Products,0.106772,0.0,0.106772,CEADs 2022 30-province emission inventory
+2022,Tianjin,Nonmetal Mineral Products,3.243963,1.709568,1.534396,CEADs 2022 30-province emission inventory
+2022,Tianjin,Smelting and Pressing of Ferrous Metals,39.946419,0.0,39.946419,CEADs 2022 30-province emission inventory
+2022,Tianjin,Smelting and Pressing of Nonferrous Metals,0.468414,0.0,0.468414,CEADs 2022 30-province emission inventory
+2022,Tianjin,Metal Products,0.763563,0.0,0.763563,CEADs 2022 30-province emission inventory
+2022,Tianjin,Ordinary Machinery,0.122136,0.0,0.122136,CEADs 2022 30-province emission inventory
+2022,Tianjin,Equipment for Special Purposes,0.059158,0.0,0.059158,CEADs 2022 30-province emission inventory
+2022,Tianjin,Transportation Equipment,0.484191,0.0,0.484191,CEADs 2022 30-province emission inventory
+2022,Tianjin,Electric Equipment and Machinery,0.340574,0.0,0.340574,CEADs 2022 30-province emission inventory
+2022,Tianjin,Electronic and Telecommunications Equipment,0.146708,0.0,0.146708,CEADs 2022 30-province emission inventory
+2022,Tianjin,"Instruments, Meters, Cultural and Office Machinery",0.002341,0.0,0.002341,CEADs 2022 30-province emission inventory
+2022,Tianjin,Other Manufacturing Industry,0.016167,0.0,0.016167,CEADs 2022 30-province emission inventory
+2022,Tianjin,Scrap and waste,0.063923,0.0,0.063923,CEADs 2022 30-province emission inventory
+2022,Tianjin,"Production and Supply of Electric Power, Steam and Hot Water",70.465608,0.0,70.465608,CEADs 2022 30-province emission inventory
+2022,Tianjin,Production and Supply of Gas,0.08698,0.0,0.08698,CEADs 2022 30-province emission inventory
+2022,Tianjin,Production and Supply of Tap Water,0.058791,0.0,0.058791,CEADs 2022 30-province emission inventory
+2022,Tianjin,Construction,3.636568,0.0,3.636568,CEADs 2022 30-province emission inventory
+2022,Tianjin,"Transportation, Storage, Post and Telecommunication Services",8.265164,0.0,8.265164,CEADs 2022 30-province emission inventory
+2022,Tianjin,"Wholesale, Retail Trade and Catering Services",2.55794,0.0,2.55794,CEADs 2022 30-province emission inventory
+2022,Tianjin,Others,2.89939,0.0,2.89939,CEADs 2022 30-province emission inventory
+2022,Tianjin,Urban,7.279722,0.0,7.279722,CEADs 2022 30-province emission inventory
+2022,Tianjin,Rural,1.173736,0.0,1.173736,CEADs 2022 30-province emission inventory
+2022,Ningxia,TotalEmissions,247.42305,4.845348,242.577702,CEADs 2022 30-province emission inventory
+2022,Ningxia,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0.227087,0.0,0.227087,CEADs 2022 30-province emission inventory
+2022,Ningxia,Coal Mining and Dressing,1.966284,0.0,1.966284,CEADs 2022 30-province emission inventory
+2022,Ningxia,Petroleum and Natural Gas Extraction,0.005916,0.0,0.005916,CEADs 2022 30-province emission inventory
+2022,Ningxia,Ferrous Metals Mining and Dressing,1.157024,0.0,1.157024,CEADs 2022 30-province emission inventory
+2022,Ningxia,Nonferrous Metals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Ningxia,Nonmetal Minerals Mining and Dressing,0.107087,0.0,0.107087,CEADs 2022 30-province emission inventory
+2022,Ningxia,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Ningxia,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Ningxia,Food Processing,0.015004,0.0,0.015004,CEADs 2022 30-province emission inventory
+2022,Ningxia,Food Production,0.318721,0.0,0.318721,CEADs 2022 30-province emission inventory
+2022,Ningxia,Beverage Production,0.011106,0.0,0.011106,CEADs 2022 30-province emission inventory
+2022,Ningxia,Tobacco Processing,0.001496,0.0,0.001496,CEADs 2022 30-province emission inventory
+2022,Ningxia,Textile Industry,0.005182,0.0,0.005182,CEADs 2022 30-province emission inventory
+2022,Ningxia,Garments and Other Fiber Products,0.000575,0.0,0.000575,CEADs 2022 30-province emission inventory
+2022,Ningxia,"Leather, Furs, Down and Related Products",0.000927,0.0,0.000927,CEADs 2022 30-province emission inventory
+2022,Ningxia,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.001296,0.0,0.001296,CEADs 2022 30-province emission inventory
+2022,Ningxia,Furniture Manufacturing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Ningxia,Papermaking and Paper Products,0.029784,0.0,0.029784,CEADs 2022 30-province emission inventory
+2022,Ningxia,Printing and Record Medium Reproduction,0.002386,0.0,0.002386,CEADs 2022 30-province emission inventory
+2022,Ningxia,"Cultural, Educational and Sports Articles",0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Ningxia,Petroleum Processing and Coking,8.545016,0.0,8.545016,CEADs 2022 30-province emission inventory
+2022,Ningxia,Raw Chemical Materials and Chemical Products,2.000909,0.0,2.000909,CEADs 2022 30-province emission inventory
+2022,Ningxia,Medical and Pharmaceutical Products,7e-05,0.0,7e-05,CEADs 2022 30-province emission inventory
+2022,Ningxia,Chemical Fiber,0.00094,0.0,0.00094,CEADs 2022 30-province emission inventory
+2022,Ningxia,Rubber Products,0.000139,0.0,0.000139,CEADs 2022 30-province emission inventory
+2022,Ningxia,Plastic Products,0.000139,0.0,0.000139,CEADs 2022 30-province emission inventory
+2022,Ningxia,Nonmetal Mineral Products,6.540756,4.845348,1.695408,CEADs 2022 30-province emission inventory
+2022,Ningxia,Smelting and Pressing of Ferrous Metals,19.038906,0.0,19.038906,CEADs 2022 30-province emission inventory
+2022,Ningxia,Smelting and Pressing of Nonferrous Metals,0.261659,0.0,0.261659,CEADs 2022 30-province emission inventory
+2022,Ningxia,Metal Products,0.026404,0.0,0.026404,CEADs 2022 30-province emission inventory
+2022,Ningxia,Ordinary Machinery,0.003994,0.0,0.003994,CEADs 2022 30-province emission inventory
+2022,Ningxia,Equipment for Special Purposes,0.005249,0.0,0.005249,CEADs 2022 30-province emission inventory
+2022,Ningxia,Transportation Equipment,0.004049,0.0,0.004049,CEADs 2022 30-province emission inventory
+2022,Ningxia,Electric Equipment and Machinery,0.004298,0.0,0.004298,CEADs 2022 30-province emission inventory
+2022,Ningxia,Electronic and Telecommunications Equipment,0.199289,0.0,0.199289,CEADs 2022 30-province emission inventory
+2022,Ningxia,"Instruments, Meters, Cultural and Office Machinery",0.0001,0.0,0.0001,CEADs 2022 30-province emission inventory
+2022,Ningxia,Other Manufacturing Industry,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Ningxia,Scrap and waste,0.00558,0.0,0.00558,CEADs 2022 30-province emission inventory
+2022,Ningxia,"Production and Supply of Electric Power, Steam and Hot Water",198.972314,0.0,198.972314,CEADs 2022 30-province emission inventory
+2022,Ningxia,Production and Supply of Gas,1.64305,0.0,1.64305,CEADs 2022 30-province emission inventory
+2022,Ningxia,Production and Supply of Tap Water,0.001172,0.0,0.001172,CEADs 2022 30-province emission inventory
+2022,Ningxia,Construction,0.706729,0.0,0.706729,CEADs 2022 30-province emission inventory
+2022,Ningxia,"Transportation, Storage, Post and Telecommunication Services",3.397705,0.0,3.397705,CEADs 2022 30-province emission inventory
+2022,Ningxia,"Wholesale, Retail Trade and Catering Services",0.251249,0.0,0.251249,CEADs 2022 30-province emission inventory
+2022,Ningxia,Others,0.318217,0.0,0.318217,CEADs 2022 30-province emission inventory
+2022,Ningxia,Urban,0.890246,0.0,0.890246,CEADs 2022 30-province emission inventory
+2022,Ningxia,Rural,0.754993,0.0,0.754993,CEADs 2022 30-province emission inventory
+2022,Anhui,TotalEmissions,441.077219,41.297166,399.780053,CEADs 2022 30-province emission inventory
+2022,Anhui,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",3.531678,0.0,3.531678,CEADs 2022 30-province emission inventory
+2022,Anhui,Coal Mining and Dressing,12.324551,0.0,12.324551,CEADs 2022 30-province emission inventory
+2022,Anhui,Petroleum and Natural Gas Extraction,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Anhui,Ferrous Metals Mining and Dressing,0.063469,0.0,0.063469,CEADs 2022 30-province emission inventory
+2022,Anhui,Nonferrous Metals Mining and Dressing,0.016902,0.0,0.016902,CEADs 2022 30-province emission inventory
+2022,Anhui,Nonmetal Minerals Mining and Dressing,0.211279,0.0,0.211279,CEADs 2022 30-province emission inventory
+2022,Anhui,Other Minerals Mining and Dressing,0.003298,0.0,0.003298,CEADs 2022 30-province emission inventory
+2022,Anhui,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Anhui,Food Processing,0.300184,0.0,0.300184,CEADs 2022 30-province emission inventory
+2022,Anhui,Food Production,0.179342,0.0,0.179342,CEADs 2022 30-province emission inventory
+2022,Anhui,Beverage Production,0.176579,0.0,0.176579,CEADs 2022 30-province emission inventory
+2022,Anhui,Tobacco Processing,0.034678,0.0,0.034678,CEADs 2022 30-province emission inventory
+2022,Anhui,Textile Industry,0.198162,0.0,0.198162,CEADs 2022 30-province emission inventory
+2022,Anhui,Garments and Other Fiber Products,0.048808,0.0,0.048808,CEADs 2022 30-province emission inventory
+2022,Anhui,"Leather, Furs, Down and Related Products",0.040808,0.0,0.040808,CEADs 2022 30-province emission inventory
+2022,Anhui,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.022565,0.0,0.022565,CEADs 2022 30-province emission inventory
+2022,Anhui,Furniture Manufacturing,0.008977,0.0,0.008977,CEADs 2022 30-province emission inventory
+2022,Anhui,Papermaking and Paper Products,0.41598,0.0,0.41598,CEADs 2022 30-province emission inventory
+2022,Anhui,Printing and Record Medium Reproduction,0.089142,0.0,0.089142,CEADs 2022 30-province emission inventory
+2022,Anhui,"Cultural, Educational and Sports Articles",0.028397,0.0,0.028397,CEADs 2022 30-province emission inventory
+2022,Anhui,Petroleum Processing and Coking,0.890101,0.0,0.890101,CEADs 2022 30-province emission inventory
+2022,Anhui,Raw Chemical Materials and Chemical Products,0.740023,0.0,0.740023,CEADs 2022 30-province emission inventory
+2022,Anhui,Medical and Pharmaceutical Products,0.111347,0.0,0.111347,CEADs 2022 30-province emission inventory
+2022,Anhui,Chemical Fiber,0.045479,0.0,0.045479,CEADs 2022 30-province emission inventory
+2022,Anhui,Rubber Products,0.38014,0.0,0.38014,CEADs 2022 30-province emission inventory
+2022,Anhui,Plastic Products,0.029994,0.0,0.029994,CEADs 2022 30-province emission inventory
+2022,Anhui,Nonmetal Mineral Products,51.5769,41.297166,10.279734,CEADs 2022 30-province emission inventory
+2022,Anhui,Smelting and Pressing of Ferrous Metals,58.16042,0.0,58.16042,CEADs 2022 30-province emission inventory
+2022,Anhui,Smelting and Pressing of Nonferrous Metals,0.795553,0.0,0.795553,CEADs 2022 30-province emission inventory
+2022,Anhui,Metal Products,1.149378,0.0,1.149378,CEADs 2022 30-province emission inventory
+2022,Anhui,Ordinary Machinery,0.603896,0.0,0.603896,CEADs 2022 30-province emission inventory
+2022,Anhui,Equipment for Special Purposes,0.12717,0.0,0.12717,CEADs 2022 30-province emission inventory
+2022,Anhui,Transportation Equipment,0.48992,0.0,0.48992,CEADs 2022 30-province emission inventory
+2022,Anhui,Electric Equipment and Machinery,0.357907,0.0,0.357907,CEADs 2022 30-province emission inventory
+2022,Anhui,Electronic and Telecommunications Equipment,0.405868,0.0,0.405868,CEADs 2022 30-province emission inventory
+2022,Anhui,"Instruments, Meters, Cultural and Office Machinery",0.011855,0.0,0.011855,CEADs 2022 30-province emission inventory
+2022,Anhui,Other Manufacturing Industry,0.010962,0.0,0.010962,CEADs 2022 30-province emission inventory
+2022,Anhui,Scrap and waste,0.076822,0.0,0.076822,CEADs 2022 30-province emission inventory
+2022,Anhui,"Production and Supply of Electric Power, Steam and Hot Water",261.247775,0.0,261.247775,CEADs 2022 30-province emission inventory
+2022,Anhui,Production and Supply of Gas,0.056589,0.0,0.056589,CEADs 2022 30-province emission inventory
+2022,Anhui,Production and Supply of Tap Water,0.025671,0.0,0.025671,CEADs 2022 30-province emission inventory
+2022,Anhui,Construction,3.601603,0.0,3.601603,CEADs 2022 30-province emission inventory
+2022,Anhui,"Transportation, Storage, Post and Telecommunication Services",18.868663,0.0,18.868663,CEADs 2022 30-province emission inventory
+2022,Anhui,"Wholesale, Retail Trade and Catering Services",3.343554,0.0,3.343554,CEADs 2022 30-province emission inventory
+2022,Anhui,Others,5.002778,0.0,5.002778,CEADs 2022 30-province emission inventory
+2022,Anhui,Urban,11.019399,0.0,11.019399,CEADs 2022 30-province emission inventory
+2022,Anhui,Rural,4.252649,0.0,4.252649,CEADs 2022 30-province emission inventory
+2022,Shandong,TotalEmissions,920.905304,39.296443,881.608861,CEADs 2022 30-province emission inventory
+2022,Shandong,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",3.856205,0.0,3.856205,CEADs 2022 30-province emission inventory
+2022,Shandong,Coal Mining and Dressing,6.446298,0.0,6.446298,CEADs 2022 30-province emission inventory
+2022,Shandong,Petroleum and Natural Gas Extraction,1.253754,0.0,1.253754,CEADs 2022 30-province emission inventory
+2022,Shandong,Ferrous Metals Mining and Dressing,0.678503,0.0,0.678503,CEADs 2022 30-province emission inventory
+2022,Shandong,Nonferrous Metals Mining and Dressing,0.038372,0.0,0.038372,CEADs 2022 30-province emission inventory
+2022,Shandong,Nonmetal Minerals Mining and Dressing,0.029016,0.0,0.029016,CEADs 2022 30-province emission inventory
+2022,Shandong,Other Minerals Mining and Dressing,0.076982,0.0,0.076982,CEADs 2022 30-province emission inventory
+2022,Shandong,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shandong,Food Processing,3.278679,0.0,3.278679,CEADs 2022 30-province emission inventory
+2022,Shandong,Food Production,1.726069,0.0,1.726069,CEADs 2022 30-province emission inventory
+2022,Shandong,Beverage Production,0.414376,0.0,0.414376,CEADs 2022 30-province emission inventory
+2022,Shandong,Tobacco Processing,0.036035,0.0,0.036035,CEADs 2022 30-province emission inventory
+2022,Shandong,Textile Industry,2.422762,0.0,2.422762,CEADs 2022 30-province emission inventory
+2022,Shandong,Garments and Other Fiber Products,0.170683,0.0,0.170683,CEADs 2022 30-province emission inventory
+2022,Shandong,"Leather, Furs, Down and Related Products",0.099342,0.0,0.099342,CEADs 2022 30-province emission inventory
+2022,Shandong,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.659216,0.0,0.659216,CEADs 2022 30-province emission inventory
+2022,Shandong,Furniture Manufacturing,0.078432,0.0,0.078432,CEADs 2022 30-province emission inventory
+2022,Shandong,Papermaking and Paper Products,3.050809,0.0,3.050809,CEADs 2022 30-province emission inventory
+2022,Shandong,Printing and Record Medium Reproduction,0.104701,0.0,0.104701,CEADs 2022 30-province emission inventory
+2022,Shandong,"Cultural, Educational and Sports Articles",0.15221,0.0,0.15221,CEADs 2022 30-province emission inventory
+2022,Shandong,Petroleum Processing and Coking,44.192468,0.0,44.192468,CEADs 2022 30-province emission inventory
+2022,Shandong,Raw Chemical Materials and Chemical Products,7.081008,0.0,7.081008,CEADs 2022 30-province emission inventory
+2022,Shandong,Medical and Pharmaceutical Products,0.560602,0.0,0.560602,CEADs 2022 30-province emission inventory
+2022,Shandong,Chemical Fiber,0.11183,0.0,0.11183,CEADs 2022 30-province emission inventory
+2022,Shandong,Rubber Products,0.192677,0.0,0.192677,CEADs 2022 30-province emission inventory
+2022,Shandong,Plastic Products,0.198307,0.0,0.198307,CEADs 2022 30-province emission inventory
+2022,Shandong,Nonmetal Mineral Products,60.028398,39.296443,20.731955,CEADs 2022 30-province emission inventory
+2022,Shandong,Smelting and Pressing of Ferrous Metals,107.561432,0.0,107.561432,CEADs 2022 30-province emission inventory
+2022,Shandong,Smelting and Pressing of Nonferrous Metals,48.320127,0.0,48.320127,CEADs 2022 30-province emission inventory
+2022,Shandong,Metal Products,7.375571,0.0,7.375571,CEADs 2022 30-province emission inventory
+2022,Shandong,Ordinary Machinery,1.770516,0.0,1.770516,CEADs 2022 30-province emission inventory
+2022,Shandong,Equipment for Special Purposes,0.601863,0.0,0.601863,CEADs 2022 30-province emission inventory
+2022,Shandong,Transportation Equipment,1.556054,0.0,1.556054,CEADs 2022 30-province emission inventory
+2022,Shandong,Electric Equipment and Machinery,0.73041,0.0,0.73041,CEADs 2022 30-province emission inventory
+2022,Shandong,Electronic and Telecommunications Equipment,0.693088,0.0,0.693088,CEADs 2022 30-province emission inventory
+2022,Shandong,"Instruments, Meters, Cultural and Office Machinery",0.020918,0.0,0.020918,CEADs 2022 30-province emission inventory
+2022,Shandong,Other Manufacturing Industry,0.254887,0.0,0.254887,CEADs 2022 30-province emission inventory
+2022,Shandong,Scrap and waste,0.239415,0.0,0.239415,CEADs 2022 30-province emission inventory
+2022,Shandong,"Production and Supply of Electric Power, Steam and Hot Water",530.682958,0.0,530.682958,CEADs 2022 30-province emission inventory
+2022,Shandong,Production and Supply of Gas,0.56737,0.0,0.56737,CEADs 2022 30-province emission inventory
+2022,Shandong,Production and Supply of Tap Water,0.297044,0.0,0.297044,CEADs 2022 30-province emission inventory
+2022,Shandong,Construction,2.452656,0.0,2.452656,CEADs 2022 30-province emission inventory
+2022,Shandong,"Transportation, Storage, Post and Telecommunication Services",37.104615,0.0,37.104615,CEADs 2022 30-province emission inventory
+2022,Shandong,"Wholesale, Retail Trade and Catering Services",7.639966,0.0,7.639966,CEADs 2022 30-province emission inventory
+2022,Shandong,Others,4.933012,0.0,4.933012,CEADs 2022 30-province emission inventory
+2022,Shandong,Urban,21.338272,0.0,21.338272,CEADs 2022 30-province emission inventory
+2022,Shandong,Rural,9.827396,0.0,9.827396,CEADs 2022 30-province emission inventory
+2022,Shanxi,TotalEmissions,629.336654,13.945255,615.3914,CEADs 2022 30-province emission inventory
+2022,Shanxi,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",3.438897,0.0,3.438897,CEADs 2022 30-province emission inventory
+2022,Shanxi,Coal Mining and Dressing,8.554511,0.0,8.554511,CEADs 2022 30-province emission inventory
+2022,Shanxi,Petroleum and Natural Gas Extraction,0.045595,0.0,0.045595,CEADs 2022 30-province emission inventory
+2022,Shanxi,Ferrous Metals Mining and Dressing,0.15665,0.0,0.15665,CEADs 2022 30-province emission inventory
+2022,Shanxi,Nonferrous Metals Mining and Dressing,0.021414,0.0,0.021414,CEADs 2022 30-province emission inventory
+2022,Shanxi,Nonmetal Minerals Mining and Dressing,0.037856,0.0,0.037856,CEADs 2022 30-province emission inventory
+2022,Shanxi,Other Minerals Mining and Dressing,0.003647,0.0,0.003647,CEADs 2022 30-province emission inventory
+2022,Shanxi,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shanxi,Food Processing,0.148308,0.0,0.148308,CEADs 2022 30-province emission inventory
+2022,Shanxi,Food Production,0.076953,0.0,0.076953,CEADs 2022 30-province emission inventory
+2022,Shanxi,Beverage Production,0.124074,0.0,0.124074,CEADs 2022 30-province emission inventory
+2022,Shanxi,Tobacco Processing,0.002172,0.0,0.002172,CEADs 2022 30-province emission inventory
+2022,Shanxi,Textile Industry,0.012163,0.0,0.012163,CEADs 2022 30-province emission inventory
+2022,Shanxi,Garments and Other Fiber Products,0.001161,0.0,0.001161,CEADs 2022 30-province emission inventory
+2022,Shanxi,"Leather, Furs, Down and Related Products",0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shanxi,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",1e-06,0.0,1e-06,CEADs 2022 30-province emission inventory
+2022,Shanxi,Furniture Manufacturing,1.4e-05,0.0,1.4e-05,CEADs 2022 30-province emission inventory
+2022,Shanxi,Papermaking and Paper Products,0.16071,0.0,0.16071,CEADs 2022 30-province emission inventory
+2022,Shanxi,Printing and Record Medium Reproduction,0.002227,0.0,0.002227,CEADs 2022 30-province emission inventory
+2022,Shanxi,"Cultural, Educational and Sports Articles",0.000852,0.0,0.000852,CEADs 2022 30-province emission inventory
+2022,Shanxi,Petroleum Processing and Coking,37.148547,0.0,37.148547,CEADs 2022 30-province emission inventory
+2022,Shanxi,Raw Chemical Materials and Chemical Products,0.976954,0.0,0.976954,CEADs 2022 30-province emission inventory
+2022,Shanxi,Medical and Pharmaceutical Products,0.037609,0.0,0.037609,CEADs 2022 30-province emission inventory
+2022,Shanxi,Chemical Fiber,0.003209,0.0,0.003209,CEADs 2022 30-province emission inventory
+2022,Shanxi,Rubber Products,0.014271,0.0,0.014271,CEADs 2022 30-province emission inventory
+2022,Shanxi,Plastic Products,0.013885,0.0,0.013885,CEADs 2022 30-province emission inventory
+2022,Shanxi,Nonmetal Mineral Products,22.197881,13.945255,8.252627,CEADs 2022 30-province emission inventory
+2022,Shanxi,Smelting and Pressing of Ferrous Metals,101.770139,0.0,101.770139,CEADs 2022 30-province emission inventory
+2022,Shanxi,Smelting and Pressing of Nonferrous Metals,13.545005,0.0,13.545005,CEADs 2022 30-province emission inventory
+2022,Shanxi,Metal Products,1.228249,0.0,1.228249,CEADs 2022 30-province emission inventory
+2022,Shanxi,Ordinary Machinery,0.281244,0.0,0.281244,CEADs 2022 30-province emission inventory
+2022,Shanxi,Equipment for Special Purposes,6.461441,0.0,6.461441,CEADs 2022 30-province emission inventory
+2022,Shanxi,Transportation Equipment,0.100899,0.0,0.100899,CEADs 2022 30-province emission inventory
+2022,Shanxi,Electric Equipment and Machinery,0.015182,0.0,0.015182,CEADs 2022 30-province emission inventory
+2022,Shanxi,Electronic and Telecommunications Equipment,0.044708,0.0,0.044708,CEADs 2022 30-province emission inventory
+2022,Shanxi,"Instruments, Meters, Cultural and Office Machinery",0.000878,0.0,0.000878,CEADs 2022 30-province emission inventory
+2022,Shanxi,Other Manufacturing Industry,2e-06,0.0,2e-06,CEADs 2022 30-province emission inventory
+2022,Shanxi,Scrap and waste,0.022434,0.0,0.022434,CEADs 2022 30-province emission inventory
+2022,Shanxi,"Production and Supply of Electric Power, Steam and Hot Water",403.757314,0.0,403.757314,CEADs 2022 30-province emission inventory
+2022,Shanxi,Production and Supply of Gas,0.199722,0.0,0.199722,CEADs 2022 30-province emission inventory
+2022,Shanxi,Production and Supply of Tap Water,0.000905,0.0,0.000905,CEADs 2022 30-province emission inventory
+2022,Shanxi,Construction,1.732636,0.0,1.732636,CEADs 2022 30-province emission inventory
+2022,Shanxi,"Transportation, Storage, Post and Telecommunication Services",14.285829,0.0,14.285829,CEADs 2022 30-province emission inventory
+2022,Shanxi,"Wholesale, Retail Trade and Catering Services",1.398787,0.0,1.398787,CEADs 2022 30-province emission inventory
+2022,Shanxi,Others,1.47897,0.0,1.47897,CEADs 2022 30-province emission inventory
+2022,Shanxi,Urban,3.975777,0.0,3.975777,CEADs 2022 30-province emission inventory
+2022,Shanxi,Rural,5.856972,0.0,5.856972,CEADs 2022 30-province emission inventory
+2022,Guangdong,TotalEmissions,619.35386,49.874225,569.479635,CEADs 2022 30-province emission inventory
+2022,Guangdong,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",5.382349,0.0,5.382349,CEADs 2022 30-province emission inventory
+2022,Guangdong,Coal Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Guangdong,Petroleum and Natural Gas Extraction,2.495176,0.0,2.495176,CEADs 2022 30-province emission inventory
+2022,Guangdong,Ferrous Metals Mining and Dressing,0.201224,0.0,0.201224,CEADs 2022 30-province emission inventory
+2022,Guangdong,Nonferrous Metals Mining and Dressing,0.013835,0.0,0.013835,CEADs 2022 30-province emission inventory
+2022,Guangdong,Nonmetal Minerals Mining and Dressing,0.079927,0.0,0.079927,CEADs 2022 30-province emission inventory
+2022,Guangdong,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Guangdong,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Guangdong,Food Processing,0.424779,0.0,0.424779,CEADs 2022 30-province emission inventory
+2022,Guangdong,Food Production,0.286329,0.0,0.286329,CEADs 2022 30-province emission inventory
+2022,Guangdong,Beverage Production,0.148875,0.0,0.148875,CEADs 2022 30-province emission inventory
+2022,Guangdong,Tobacco Processing,0.029272,0.0,0.029272,CEADs 2022 30-province emission inventory
+2022,Guangdong,Textile Industry,0.846869,0.0,0.846869,CEADs 2022 30-province emission inventory
+2022,Guangdong,Garments and Other Fiber Products,0.331626,0.0,0.331626,CEADs 2022 30-province emission inventory
+2022,Guangdong,"Leather, Furs, Down and Related Products",0.147852,0.0,0.147852,CEADs 2022 30-province emission inventory
+2022,Guangdong,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.05605,0.0,0.05605,CEADs 2022 30-province emission inventory
+2022,Guangdong,Furniture Manufacturing,0.143602,0.0,0.143602,CEADs 2022 30-province emission inventory
+2022,Guangdong,Papermaking and Paper Products,1.691504,0.0,1.691504,CEADs 2022 30-province emission inventory
+2022,Guangdong,Printing and Record Medium Reproduction,0.217493,0.0,0.217493,CEADs 2022 30-province emission inventory
+2022,Guangdong,"Cultural, Educational and Sports Articles",0.238444,0.0,0.238444,CEADs 2022 30-province emission inventory
+2022,Guangdong,Petroleum Processing and Coking,8.108553,0.0,8.108553,CEADs 2022 30-province emission inventory
+2022,Guangdong,Raw Chemical Materials and Chemical Products,0.507353,0.0,0.507353,CEADs 2022 30-province emission inventory
+2022,Guangdong,Medical and Pharmaceutical Products,0.112658,0.0,0.112658,CEADs 2022 30-province emission inventory
+2022,Guangdong,Chemical Fiber,0.103147,0.0,0.103147,CEADs 2022 30-province emission inventory
+2022,Guangdong,Rubber Products,0.085713,0.0,0.085713,CEADs 2022 30-province emission inventory
+2022,Guangdong,Plastic Products,0.421102,0.0,0.421102,CEADs 2022 30-province emission inventory
+2022,Guangdong,Nonmetal Mineral Products,57.74448,49.874225,7.870255,CEADs 2022 30-province emission inventory
+2022,Guangdong,Smelting and Pressing of Ferrous Metals,34.728753,0.0,34.728753,CEADs 2022 30-province emission inventory
+2022,Guangdong,Smelting and Pressing of Nonferrous Metals,14.024135,0.0,14.024135,CEADs 2022 30-province emission inventory
+2022,Guangdong,Metal Products,1.300446,0.0,1.300446,CEADs 2022 30-province emission inventory
+2022,Guangdong,Ordinary Machinery,1.713649,0.0,1.713649,CEADs 2022 30-province emission inventory
+2022,Guangdong,Equipment for Special Purposes,0.179581,0.0,0.179581,CEADs 2022 30-province emission inventory
+2022,Guangdong,Transportation Equipment,0.675502,0.0,0.675502,CEADs 2022 30-province emission inventory
+2022,Guangdong,Electric Equipment and Machinery,1.135286,0.0,1.135286,CEADs 2022 30-province emission inventory
+2022,Guangdong,Electronic and Telecommunications Equipment,1.152934,0.0,1.152934,CEADs 2022 30-province emission inventory
+2022,Guangdong,"Instruments, Meters, Cultural and Office Machinery",0.116478,0.0,0.116478,CEADs 2022 30-province emission inventory
+2022,Guangdong,Other Manufacturing Industry,0.174311,0.0,0.174311,CEADs 2022 30-province emission inventory
+2022,Guangdong,Scrap and waste,0.107451,0.0,0.107451,CEADs 2022 30-province emission inventory
+2022,Guangdong,"Production and Supply of Electric Power, Steam and Hot Water",379.170812,0.0,379.170812,CEADs 2022 30-province emission inventory
+2022,Guangdong,Production and Supply of Gas,2.027715,0.0,2.027715,CEADs 2022 30-province emission inventory
+2022,Guangdong,Production and Supply of Tap Water,0.056465,0.0,0.056465,CEADs 2022 30-province emission inventory
+2022,Guangdong,Construction,1.473243,0.0,1.473243,CEADs 2022 30-province emission inventory
+2022,Guangdong,"Transportation, Storage, Post and Telecommunication Services",46.552409,0.0,46.552409,CEADs 2022 30-province emission inventory
+2022,Guangdong,"Wholesale, Retail Trade and Catering Services",12.53857,0.0,12.53857,CEADs 2022 30-province emission inventory
+2022,Guangdong,Others,2.803182,0.0,2.803182,CEADs 2022 30-province emission inventory
+2022,Guangdong,Urban,26.252811,0.0,26.252811,CEADs 2022 30-province emission inventory
+2022,Guangdong,Rural,13.351915,0.0,13.351915,CEADs 2022 30-province emission inventory
+2022,Guangxi,TotalEmissions,279.107504,30.288657,248.818848,CEADs 2022 30-province emission inventory
+2022,Guangxi,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",2.722422,0.0,2.722422,CEADs 2022 30-province emission inventory
+2022,Guangxi,Coal Mining and Dressing,0.094864,0.0,0.094864,CEADs 2022 30-province emission inventory
+2022,Guangxi,Petroleum and Natural Gas Extraction,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Guangxi,Ferrous Metals Mining and Dressing,0.267555,0.0,0.267555,CEADs 2022 30-province emission inventory
+2022,Guangxi,Nonferrous Metals Mining and Dressing,0.142323,0.0,0.142323,CEADs 2022 30-province emission inventory
+2022,Guangxi,Nonmetal Minerals Mining and Dressing,0.092304,0.0,0.092304,CEADs 2022 30-province emission inventory
+2022,Guangxi,Other Minerals Mining and Dressing,1e-05,0.0,1e-05,CEADs 2022 30-province emission inventory
+2022,Guangxi,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Guangxi,Food Processing,4.554429,0.0,4.554429,CEADs 2022 30-province emission inventory
+2022,Guangxi,Food Production,0.235866,0.0,0.235866,CEADs 2022 30-province emission inventory
+2022,Guangxi,Beverage Production,0.853472,0.0,0.853472,CEADs 2022 30-province emission inventory
+2022,Guangxi,Tobacco Processing,0.045639,0.0,0.045639,CEADs 2022 30-province emission inventory
+2022,Guangxi,Textile Industry,0.144822,0.0,0.144822,CEADs 2022 30-province emission inventory
+2022,Guangxi,Garments and Other Fiber Products,0.001838,0.0,0.001838,CEADs 2022 30-province emission inventory
+2022,Guangxi,"Leather, Furs, Down and Related Products",0.036538,0.0,0.036538,CEADs 2022 30-province emission inventory
+2022,Guangxi,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.140517,0.0,0.140517,CEADs 2022 30-province emission inventory
+2022,Guangxi,Furniture Manufacturing,0.003172,0.0,0.003172,CEADs 2022 30-province emission inventory
+2022,Guangxi,Papermaking and Paper Products,1.828008,0.0,1.828008,CEADs 2022 30-province emission inventory
+2022,Guangxi,Printing and Record Medium Reproduction,0.003262,0.0,0.003262,CEADs 2022 30-province emission inventory
+2022,Guangxi,"Cultural, Educational and Sports Articles",0.000231,0.0,0.000231,CEADs 2022 30-province emission inventory
+2022,Guangxi,Petroleum Processing and Coking,1.532785,0.0,1.532785,CEADs 2022 30-province emission inventory
+2022,Guangxi,Raw Chemical Materials and Chemical Products,0.277034,0.0,0.277034,CEADs 2022 30-province emission inventory
+2022,Guangxi,Medical and Pharmaceutical Products,0.19215,0.0,0.19215,CEADs 2022 30-province emission inventory
+2022,Guangxi,Chemical Fiber,4e-06,0.0,4e-06,CEADs 2022 30-province emission inventory
+2022,Guangxi,Rubber Products,0.000249,0.0,0.000249,CEADs 2022 30-province emission inventory
+2022,Guangxi,Plastic Products,0.001062,0.0,0.001062,CEADs 2022 30-province emission inventory
+2022,Guangxi,Nonmetal Mineral Products,44.944901,30.288657,14.656244,CEADs 2022 30-province emission inventory
+2022,Guangxi,Smelting and Pressing of Ferrous Metals,49.178297,0.0,49.178297,CEADs 2022 30-province emission inventory
+2022,Guangxi,Smelting and Pressing of Nonferrous Metals,28.244636,0.0,28.244636,CEADs 2022 30-province emission inventory
+2022,Guangxi,Metal Products,0.255776,0.0,0.255776,CEADs 2022 30-province emission inventory
+2022,Guangxi,Ordinary Machinery,0.198818,0.0,0.198818,CEADs 2022 30-province emission inventory
+2022,Guangxi,Equipment for Special Purposes,0.076037,0.0,0.076037,CEADs 2022 30-province emission inventory
+2022,Guangxi,Transportation Equipment,0.551707,0.0,0.551707,CEADs 2022 30-province emission inventory
+2022,Guangxi,Electric Equipment and Machinery,0.032421,0.0,0.032421,CEADs 2022 30-province emission inventory
+2022,Guangxi,Electronic and Telecommunications Equipment,0.00488,0.0,0.00488,CEADs 2022 30-province emission inventory
+2022,Guangxi,"Instruments, Meters, Cultural and Office Machinery",0.000487,0.0,0.000487,CEADs 2022 30-province emission inventory
+2022,Guangxi,Other Manufacturing Industry,0.007927,0.0,0.007927,CEADs 2022 30-province emission inventory
+2022,Guangxi,Scrap and waste,0.010283,0.0,0.010283,CEADs 2022 30-province emission inventory
+2022,Guangxi,"Production and Supply of Electric Power, Steam and Hot Water",114.792395,0.0,114.792395,CEADs 2022 30-province emission inventory
+2022,Guangxi,Production and Supply of Gas,0.115974,0.0,0.115974,CEADs 2022 30-province emission inventory
+2022,Guangxi,Production and Supply of Tap Water,0.002944,0.0,0.002944,CEADs 2022 30-province emission inventory
+2022,Guangxi,Construction,1.168117,0.0,1.168117,CEADs 2022 30-province emission inventory
+2022,Guangxi,"Transportation, Storage, Post and Telecommunication Services",18.287143,0.0,18.287143,CEADs 2022 30-province emission inventory
+2022,Guangxi,"Wholesale, Retail Trade and Catering Services",1.67442,0.0,1.67442,CEADs 2022 30-province emission inventory
+2022,Guangxi,Others,0.7087,0.0,0.7087,CEADs 2022 30-province emission inventory
+2022,Guangxi,Urban,3.946332,0.0,3.946332,CEADs 2022 30-province emission inventory
+2022,Guangxi,Rural,1.734756,0.0,1.734756,CEADs 2022 30-province emission inventory
+2022,Xinjiang,TotalEmissions,524.476394,11.268015,513.208379,CEADs 2022 30-province emission inventory
+2022,Xinjiang,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",5.074176,0.0,5.074176,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Coal Mining and Dressing,3.900279,0.0,3.900279,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Petroleum and Natural Gas Extraction,11.378457,0.0,11.378457,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Ferrous Metals Mining and Dressing,0.119995,0.0,0.119995,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Nonferrous Metals Mining and Dressing,0.093121,0.0,0.093121,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Nonmetal Minerals Mining and Dressing,0.099213,0.0,0.099213,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Other Minerals Mining and Dressing,1.0839,0.0,1.0839,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Food Processing,0.365603,0.0,0.365603,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Food Production,0.297149,0.0,0.297149,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Beverage Production,0.060157,0.0,0.060157,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Tobacco Processing,0.005791,0.0,0.005791,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Textile Industry,0.033916,0.0,0.033916,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Garments and Other Fiber Products,0.003838,0.0,0.003838,CEADs 2022 30-province emission inventory
+2022,Xinjiang,"Leather, Furs, Down and Related Products",0.000257,0.0,0.000257,CEADs 2022 30-province emission inventory
+2022,Xinjiang,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.829506,0.0,0.829506,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Furniture Manufacturing,0.001585,0.0,0.001585,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Papermaking and Paper Products,0.048395,0.0,0.048395,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Printing and Record Medium Reproduction,0.000826,0.0,0.000826,CEADs 2022 30-province emission inventory
+2022,Xinjiang,"Cultural, Educational and Sports Articles",0.000514,0.0,0.000514,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Petroleum Processing and Coking,16.503267,0.0,16.503267,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Raw Chemical Materials and Chemical Products,4.594581,0.0,4.594581,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Medical and Pharmaceutical Products,0.001621,0.0,0.001621,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Chemical Fiber,0.00083,0.0,0.00083,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Rubber Products,0.004685,0.0,0.004685,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Plastic Products,0.004685,0.0,0.004685,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Nonmetal Mineral Products,13.470938,11.268015,2.202923,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Smelting and Pressing of Ferrous Metals,27.557465,0.0,27.557465,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Smelting and Pressing of Nonferrous Metals,4.956199,0.0,4.956199,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Metal Products,0.065483,0.0,0.065483,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Ordinary Machinery,0.003686,0.0,0.003686,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Equipment for Special Purposes,0.039449,0.0,0.039449,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Transportation Equipment,0.004741,0.0,0.004741,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Electric Equipment and Machinery,0.018898,0.0,0.018898,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Electronic and Telecommunications Equipment,3.3e-05,0.0,3.3e-05,CEADs 2022 30-province emission inventory
+2022,Xinjiang,"Instruments, Meters, Cultural and Office Machinery",0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Other Manufacturing Industry,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Scrap and waste,0.014995,0.0,0.014995,CEADs 2022 30-province emission inventory
+2022,Xinjiang,"Production and Supply of Electric Power, Steam and Hot Water",398.170143,0.0,398.170143,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Production and Supply of Gas,1.617799,0.0,1.617799,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Production and Supply of Tap Water,0.023557,0.0,0.023557,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Construction,1.077201,0.0,1.077201,CEADs 2022 30-province emission inventory
+2022,Xinjiang,"Transportation, Storage, Post and Telecommunication Services",17.630695,0.0,17.630695,CEADs 2022 30-province emission inventory
+2022,Xinjiang,"Wholesale, Retail Trade and Catering Services",2.406061,0.0,2.406061,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Others,1.620086,0.0,1.620086,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Urban,6.010974,0.0,6.010974,CEADs 2022 30-province emission inventory
+2022,Xinjiang,Rural,5.281646,0.0,5.281646,CEADs 2022 30-province emission inventory
+2022,Jiangsu,TotalEmissions,821.345906,41.283479,780.062427,CEADs 2022 30-province emission inventory
+2022,Jiangsu,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",7.151076,0.0,7.151076,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Coal Mining and Dressing,3.074196,0.0,3.074196,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Petroleum and Natural Gas Extraction,0.161795,0.0,0.161795,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Ferrous Metals Mining and Dressing,0.27465,0.0,0.27465,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Nonferrous Metals Mining and Dressing,0.000526,0.0,0.000526,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Nonmetal Minerals Mining and Dressing,0.190381,0.0,0.190381,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Food Processing,0.24581,0.0,0.24581,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Food Production,1.169063,0.0,1.169063,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Beverage Production,0.396975,0.0,0.396975,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Tobacco Processing,0.04508,0.0,0.04508,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Textile Industry,1.728393,0.0,1.728393,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Garments and Other Fiber Products,0.35109,0.0,0.35109,CEADs 2022 30-province emission inventory
+2022,Jiangsu,"Leather, Furs, Down and Related Products",0.026076,0.0,0.026076,CEADs 2022 30-province emission inventory
+2022,Jiangsu,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.251819,0.0,0.251819,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Furniture Manufacturing,0.0228,0.0,0.0228,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Papermaking and Paper Products,1.875257,0.0,1.875257,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Printing and Record Medium Reproduction,0.049228,0.0,0.049228,CEADs 2022 30-province emission inventory
+2022,Jiangsu,"Cultural, Educational and Sports Articles",0.188692,0.0,0.188692,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Petroleum Processing and Coking,3.269764,0.0,3.269764,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Raw Chemical Materials and Chemical Products,14.286001,0.0,14.286001,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Medical and Pharmaceutical Products,0.149631,0.0,0.149631,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Chemical Fiber,2.139425,0.0,2.139425,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Rubber Products,0.24761,0.0,0.24761,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Plastic Products,0.218003,0.0,0.218003,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Nonmetal Mineral Products,49.770202,41.283479,8.486724,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Smelting and Pressing of Ferrous Metals,177.929541,0.0,177.929541,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Smelting and Pressing of Nonferrous Metals,1.665313,0.0,1.665313,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Metal Products,1.152991,0.0,1.152991,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Ordinary Machinery,5.832462,0.0,5.832462,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Equipment for Special Purposes,0.826518,0.0,0.826518,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Transportation Equipment,1.341018,0.0,1.341018,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Electric Equipment and Machinery,0.890748,0.0,0.890748,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Electronic and Telecommunications Equipment,1.133429,0.0,1.133429,CEADs 2022 30-province emission inventory
+2022,Jiangsu,"Instruments, Meters, Cultural and Office Machinery",0.128919,0.0,0.128919,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Other Manufacturing Industry,0.060509,0.0,0.060509,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Scrap and waste,0.043041,0.0,0.043041,CEADs 2022 30-province emission inventory
+2022,Jiangsu,"Production and Supply of Electric Power, Steam and Hot Water",471.865692,0.0,471.865692,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Production and Supply of Gas,2.915832,0.0,2.915832,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Production and Supply of Tap Water,0.00221,0.0,0.00221,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Construction,0.461637,0.0,0.461637,CEADs 2022 30-province emission inventory
+2022,Jiangsu,"Transportation, Storage, Post and Telecommunication Services",43.641485,0.0,43.641485,CEADs 2022 30-province emission inventory
+2022,Jiangsu,"Wholesale, Retail Trade and Catering Services",0.239407,0.0,0.239407,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Others,0.050841,0.0,0.050841,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Urban,20.516091,0.0,20.516091,CEADs 2022 30-province emission inventory
+2022,Jiangsu,Rural,3.364677,0.0,3.364677,CEADs 2022 30-province emission inventory
+2022,Jiangxi,TotalEmissions,223.645075,2.614601,221.030474,CEADs 2022 30-province emission inventory
+2022,Jiangxi,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",2.041988,0.0,2.041988,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Coal Mining and Dressing,1.869982,0.0,1.869982,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Petroleum and Natural Gas Extraction,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Ferrous Metals Mining and Dressing,0.020735,0.0,0.020735,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Nonferrous Metals Mining and Dressing,0.046746,0.0,0.046746,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Nonmetal Minerals Mining and Dressing,0.661459,0.0,0.661459,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Food Processing,0.066436,0.0,0.066436,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Food Production,0.163364,0.0,0.163364,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Beverage Production,0.016403,0.0,0.016403,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Tobacco Processing,2.8e-05,0.0,2.8e-05,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Textile Industry,0.023636,0.0,0.023636,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Garments and Other Fiber Products,0.014543,0.0,0.014543,CEADs 2022 30-province emission inventory
+2022,Jiangxi,"Leather, Furs, Down and Related Products",0.005193,0.0,0.005193,CEADs 2022 30-province emission inventory
+2022,Jiangxi,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.015412,0.0,0.015412,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Furniture Manufacturing,0.052611,0.0,0.052611,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Papermaking and Paper Products,0.65137,0.0,0.65137,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Printing and Record Medium Reproduction,0.022769,0.0,0.022769,CEADs 2022 30-province emission inventory
+2022,Jiangxi,"Cultural, Educational and Sports Articles",0.008541,0.0,0.008541,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Petroleum Processing and Coking,2.771046,0.0,2.771046,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Raw Chemical Materials and Chemical Products,0.680607,0.0,0.680607,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Medical and Pharmaceutical Products,0.011309,0.0,0.011309,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Chemical Fiber,0.00648,0.0,0.00648,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Rubber Products,0.006157,0.0,0.006157,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Plastic Products,0.003882,0.0,0.003882,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Nonmetal Mineral Products,10.730758,2.614601,8.116157,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Smelting and Pressing of Ferrous Metals,37.662015,0.0,37.662015,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Smelting and Pressing of Nonferrous Metals,5.233429,0.0,5.233429,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Metal Products,0.049825,0.0,0.049825,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Ordinary Machinery,0.13629,0.0,0.13629,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Equipment for Special Purposes,2.272912,0.0,2.272912,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Transportation Equipment,0.195821,0.0,0.195821,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Electric Equipment and Machinery,0.168156,0.0,0.168156,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Electronic and Telecommunications Equipment,0.28249,0.0,0.28249,CEADs 2022 30-province emission inventory
+2022,Jiangxi,"Instruments, Meters, Cultural and Office Machinery",0.001015,0.0,0.001015,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Other Manufacturing Industry,0.000988,0.0,0.000988,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Scrap and waste,0.126737,0.0,0.126737,CEADs 2022 30-province emission inventory
+2022,Jiangxi,"Production and Supply of Electric Power, Steam and Hot Water",122.459161,0.0,122.459161,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Production and Supply of Gas,0.008469,0.0,0.008469,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Production and Supply of Tap Water,0.013917,0.0,0.013917,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Construction,0.322481,0.0,0.322481,CEADs 2022 30-province emission inventory
+2022,Jiangxi,"Transportation, Storage, Post and Telecommunication Services",20.650412,0.0,20.650412,CEADs 2022 30-province emission inventory
+2022,Jiangxi,"Wholesale, Retail Trade and Catering Services",2.039463,0.0,2.039463,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Others,1.371267,0.0,1.371267,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Urban,6.226181,0.0,6.226181,CEADs 2022 30-province emission inventory
+2022,Jiangxi,Rural,4.532595,0.0,4.532595,CEADs 2022 30-province emission inventory
+2022,Hebei,TotalEmissions,862.273722,26.170564,836.103158,CEADs 2022 30-province emission inventory
+2022,Hebei,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",2.844504,0.0,2.844504,CEADs 2022 30-province emission inventory
+2022,Hebei,Coal Mining and Dressing,28.67389,0.0,28.67389,CEADs 2022 30-province emission inventory
+2022,Hebei,Petroleum and Natural Gas Extraction,2.840552,0.0,2.840552,CEADs 2022 30-province emission inventory
+2022,Hebei,Ferrous Metals Mining and Dressing,0.804592,0.0,0.804592,CEADs 2022 30-province emission inventory
+2022,Hebei,Nonferrous Metals Mining and Dressing,0.02445,0.0,0.02445,CEADs 2022 30-province emission inventory
+2022,Hebei,Nonmetal Minerals Mining and Dressing,0.095904,0.0,0.095904,CEADs 2022 30-province emission inventory
+2022,Hebei,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Hebei,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Hebei,Food Processing,1.238054,0.0,1.238054,CEADs 2022 30-province emission inventory
+2022,Hebei,Food Production,0.372533,0.0,0.372533,CEADs 2022 30-province emission inventory
+2022,Hebei,Beverage Production,0.225549,0.0,0.225549,CEADs 2022 30-province emission inventory
+2022,Hebei,Tobacco Processing,0.050136,0.0,0.050136,CEADs 2022 30-province emission inventory
+2022,Hebei,Textile Industry,0.639081,0.0,0.639081,CEADs 2022 30-province emission inventory
+2022,Hebei,Garments and Other Fiber Products,0.063342,0.0,0.063342,CEADs 2022 30-province emission inventory
+2022,Hebei,"Leather, Furs, Down and Related Products",0.151857,0.0,0.151857,CEADs 2022 30-province emission inventory
+2022,Hebei,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.148932,0.0,0.148932,CEADs 2022 30-province emission inventory
+2022,Hebei,Furniture Manufacturing,0.056215,0.0,0.056215,CEADs 2022 30-province emission inventory
+2022,Hebei,Papermaking and Paper Products,0.839511,0.0,0.839511,CEADs 2022 30-province emission inventory
+2022,Hebei,Printing and Record Medium Reproduction,0.035737,0.0,0.035737,CEADs 2022 30-province emission inventory
+2022,Hebei,"Cultural, Educational and Sports Articles",0.019509,0.0,0.019509,CEADs 2022 30-province emission inventory
+2022,Hebei,Petroleum Processing and Coking,6.213973,0.0,6.213973,CEADs 2022 30-province emission inventory
+2022,Hebei,Raw Chemical Materials and Chemical Products,8.433232,0.0,8.433232,CEADs 2022 30-province emission inventory
+2022,Hebei,Medical and Pharmaceutical Products,0.021559,0.0,0.021559,CEADs 2022 30-province emission inventory
+2022,Hebei,Chemical Fiber,0.006273,0.0,0.006273,CEADs 2022 30-province emission inventory
+2022,Hebei,Rubber Products,0.029506,0.0,0.029506,CEADs 2022 30-province emission inventory
+2022,Hebei,Plastic Products,0.040501,0.0,0.040501,CEADs 2022 30-province emission inventory
+2022,Hebei,Nonmetal Mineral Products,36.011078,26.170564,9.840514,CEADs 2022 30-province emission inventory
+2022,Hebei,Smelting and Pressing of Ferrous Metals,373.267321,0.0,373.267321,CEADs 2022 30-province emission inventory
+2022,Hebei,Smelting and Pressing of Nonferrous Metals,0.522113,0.0,0.522113,CEADs 2022 30-province emission inventory
+2022,Hebei,Metal Products,0.878818,0.0,0.878818,CEADs 2022 30-province emission inventory
+2022,Hebei,Ordinary Machinery,2.77583,0.0,2.77583,CEADs 2022 30-province emission inventory
+2022,Hebei,Equipment for Special Purposes,0.585719,0.0,0.585719,CEADs 2022 30-province emission inventory
+2022,Hebei,Transportation Equipment,0.856428,0.0,0.856428,CEADs 2022 30-province emission inventory
+2022,Hebei,Electric Equipment and Machinery,0.430521,0.0,0.430521,CEADs 2022 30-province emission inventory
+2022,Hebei,Electronic and Telecommunications Equipment,0.387522,0.0,0.387522,CEADs 2022 30-province emission inventory
+2022,Hebei,"Instruments, Meters, Cultural and Office Machinery",0.028931,0.0,0.028931,CEADs 2022 30-province emission inventory
+2022,Hebei,Other Manufacturing Industry,0.035133,0.0,0.035133,CEADs 2022 30-province emission inventory
+2022,Hebei,Scrap and waste,0.045091,0.0,0.045091,CEADs 2022 30-province emission inventory
+2022,Hebei,"Production and Supply of Electric Power, Steam and Hot Water",334.974393,0.0,334.974393,CEADs 2022 30-province emission inventory
+2022,Hebei,Production and Supply of Gas,0.054772,0.0,0.054772,CEADs 2022 30-province emission inventory
+2022,Hebei,Production and Supply of Tap Water,0.016334,0.0,0.016334,CEADs 2022 30-province emission inventory
+2022,Hebei,Construction,0.31034,0.0,0.31034,CEADs 2022 30-province emission inventory
+2022,Hebei,"Transportation, Storage, Post and Telecommunication Services",13.060451,0.0,13.060451,CEADs 2022 30-province emission inventory
+2022,Hebei,"Wholesale, Retail Trade and Catering Services",2.709674,0.0,2.709674,CEADs 2022 30-province emission inventory
+2022,Hebei,Others,1.447642,0.0,1.447642,CEADs 2022 30-province emission inventory
+2022,Hebei,Urban,12.750311,0.0,12.750311,CEADs 2022 30-province emission inventory
+2022,Hebei,Rural,27.255907,0.0,27.255907,CEADs 2022 30-province emission inventory
+2022,Henan,TotalEmissions,528.975825,33.246035,495.72979,CEADs 2022 30-province emission inventory
+2022,Henan,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",6.733509,0.0,6.733509,CEADs 2022 30-province emission inventory
+2022,Henan,Coal Mining and Dressing,17.163031,0.0,17.163031,CEADs 2022 30-province emission inventory
+2022,Henan,Petroleum and Natural Gas Extraction,1.190129,0.0,1.190129,CEADs 2022 30-province emission inventory
+2022,Henan,Ferrous Metals Mining and Dressing,0.01818,0.0,0.01818,CEADs 2022 30-province emission inventory
+2022,Henan,Nonferrous Metals Mining and Dressing,0.050665,0.0,0.050665,CEADs 2022 30-province emission inventory
+2022,Henan,Nonmetal Minerals Mining and Dressing,0.037012,0.0,0.037012,CEADs 2022 30-province emission inventory
+2022,Henan,Other Minerals Mining and Dressing,0.404896,0.0,0.404896,CEADs 2022 30-province emission inventory
+2022,Henan,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Henan,Food Processing,0.165973,0.0,0.165973,CEADs 2022 30-province emission inventory
+2022,Henan,Food Production,0.112613,0.0,0.112613,CEADs 2022 30-province emission inventory
+2022,Henan,Beverage Production,0.13653,0.0,0.13653,CEADs 2022 30-province emission inventory
+2022,Henan,Tobacco Processing,0.023634,0.0,0.023634,CEADs 2022 30-province emission inventory
+2022,Henan,Textile Industry,0.066389,0.0,0.066389,CEADs 2022 30-province emission inventory
+2022,Henan,Garments and Other Fiber Products,0.003273,0.0,0.003273,CEADs 2022 30-province emission inventory
+2022,Henan,"Leather, Furs, Down and Related Products",0.100744,0.0,0.100744,CEADs 2022 30-province emission inventory
+2022,Henan,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.008398,0.0,0.008398,CEADs 2022 30-province emission inventory
+2022,Henan,Furniture Manufacturing,0.001832,0.0,0.001832,CEADs 2022 30-province emission inventory
+2022,Henan,Papermaking and Paper Products,0.379928,0.0,0.379928,CEADs 2022 30-province emission inventory
+2022,Henan,Printing and Record Medium Reproduction,0.003103,0.0,0.003103,CEADs 2022 30-province emission inventory
+2022,Henan,"Cultural, Educational and Sports Articles",0.000294,0.0,0.000294,CEADs 2022 30-province emission inventory
+2022,Henan,Petroleum Processing and Coking,2.52002,0.0,2.52002,CEADs 2022 30-province emission inventory
+2022,Henan,Raw Chemical Materials and Chemical Products,1.694547,0.0,1.694547,CEADs 2022 30-province emission inventory
+2022,Henan,Medical and Pharmaceutical Products,0.039825,0.0,0.039825,CEADs 2022 30-province emission inventory
+2022,Henan,Chemical Fiber,0.022325,0.0,0.022325,CEADs 2022 30-province emission inventory
+2022,Henan,Rubber Products,0.005261,0.0,0.005261,CEADs 2022 30-province emission inventory
+2022,Henan,Plastic Products,0.006324,0.0,0.006324,CEADs 2022 30-province emission inventory
+2022,Henan,Nonmetal Mineral Products,45.581497,33.246035,12.335462,CEADs 2022 30-province emission inventory
+2022,Henan,Smelting and Pressing of Ferrous Metals,49.983781,0.0,49.983781,CEADs 2022 30-province emission inventory
+2022,Henan,Smelting and Pressing of Nonferrous Metals,11.396248,0.0,11.396248,CEADs 2022 30-province emission inventory
+2022,Henan,Metal Products,1.007202,0.0,1.007202,CEADs 2022 30-province emission inventory
+2022,Henan,Ordinary Machinery,0.431739,0.0,0.431739,CEADs 2022 30-province emission inventory
+2022,Henan,Equipment for Special Purposes,2.811223,0.0,2.811223,CEADs 2022 30-province emission inventory
+2022,Henan,Transportation Equipment,0.11231,0.0,0.11231,CEADs 2022 30-province emission inventory
+2022,Henan,Electric Equipment and Machinery,1.079694,0.0,1.079694,CEADs 2022 30-province emission inventory
+2022,Henan,Electronic and Telecommunications Equipment,0.531751,0.0,0.531751,CEADs 2022 30-province emission inventory
+2022,Henan,"Instruments, Meters, Cultural and Office Machinery",0.003549,0.0,0.003549,CEADs 2022 30-province emission inventory
+2022,Henan,Other Manufacturing Industry,0.031408,0.0,0.031408,CEADs 2022 30-province emission inventory
+2022,Henan,Scrap and waste,0.040467,0.0,0.040467,CEADs 2022 30-province emission inventory
+2022,Henan,"Production and Supply of Electric Power, Steam and Hot Water",288.350798,0.0,288.350798,CEADs 2022 30-province emission inventory
+2022,Henan,Production and Supply of Gas,0.723419,0.0,0.723419,CEADs 2022 30-province emission inventory
+2022,Henan,Production and Supply of Tap Water,0.002841,0.0,0.002841,CEADs 2022 30-province emission inventory
+2022,Henan,Construction,6.261034,0.0,6.261034,CEADs 2022 30-province emission inventory
+2022,Henan,"Transportation, Storage, Post and Telecommunication Services",52.105627,0.0,52.105627,CEADs 2022 30-province emission inventory
+2022,Henan,"Wholesale, Retail Trade and Catering Services",7.062564,0.0,7.062564,CEADs 2022 30-province emission inventory
+2022,Henan,Others,2.140986,0.0,2.140986,CEADs 2022 30-province emission inventory
+2022,Henan,Urban,18.321521,0.0,18.321521,CEADs 2022 30-province emission inventory
+2022,Henan,Rural,10.107729,0.0,10.107729,CEADs 2022 30-province emission inventory
+2022,Zhejiang,TotalEmissions,460.894579,37.586698,423.307881,CEADs 2022 30-province emission inventory
+2022,Zhejiang,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",6.428676,0.0,6.428676,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Coal Mining and Dressing,0.140756,0.0,0.140756,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Petroleum and Natural Gas Extraction,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Ferrous Metals Mining and Dressing,0.001695,0.0,0.001695,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Nonferrous Metals Mining and Dressing,0.006995,0.0,0.006995,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Nonmetal Minerals Mining and Dressing,0.125831,0.0,0.125831,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Food Processing,0.231561,0.0,0.231561,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Food Production,0.438166,0.0,0.438166,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Beverage Production,0.198315,0.0,0.198315,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Tobacco Processing,0.014798,0.0,0.014798,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Textile Industry,2.861124,0.0,2.861124,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Garments and Other Fiber Products,0.233768,0.0,0.233768,CEADs 2022 30-province emission inventory
+2022,Zhejiang,"Leather, Furs, Down and Related Products",0.156236,0.0,0.156236,CEADs 2022 30-province emission inventory
+2022,Zhejiang,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.130064,0.0,0.130064,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Furniture Manufacturing,0.247919,0.0,0.247919,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Papermaking and Paper Products,1.007754,0.0,1.007754,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Printing and Record Medium Reproduction,0.07879,0.0,0.07879,CEADs 2022 30-province emission inventory
+2022,Zhejiang,"Cultural, Educational and Sports Articles",0.155609,0.0,0.155609,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Petroleum Processing and Coking,8.725317,0.0,8.725317,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Raw Chemical Materials and Chemical Products,1.850735,0.0,1.850735,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Medical and Pharmaceutical Products,0.117771,0.0,0.117771,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Chemical Fiber,0.503326,0.0,0.503326,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Rubber Products,0.095889,0.0,0.095889,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Plastic Products,0.203467,0.0,0.203467,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Nonmetal Mineral Products,50.532585,37.586698,12.945887,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Smelting and Pressing of Ferrous Metals,16.892788,0.0,16.892788,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Smelting and Pressing of Nonferrous Metals,1.249427,0.0,1.249427,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Metal Products,1.990045,0.0,1.990045,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Ordinary Machinery,2.156823,0.0,2.156823,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Equipment for Special Purposes,0.291119,0.0,0.291119,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Transportation Equipment,1.694937,0.0,1.694937,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Electric Equipment and Machinery,5.329897,0.0,5.329897,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Electronic and Telecommunications Equipment,0.345811,0.0,0.345811,CEADs 2022 30-province emission inventory
+2022,Zhejiang,"Instruments, Meters, Cultural and Office Machinery",0.07881,0.0,0.07881,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Other Manufacturing Industry,0.453862,0.0,0.453862,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Scrap and waste,0.074046,0.0,0.074046,CEADs 2022 30-province emission inventory
+2022,Zhejiang,"Production and Supply of Electric Power, Steam and Hot Water",294.95747,0.0,294.95747,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Production and Supply of Gas,0.143681,0.0,0.143681,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Production and Supply of Tap Water,0.004481,0.0,0.004481,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Construction,4.45993,0.0,4.45993,CEADs 2022 30-province emission inventory
+2022,Zhejiang,"Transportation, Storage, Post and Telecommunication Services",28.718591,0.0,28.718591,CEADs 2022 30-province emission inventory
+2022,Zhejiang,"Wholesale, Retail Trade and Catering Services",4.710579,0.0,4.710579,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Others,2.903933,0.0,2.903933,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Urban,11.482156,0.0,11.482156,CEADs 2022 30-province emission inventory
+2022,Zhejiang,Rural,8.469047,0.0,8.469047,CEADs 2022 30-province emission inventory
+2022,Hainan,TotalEmissions,44.691935,4.726202,39.965732,CEADs 2022 30-province emission inventory
+2022,Hainan,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",1.260309,0.0,1.260309,CEADs 2022 30-province emission inventory
+2022,Hainan,Coal Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Hainan,Petroleum and Natural Gas Extraction,0.000126,0.0,0.000126,CEADs 2022 30-province emission inventory
+2022,Hainan,Ferrous Metals Mining and Dressing,0.022844,0.0,0.022844,CEADs 2022 30-province emission inventory
+2022,Hainan,Nonferrous Metals Mining and Dressing,0.105263,0.0,0.105263,CEADs 2022 30-province emission inventory
+2022,Hainan,Nonmetal Minerals Mining and Dressing,0.00428,0.0,0.00428,CEADs 2022 30-province emission inventory
+2022,Hainan,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Hainan,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Hainan,Food Processing,0.035629,0.0,0.035629,CEADs 2022 30-province emission inventory
+2022,Hainan,Food Production,0.061187,0.0,0.061187,CEADs 2022 30-province emission inventory
+2022,Hainan,Beverage Production,0.021423,0.0,0.021423,CEADs 2022 30-province emission inventory
+2022,Hainan,Tobacco Processing,0.00656,0.0,0.00656,CEADs 2022 30-province emission inventory
+2022,Hainan,Textile Industry,0.007472,0.0,0.007472,CEADs 2022 30-province emission inventory
+2022,Hainan,Garments and Other Fiber Products,3e-05,0.0,3e-05,CEADs 2022 30-province emission inventory
+2022,Hainan,"Leather, Furs, Down and Related Products",0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Hainan,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.00454,0.0,0.00454,CEADs 2022 30-province emission inventory
+2022,Hainan,Furniture Manufacturing,0.00132,0.0,0.00132,CEADs 2022 30-province emission inventory
+2022,Hainan,Papermaking and Paper Products,0.480306,0.0,0.480306,CEADs 2022 30-province emission inventory
+2022,Hainan,Printing and Record Medium Reproduction,0.000645,0.0,0.000645,CEADs 2022 30-province emission inventory
+2022,Hainan,"Cultural, Educational and Sports Articles",0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Hainan,Petroleum Processing and Coking,1.014482,0.0,1.014482,CEADs 2022 30-province emission inventory
+2022,Hainan,Raw Chemical Materials and Chemical Products,0.061794,0.0,0.061794,CEADs 2022 30-province emission inventory
+2022,Hainan,Medical and Pharmaceutical Products,0.01151,0.0,0.01151,CEADs 2022 30-province emission inventory
+2022,Hainan,Chemical Fiber,3.5e-05,0.0,3.5e-05,CEADs 2022 30-province emission inventory
+2022,Hainan,Rubber Products,0.000756,0.0,0.000756,CEADs 2022 30-province emission inventory
+2022,Hainan,Plastic Products,0.033172,0.0,0.033172,CEADs 2022 30-province emission inventory
+2022,Hainan,Nonmetal Mineral Products,5.62748,4.726202,0.901278,CEADs 2022 30-province emission inventory
+2022,Hainan,Smelting and Pressing of Ferrous Metals,0.017499,0.0,0.017499,CEADs 2022 30-province emission inventory
+2022,Hainan,Smelting and Pressing of Nonferrous Metals,0.001447,0.0,0.001447,CEADs 2022 30-province emission inventory
+2022,Hainan,Metal Products,0.015543,0.0,0.015543,CEADs 2022 30-province emission inventory
+2022,Hainan,Ordinary Machinery,0.00859,0.0,0.00859,CEADs 2022 30-province emission inventory
+2022,Hainan,Equipment for Special Purposes,0.000469,0.0,0.000469,CEADs 2022 30-province emission inventory
+2022,Hainan,Transportation Equipment,0.013018,0.0,0.013018,CEADs 2022 30-province emission inventory
+2022,Hainan,Electric Equipment and Machinery,0.001424,0.0,0.001424,CEADs 2022 30-province emission inventory
+2022,Hainan,Electronic and Telecommunications Equipment,0.001544,0.0,0.001544,CEADs 2022 30-province emission inventory
+2022,Hainan,"Instruments, Meters, Cultural and Office Machinery",0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Hainan,Other Manufacturing Industry,3.1e-05,0.0,3.1e-05,CEADs 2022 30-province emission inventory
+2022,Hainan,Scrap and waste,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Hainan,"Production and Supply of Electric Power, Steam and Hot Water",25.507253,0.0,25.507253,CEADs 2022 30-province emission inventory
+2022,Hainan,Production and Supply of Gas,0.00046,0.0,0.00046,CEADs 2022 30-province emission inventory
+2022,Hainan,Production and Supply of Tap Water,0.000431,0.0,0.000431,CEADs 2022 30-province emission inventory
+2022,Hainan,Construction,0.518618,0.0,0.518618,CEADs 2022 30-province emission inventory
+2022,Hainan,"Transportation, Storage, Post and Telecommunication Services",5.751218,0.0,5.751218,CEADs 2022 30-province emission inventory
+2022,Hainan,"Wholesale, Retail Trade and Catering Services",0.550654,0.0,0.550654,CEADs 2022 30-province emission inventory
+2022,Hainan,Others,1.706718,0.0,1.706718,CEADs 2022 30-province emission inventory
+2022,Hainan,Urban,1.432061,0.0,1.432061,CEADs 2022 30-province emission inventory
+2022,Hainan,Rural,0.403794,0.0,0.403794,CEADs 2022 30-province emission inventory
+2022,Hubei,TotalEmissions,372.81025,35.675638,337.134612,CEADs 2022 30-province emission inventory
+2022,Hubei,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",7.1062,0.0,7.1062,CEADs 2022 30-province emission inventory
+2022,Hubei,Coal Mining and Dressing,0.059746,0.0,0.059746,CEADs 2022 30-province emission inventory
+2022,Hubei,Petroleum and Natural Gas Extraction,0.391549,0.0,0.391549,CEADs 2022 30-province emission inventory
+2022,Hubei,Ferrous Metals Mining and Dressing,0.256016,0.0,0.256016,CEADs 2022 30-province emission inventory
+2022,Hubei,Nonferrous Metals Mining and Dressing,0.033616,0.0,0.033616,CEADs 2022 30-province emission inventory
+2022,Hubei,Nonmetal Minerals Mining and Dressing,0.525655,0.0,0.525655,CEADs 2022 30-province emission inventory
+2022,Hubei,Other Minerals Mining and Dressing,0.398538,0.0,0.398538,CEADs 2022 30-province emission inventory
+2022,Hubei,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Hubei,Food Processing,0.246676,0.0,0.246676,CEADs 2022 30-province emission inventory
+2022,Hubei,Food Production,0.356519,0.0,0.356519,CEADs 2022 30-province emission inventory
+2022,Hubei,Beverage Production,0.087984,0.0,0.087984,CEADs 2022 30-province emission inventory
+2022,Hubei,Tobacco Processing,0.274505,0.0,0.274505,CEADs 2022 30-province emission inventory
+2022,Hubei,Textile Industry,0.080575,0.0,0.080575,CEADs 2022 30-province emission inventory
+2022,Hubei,Garments and Other Fiber Products,0.028819,0.0,0.028819,CEADs 2022 30-province emission inventory
+2022,Hubei,"Leather, Furs, Down and Related Products",2e-06,0.0,2e-06,CEADs 2022 30-province emission inventory
+2022,Hubei,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.011523,0.0,0.011523,CEADs 2022 30-province emission inventory
+2022,Hubei,Furniture Manufacturing,0.001325,0.0,0.001325,CEADs 2022 30-province emission inventory
+2022,Hubei,Papermaking and Paper Products,1.080211,0.0,1.080211,CEADs 2022 30-province emission inventory
+2022,Hubei,Printing and Record Medium Reproduction,0.091916,0.0,0.091916,CEADs 2022 30-province emission inventory
+2022,Hubei,"Cultural, Educational and Sports Articles",0.030755,0.0,0.030755,CEADs 2022 30-province emission inventory
+2022,Hubei,Petroleum Processing and Coking,3.858585,0.0,3.858585,CEADs 2022 30-province emission inventory
+2022,Hubei,Raw Chemical Materials and Chemical Products,8.232936,0.0,8.232936,CEADs 2022 30-province emission inventory
+2022,Hubei,Medical and Pharmaceutical Products,0.070756,0.0,0.070756,CEADs 2022 30-province emission inventory
+2022,Hubei,Chemical Fiber,0.010353,0.0,0.010353,CEADs 2022 30-province emission inventory
+2022,Hubei,Rubber Products,0.017097,0.0,0.017097,CEADs 2022 30-province emission inventory
+2022,Hubei,Plastic Products,0.018329,0.0,0.018329,CEADs 2022 30-province emission inventory
+2022,Hubei,Nonmetal Mineral Products,46.820915,35.675638,11.145277,CEADs 2022 30-province emission inventory
+2022,Hubei,Smelting and Pressing of Ferrous Metals,45.888391,0.0,45.888391,CEADs 2022 30-province emission inventory
+2022,Hubei,Smelting and Pressing of Nonferrous Metals,1.100431,0.0,1.100431,CEADs 2022 30-province emission inventory
+2022,Hubei,Metal Products,0.364968,0.0,0.364968,CEADs 2022 30-province emission inventory
+2022,Hubei,Ordinary Machinery,4.267934,0.0,4.267934,CEADs 2022 30-province emission inventory
+2022,Hubei,Equipment for Special Purposes,0.088546,0.0,0.088546,CEADs 2022 30-province emission inventory
+2022,Hubei,Transportation Equipment,0.944495,0.0,0.944495,CEADs 2022 30-province emission inventory
+2022,Hubei,Electric Equipment and Machinery,0.166619,0.0,0.166619,CEADs 2022 30-province emission inventory
+2022,Hubei,Electronic and Telecommunications Equipment,0.012407,0.0,0.012407,CEADs 2022 30-province emission inventory
+2022,Hubei,"Instruments, Meters, Cultural and Office Machinery",0.008319,0.0,0.008319,CEADs 2022 30-province emission inventory
+2022,Hubei,Other Manufacturing Industry,0.003928,0.0,0.003928,CEADs 2022 30-province emission inventory
+2022,Hubei,Scrap and waste,0.074788,0.0,0.074788,CEADs 2022 30-province emission inventory
+2022,Hubei,"Production and Supply of Electric Power, Steam and Hot Water",170.346196,0.0,170.346196,CEADs 2022 30-province emission inventory
+2022,Hubei,Production and Supply of Gas,0.039047,0.0,0.039047,CEADs 2022 30-province emission inventory
+2022,Hubei,Production and Supply of Tap Water,0.005658,0.0,0.005658,CEADs 2022 30-province emission inventory
+2022,Hubei,Construction,4.966497,0.0,4.966497,CEADs 2022 30-province emission inventory
+2022,Hubei,"Transportation, Storage, Post and Telecommunication Services",34.463225,0.0,34.463225,CEADs 2022 30-province emission inventory
+2022,Hubei,"Wholesale, Retail Trade and Catering Services",10.034882,0.0,10.034882,CEADs 2022 30-province emission inventory
+2022,Hubei,Others,7.13929,0.0,7.13929,CEADs 2022 30-province emission inventory
+2022,Hubei,Urban,11.192072,0.0,11.192072,CEADs 2022 30-province emission inventory
+2022,Hubei,Rural,11.611457,0.0,11.611457,CEADs 2022 30-province emission inventory
+2022,Hunan,TotalEmissions,307.058038,32.109363,274.948675,CEADs 2022 30-province emission inventory
+2022,Hunan,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",9.028352,0.0,9.028352,CEADs 2022 30-province emission inventory
+2022,Hunan,Coal Mining and Dressing,1.501961,0.0,1.501961,CEADs 2022 30-province emission inventory
+2022,Hunan,Petroleum and Natural Gas Extraction,0.004143,0.0,0.004143,CEADs 2022 30-province emission inventory
+2022,Hunan,Ferrous Metals Mining and Dressing,0.050638,0.0,0.050638,CEADs 2022 30-province emission inventory
+2022,Hunan,Nonferrous Metals Mining and Dressing,0.074962,0.0,0.074962,CEADs 2022 30-province emission inventory
+2022,Hunan,Nonmetal Minerals Mining and Dressing,0.511691,0.0,0.511691,CEADs 2022 30-province emission inventory
+2022,Hunan,Other Minerals Mining and Dressing,0.04785,0.0,0.04785,CEADs 2022 30-province emission inventory
+2022,Hunan,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Hunan,Food Processing,0.409873,0.0,0.409873,CEADs 2022 30-province emission inventory
+2022,Hunan,Food Production,0.529903,0.0,0.529903,CEADs 2022 30-province emission inventory
+2022,Hunan,Beverage Production,0.141245,0.0,0.141245,CEADs 2022 30-province emission inventory
+2022,Hunan,Tobacco Processing,0.0892,0.0,0.0892,CEADs 2022 30-province emission inventory
+2022,Hunan,Textile Industry,0.077398,0.0,0.077398,CEADs 2022 30-province emission inventory
+2022,Hunan,Garments and Other Fiber Products,0.017995,0.0,0.017995,CEADs 2022 30-province emission inventory
+2022,Hunan,"Leather, Furs, Down and Related Products",0.064869,0.0,0.064869,CEADs 2022 30-province emission inventory
+2022,Hunan,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.108125,0.0,0.108125,CEADs 2022 30-province emission inventory
+2022,Hunan,Furniture Manufacturing,0.042205,0.0,0.042205,CEADs 2022 30-province emission inventory
+2022,Hunan,Papermaking and Paper Products,0.737773,0.0,0.737773,CEADs 2022 30-province emission inventory
+2022,Hunan,Printing and Record Medium Reproduction,0.030156,0.0,0.030156,CEADs 2022 30-province emission inventory
+2022,Hunan,"Cultural, Educational and Sports Articles",0.023821,0.0,0.023821,CEADs 2022 30-province emission inventory
+2022,Hunan,Petroleum Processing and Coking,3.275319,0.0,3.275319,CEADs 2022 30-province emission inventory
+2022,Hunan,Raw Chemical Materials and Chemical Products,2.727466,0.0,2.727466,CEADs 2022 30-province emission inventory
+2022,Hunan,Medical and Pharmaceutical Products,0.165362,0.0,0.165362,CEADs 2022 30-province emission inventory
+2022,Hunan,Chemical Fiber,0.062134,0.0,0.062134,CEADs 2022 30-province emission inventory
+2022,Hunan,Rubber Products,0.094649,0.0,0.094649,CEADs 2022 30-province emission inventory
+2022,Hunan,Plastic Products,0.185982,0.0,0.185982,CEADs 2022 30-province emission inventory
+2022,Hunan,Nonmetal Mineral Products,43.512613,32.109363,11.40325,CEADs 2022 30-province emission inventory
+2022,Hunan,Smelting and Pressing of Ferrous Metals,38.085791,0.0,38.085791,CEADs 2022 30-province emission inventory
+2022,Hunan,Smelting and Pressing of Nonferrous Metals,2.467506,0.0,2.467506,CEADs 2022 30-province emission inventory
+2022,Hunan,Metal Products,0.512909,0.0,0.512909,CEADs 2022 30-province emission inventory
+2022,Hunan,Ordinary Machinery,0.25935,0.0,0.25935,CEADs 2022 30-province emission inventory
+2022,Hunan,Equipment for Special Purposes,0.284782,0.0,0.284782,CEADs 2022 30-province emission inventory
+2022,Hunan,Transportation Equipment,0.417671,0.0,0.417671,CEADs 2022 30-province emission inventory
+2022,Hunan,Electric Equipment and Machinery,0.290174,0.0,0.290174,CEADs 2022 30-province emission inventory
+2022,Hunan,Electronic and Telecommunications Equipment,0.159869,0.0,0.159869,CEADs 2022 30-province emission inventory
+2022,Hunan,"Instruments, Meters, Cultural and Office Machinery",0.087219,0.0,0.087219,CEADs 2022 30-province emission inventory
+2022,Hunan,Other Manufacturing Industry,0.058977,0.0,0.058977,CEADs 2022 30-province emission inventory
+2022,Hunan,Scrap and waste,0.231424,0.0,0.231424,CEADs 2022 30-province emission inventory
+2022,Hunan,"Production and Supply of Electric Power, Steam and Hot Water",116.245731,0.0,116.245731,CEADs 2022 30-province emission inventory
+2022,Hunan,Production and Supply of Gas,0.304409,0.0,0.304409,CEADs 2022 30-province emission inventory
+2022,Hunan,Production and Supply of Tap Water,0.039649,0.0,0.039649,CEADs 2022 30-province emission inventory
+2022,Hunan,Construction,5.77769,0.0,5.77769,CEADs 2022 30-province emission inventory
+2022,Hunan,"Transportation, Storage, Post and Telecommunication Services",32.780382,0.0,32.780382,CEADs 2022 30-province emission inventory
+2022,Hunan,"Wholesale, Retail Trade and Catering Services",11.830093,0.0,11.830093,CEADs 2022 30-province emission inventory
+2022,Hunan,Others,12.241481,0.0,12.241481,CEADs 2022 30-province emission inventory
+2022,Hunan,Urban,12.211613,0.0,12.211613,CEADs 2022 30-province emission inventory
+2022,Hunan,Rural,9.255631,0.0,9.255631,CEADs 2022 30-province emission inventory
+2022,Gansu,TotalEmissions,195.741194,11.647829,184.093364,CEADs 2022 30-province emission inventory
+2022,Gansu,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",1.744383,0.0,1.744383,CEADs 2022 30-province emission inventory
+2022,Gansu,Coal Mining and Dressing,0.90169,0.0,0.90169,CEADs 2022 30-province emission inventory
+2022,Gansu,Petroleum and Natural Gas Extraction,0.123469,0.0,0.123469,CEADs 2022 30-province emission inventory
+2022,Gansu,Ferrous Metals Mining and Dressing,0.266923,0.0,0.266923,CEADs 2022 30-province emission inventory
+2022,Gansu,Nonferrous Metals Mining and Dressing,0.012153,0.0,0.012153,CEADs 2022 30-province emission inventory
+2022,Gansu,Nonmetal Minerals Mining and Dressing,0.035926,0.0,0.035926,CEADs 2022 30-province emission inventory
+2022,Gansu,Other Minerals Mining and Dressing,0.079672,0.0,0.079672,CEADs 2022 30-province emission inventory
+2022,Gansu,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Gansu,Food Processing,0.046009,0.0,0.046009,CEADs 2022 30-province emission inventory
+2022,Gansu,Food Production,0.03947,0.0,0.03947,CEADs 2022 30-province emission inventory
+2022,Gansu,Beverage Production,0.056635,0.0,0.056635,CEADs 2022 30-province emission inventory
+2022,Gansu,Tobacco Processing,0.010474,0.0,0.010474,CEADs 2022 30-province emission inventory
+2022,Gansu,Textile Industry,0.005761,0.0,0.005761,CEADs 2022 30-province emission inventory
+2022,Gansu,Garments and Other Fiber Products,0.001746,0.0,0.001746,CEADs 2022 30-province emission inventory
+2022,Gansu,"Leather, Furs, Down and Related Products",9.3e-05,0.0,9.3e-05,CEADs 2022 30-province emission inventory
+2022,Gansu,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",1.8e-05,0.0,1.8e-05,CEADs 2022 30-province emission inventory
+2022,Gansu,Furniture Manufacturing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Gansu,Papermaking and Paper Products,0.021272,0.0,0.021272,CEADs 2022 30-province emission inventory
+2022,Gansu,Printing and Record Medium Reproduction,0.00351,0.0,0.00351,CEADs 2022 30-province emission inventory
+2022,Gansu,"Cultural, Educational and Sports Articles",0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Gansu,Petroleum Processing and Coking,4.460235,0.0,4.460235,CEADs 2022 30-province emission inventory
+2022,Gansu,Raw Chemical Materials and Chemical Products,0.166608,0.0,0.166608,CEADs 2022 30-province emission inventory
+2022,Gansu,Medical and Pharmaceutical Products,0.014462,0.0,0.014462,CEADs 2022 30-province emission inventory
+2022,Gansu,Chemical Fiber,0.002314,0.0,0.002314,CEADs 2022 30-province emission inventory
+2022,Gansu,Rubber Products,0.000727,0.0,0.000727,CEADs 2022 30-province emission inventory
+2022,Gansu,Plastic Products,0.000727,0.0,0.000727,CEADs 2022 30-province emission inventory
+2022,Gansu,Nonmetal Mineral Products,14.102089,11.647829,2.45426,CEADs 2022 30-province emission inventory
+2022,Gansu,Smelting and Pressing of Ferrous Metals,23.033626,0.0,23.033626,CEADs 2022 30-province emission inventory
+2022,Gansu,Smelting and Pressing of Nonferrous Metals,3.821485,0.0,3.821485,CEADs 2022 30-province emission inventory
+2022,Gansu,Metal Products,0.051988,0.0,0.051988,CEADs 2022 30-province emission inventory
+2022,Gansu,Ordinary Machinery,0.013126,0.0,0.013126,CEADs 2022 30-province emission inventory
+2022,Gansu,Equipment for Special Purposes,0.012194,0.0,0.012194,CEADs 2022 30-province emission inventory
+2022,Gansu,Transportation Equipment,0.003273,0.0,0.003273,CEADs 2022 30-province emission inventory
+2022,Gansu,Electric Equipment and Machinery,0.016331,0.0,0.016331,CEADs 2022 30-province emission inventory
+2022,Gansu,Electronic and Telecommunications Equipment,0.003796,0.0,0.003796,CEADs 2022 30-province emission inventory
+2022,Gansu,"Instruments, Meters, Cultural and Office Machinery",0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Gansu,Other Manufacturing Industry,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Gansu,Scrap and waste,0.023889,0.0,0.023889,CEADs 2022 30-province emission inventory
+2022,Gansu,"Production and Supply of Electric Power, Steam and Hot Water",122.31973,0.0,122.31973,CEADs 2022 30-province emission inventory
+2022,Gansu,Production and Supply of Gas,0.07338,0.0,0.07338,CEADs 2022 30-province emission inventory
+2022,Gansu,Production and Supply of Tap Water,0.002761,0.0,0.002761,CEADs 2022 30-province emission inventory
+2022,Gansu,Construction,1.021578,0.0,1.021578,CEADs 2022 30-province emission inventory
+2022,Gansu,"Transportation, Storage, Post and Telecommunication Services",9.07669,0.0,9.07669,CEADs 2022 30-province emission inventory
+2022,Gansu,"Wholesale, Retail Trade and Catering Services",1.824132,0.0,1.824132,CEADs 2022 30-province emission inventory
+2022,Gansu,Others,3.91184,0.0,3.91184,CEADs 2022 30-province emission inventory
+2022,Gansu,Urban,4.001257,0.0,4.001257,CEADs 2022 30-province emission inventory
+2022,Gansu,Rural,4.433752,0.0,4.433752,CEADs 2022 30-province emission inventory
+2022,Fujian,TotalEmissions,299.219512,31.180734,268.038778,CEADs 2022 30-province emission inventory
+2022,Fujian,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",2.440888,0.0,2.440888,CEADs 2022 30-province emission inventory
+2022,Fujian,Coal Mining and Dressing,0.00109,0.0,0.00109,CEADs 2022 30-province emission inventory
+2022,Fujian,Petroleum and Natural Gas Extraction,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Fujian,Ferrous Metals Mining and Dressing,0.032812,0.0,0.032812,CEADs 2022 30-province emission inventory
+2022,Fujian,Nonferrous Metals Mining and Dressing,0.00661,0.0,0.00661,CEADs 2022 30-province emission inventory
+2022,Fujian,Nonmetal Minerals Mining and Dressing,0.066122,0.0,0.066122,CEADs 2022 30-province emission inventory
+2022,Fujian,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Fujian,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Fujian,Food Processing,0.407863,0.0,0.407863,CEADs 2022 30-province emission inventory
+2022,Fujian,Food Production,0.377093,0.0,0.377093,CEADs 2022 30-province emission inventory
+2022,Fujian,Beverage Production,0.031953,0.0,0.031953,CEADs 2022 30-province emission inventory
+2022,Fujian,Tobacco Processing,0.004233,0.0,0.004233,CEADs 2022 30-province emission inventory
+2022,Fujian,Textile Industry,0.292303,0.0,0.292303,CEADs 2022 30-province emission inventory
+2022,Fujian,Garments and Other Fiber Products,0.0293,0.0,0.0293,CEADs 2022 30-province emission inventory
+2022,Fujian,"Leather, Furs, Down and Related Products",0.056077,0.0,0.056077,CEADs 2022 30-province emission inventory
+2022,Fujian,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.019104,0.0,0.019104,CEADs 2022 30-province emission inventory
+2022,Fujian,Furniture Manufacturing,0.123846,0.0,0.123846,CEADs 2022 30-province emission inventory
+2022,Fujian,Papermaking and Paper Products,0.800068,0.0,0.800068,CEADs 2022 30-province emission inventory
+2022,Fujian,Printing and Record Medium Reproduction,0.089483,0.0,0.089483,CEADs 2022 30-province emission inventory
+2022,Fujian,"Cultural, Educational and Sports Articles",0.07977,0.0,0.07977,CEADs 2022 30-province emission inventory
+2022,Fujian,Petroleum Processing and Coking,5.309188,0.0,5.309188,CEADs 2022 30-province emission inventory
+2022,Fujian,Raw Chemical Materials and Chemical Products,0.379239,0.0,0.379239,CEADs 2022 30-province emission inventory
+2022,Fujian,Medical and Pharmaceutical Products,0.015499,0.0,0.015499,CEADs 2022 30-province emission inventory
+2022,Fujian,Chemical Fiber,0.029231,0.0,0.029231,CEADs 2022 30-province emission inventory
+2022,Fujian,Rubber Products,0.026074,0.0,0.026074,CEADs 2022 30-province emission inventory
+2022,Fujian,Plastic Products,0.026079,0.0,0.026079,CEADs 2022 30-province emission inventory
+2022,Fujian,Nonmetal Mineral Products,42.892714,31.180734,11.71198,CEADs 2022 30-province emission inventory
+2022,Fujian,Smelting and Pressing of Ferrous Metals,38.380191,0.0,38.380191,CEADs 2022 30-province emission inventory
+2022,Fujian,Smelting and Pressing of Nonferrous Metals,4.271999,0.0,4.271999,CEADs 2022 30-province emission inventory
+2022,Fujian,Metal Products,0.509952,0.0,0.509952,CEADs 2022 30-province emission inventory
+2022,Fujian,Ordinary Machinery,0.08619,0.0,0.08619,CEADs 2022 30-province emission inventory
+2022,Fujian,Equipment for Special Purposes,0.039047,0.0,0.039047,CEADs 2022 30-province emission inventory
+2022,Fujian,Transportation Equipment,0.22221,0.0,0.22221,CEADs 2022 30-province emission inventory
+2022,Fujian,Electric Equipment and Machinery,0.389037,0.0,0.389037,CEADs 2022 30-province emission inventory
+2022,Fujian,Electronic and Telecommunications Equipment,0.423695,0.0,0.423695,CEADs 2022 30-province emission inventory
+2022,Fujian,"Instruments, Meters, Cultural and Office Machinery",0.013749,0.0,0.013749,CEADs 2022 30-province emission inventory
+2022,Fujian,Other Manufacturing Industry,0.935974,0.0,0.935974,CEADs 2022 30-province emission inventory
+2022,Fujian,Scrap and waste,0.046061,0.0,0.046061,CEADs 2022 30-province emission inventory
+2022,Fujian,"Production and Supply of Electric Power, Steam and Hot Water",164.44904,0.0,164.44904,CEADs 2022 30-province emission inventory
+2022,Fujian,Production and Supply of Gas,1.107097,0.0,1.107097,CEADs 2022 30-province emission inventory
+2022,Fujian,Production and Supply of Tap Water,0.004588,0.0,0.004588,CEADs 2022 30-province emission inventory
+2022,Fujian,Construction,2.586661,0.0,2.586661,CEADs 2022 30-province emission inventory
+2022,Fujian,"Transportation, Storage, Post and Telecommunication Services",23.760739,0.0,23.760739,CEADs 2022 30-province emission inventory
+2022,Fujian,"Wholesale, Retail Trade and Catering Services",0.583913,0.0,0.583913,CEADs 2022 30-province emission inventory
+2022,Fujian,Others,0.904321,0.0,0.904321,CEADs 2022 30-province emission inventory
+2022,Fujian,Urban,3.967768,0.0,3.967768,CEADs 2022 30-province emission inventory
+2022,Fujian,Rural,3.000639,0.0,3.000639,CEADs 2022 30-province emission inventory
+2022,Guizhou,TotalEmissions,251.866531,18.68,233.186531,CEADs 2022 30-province emission inventory
+2022,Guizhou,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",4.097569,0.0,4.097569,CEADs 2022 30-province emission inventory
+2022,Guizhou,Coal Mining and Dressing,6.687915,0.0,6.687915,CEADs 2022 30-province emission inventory
+2022,Guizhou,Petroleum and Natural Gas Extraction,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Guizhou,Ferrous Metals Mining and Dressing,0.056039,0.0,0.056039,CEADs 2022 30-province emission inventory
+2022,Guizhou,Nonferrous Metals Mining and Dressing,0.022289,0.0,0.022289,CEADs 2022 30-province emission inventory
+2022,Guizhou,Nonmetal Minerals Mining and Dressing,0.013264,0.0,0.013264,CEADs 2022 30-province emission inventory
+2022,Guizhou,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Guizhou,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Guizhou,Food Processing,0.019096,0.0,0.019096,CEADs 2022 30-province emission inventory
+2022,Guizhou,Food Production,0.062002,0.0,0.062002,CEADs 2022 30-province emission inventory
+2022,Guizhou,Beverage Production,0.080924,0.0,0.080924,CEADs 2022 30-province emission inventory
+2022,Guizhou,Tobacco Processing,0.050762,0.0,0.050762,CEADs 2022 30-province emission inventory
+2022,Guizhou,Textile Industry,0.002071,0.0,0.002071,CEADs 2022 30-province emission inventory
+2022,Guizhou,Garments and Other Fiber Products,0.001212,0.0,0.001212,CEADs 2022 30-province emission inventory
+2022,Guizhou,"Leather, Furs, Down and Related Products",3e-05,0.0,3e-05,CEADs 2022 30-province emission inventory
+2022,Guizhou,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.00743,0.0,0.00743,CEADs 2022 30-province emission inventory
+2022,Guizhou,Furniture Manufacturing,4.8e-05,0.0,4.8e-05,CEADs 2022 30-province emission inventory
+2022,Guizhou,Papermaking and Paper Products,0.091185,0.0,0.091185,CEADs 2022 30-province emission inventory
+2022,Guizhou,Printing and Record Medium Reproduction,0.001066,0.0,0.001066,CEADs 2022 30-province emission inventory
+2022,Guizhou,"Cultural, Educational and Sports Articles",0.000343,0.0,0.000343,CEADs 2022 30-province emission inventory
+2022,Guizhou,Petroleum Processing and Coking,1.894657,0.0,1.894657,CEADs 2022 30-province emission inventory
+2022,Guizhou,Raw Chemical Materials and Chemical Products,2.468901,0.0,2.468901,CEADs 2022 30-province emission inventory
+2022,Guizhou,Medical and Pharmaceutical Products,0.006498,0.0,0.006498,CEADs 2022 30-province emission inventory
+2022,Guizhou,Chemical Fiber,7e-06,0.0,7e-06,CEADs 2022 30-province emission inventory
+2022,Guizhou,Rubber Products,0.002214,0.0,0.002214,CEADs 2022 30-province emission inventory
+2022,Guizhou,Plastic Products,0.001321,0.0,0.001321,CEADs 2022 30-province emission inventory
+2022,Guizhou,Nonmetal Mineral Products,19.933505,18.68,1.253505,CEADs 2022 30-province emission inventory
+2022,Guizhou,Smelting and Pressing of Ferrous Metals,10.100024,0.0,10.100024,CEADs 2022 30-province emission inventory
+2022,Guizhou,Smelting and Pressing of Nonferrous Metals,0.647014,0.0,0.647014,CEADs 2022 30-province emission inventory
+2022,Guizhou,Metal Products,0.415769,0.0,0.415769,CEADs 2022 30-province emission inventory
+2022,Guizhou,Ordinary Machinery,0.024043,0.0,0.024043,CEADs 2022 30-province emission inventory
+2022,Guizhou,Equipment for Special Purposes,0.008759,0.0,0.008759,CEADs 2022 30-province emission inventory
+2022,Guizhou,Transportation Equipment,0.036379,0.0,0.036379,CEADs 2022 30-province emission inventory
+2022,Guizhou,Electric Equipment and Machinery,0.003093,0.0,0.003093,CEADs 2022 30-province emission inventory
+2022,Guizhou,Electronic and Telecommunications Equipment,0.001309,0.0,0.001309,CEADs 2022 30-province emission inventory
+2022,Guizhou,"Instruments, Meters, Cultural and Office Machinery",0.00055,0.0,0.00055,CEADs 2022 30-province emission inventory
+2022,Guizhou,Other Manufacturing Industry,0.006828,0.0,0.006828,CEADs 2022 30-province emission inventory
+2022,Guizhou,Scrap and waste,8.4e-05,0.0,8.4e-05,CEADs 2022 30-province emission inventory
+2022,Guizhou,"Production and Supply of Electric Power, Steam and Hot Water",136.772052,0.0,136.772052,CEADs 2022 30-province emission inventory
+2022,Guizhou,Production and Supply of Gas,0.130579,0.0,0.130579,CEADs 2022 30-province emission inventory
+2022,Guizhou,Production and Supply of Tap Water,0.000824,0.0,0.000824,CEADs 2022 30-province emission inventory
+2022,Guizhou,Construction,1.918742,0.0,1.918742,CEADs 2022 30-province emission inventory
+2022,Guizhou,"Transportation, Storage, Post and Telecommunication Services",18.331942,0.0,18.331942,CEADs 2022 30-province emission inventory
+2022,Guizhou,"Wholesale, Retail Trade and Catering Services",13.972429,0.0,13.972429,CEADs 2022 30-province emission inventory
+2022,Guizhou,Others,21.498473,0.0,21.498473,CEADs 2022 30-province emission inventory
+2022,Guizhou,Urban,3.991809,0.0,3.991809,CEADs 2022 30-province emission inventory
+2022,Guizhou,Rural,8.505482,0.0,8.505482,CEADs 2022 30-province emission inventory
+2022,Liaoning,TotalEmissions,525.713479,11.15439,514.559089,CEADs 2022 30-province emission inventory
+2022,Liaoning,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",4.708813,0.0,4.708813,CEADs 2022 30-province emission inventory
+2022,Liaoning,Coal Mining and Dressing,2.472834,0.0,2.472834,CEADs 2022 30-province emission inventory
+2022,Liaoning,Petroleum and Natural Gas Extraction,3.236957,0.0,3.236957,CEADs 2022 30-province emission inventory
+2022,Liaoning,Ferrous Metals Mining and Dressing,1.277709,0.0,1.277709,CEADs 2022 30-province emission inventory
+2022,Liaoning,Nonferrous Metals Mining and Dressing,0.192809,0.0,0.192809,CEADs 2022 30-province emission inventory
+2022,Liaoning,Nonmetal Minerals Mining and Dressing,0.186488,0.0,0.186488,CEADs 2022 30-province emission inventory
+2022,Liaoning,Other Minerals Mining and Dressing,0.485885,0.0,0.485885,CEADs 2022 30-province emission inventory
+2022,Liaoning,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Liaoning,Food Processing,0.452196,0.0,0.452196,CEADs 2022 30-province emission inventory
+2022,Liaoning,Food Production,0.271546,0.0,0.271546,CEADs 2022 30-province emission inventory
+2022,Liaoning,Beverage Production,0.071813,0.0,0.071813,CEADs 2022 30-province emission inventory
+2022,Liaoning,Tobacco Processing,0.00827,0.0,0.00827,CEADs 2022 30-province emission inventory
+2022,Liaoning,Textile Industry,0.060014,0.0,0.060014,CEADs 2022 30-province emission inventory
+2022,Liaoning,Garments and Other Fiber Products,0.022818,0.0,0.022818,CEADs 2022 30-province emission inventory
+2022,Liaoning,"Leather, Furs, Down and Related Products",0.011673,0.0,0.011673,CEADs 2022 30-province emission inventory
+2022,Liaoning,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.010432,0.0,0.010432,CEADs 2022 30-province emission inventory
+2022,Liaoning,Furniture Manufacturing,0.008518,0.0,0.008518,CEADs 2022 30-province emission inventory
+2022,Liaoning,Papermaking and Paper Products,0.263094,0.0,0.263094,CEADs 2022 30-province emission inventory
+2022,Liaoning,Printing and Record Medium Reproduction,0.021683,0.0,0.021683,CEADs 2022 30-province emission inventory
+2022,Liaoning,"Cultural, Educational and Sports Articles",0.00601,0.0,0.00601,CEADs 2022 30-province emission inventory
+2022,Liaoning,Petroleum Processing and Coking,21.684222,0.0,21.684222,CEADs 2022 30-province emission inventory
+2022,Liaoning,Raw Chemical Materials and Chemical Products,0.959946,0.0,0.959946,CEADs 2022 30-province emission inventory
+2022,Liaoning,Medical and Pharmaceutical Products,0.098432,0.0,0.098432,CEADs 2022 30-province emission inventory
+2022,Liaoning,Chemical Fiber,0.00897,0.0,0.00897,CEADs 2022 30-province emission inventory
+2022,Liaoning,Rubber Products,0.066276,0.0,0.066276,CEADs 2022 30-province emission inventory
+2022,Liaoning,Plastic Products,0.066531,0.0,0.066531,CEADs 2022 30-province emission inventory
+2022,Liaoning,Nonmetal Mineral Products,19.313631,11.15439,8.15924,CEADs 2022 30-province emission inventory
+2022,Liaoning,Smelting and Pressing of Ferrous Metals,154.641453,0.0,154.641453,CEADs 2022 30-province emission inventory
+2022,Liaoning,Smelting and Pressing of Nonferrous Metals,1.242316,0.0,1.242316,CEADs 2022 30-province emission inventory
+2022,Liaoning,Metal Products,1.963511,0.0,1.963511,CEADs 2022 30-province emission inventory
+2022,Liaoning,Ordinary Machinery,2.490648,0.0,2.490648,CEADs 2022 30-province emission inventory
+2022,Liaoning,Equipment for Special Purposes,3.218696,0.0,3.218696,CEADs 2022 30-province emission inventory
+2022,Liaoning,Transportation Equipment,0.610006,0.0,0.610006,CEADs 2022 30-province emission inventory
+2022,Liaoning,Electric Equipment and Machinery,0.398964,0.0,0.398964,CEADs 2022 30-province emission inventory
+2022,Liaoning,Electronic and Telecommunications Equipment,0.085493,0.0,0.085493,CEADs 2022 30-province emission inventory
+2022,Liaoning,"Instruments, Meters, Cultural and Office Machinery",0.011391,0.0,0.011391,CEADs 2022 30-province emission inventory
+2022,Liaoning,Other Manufacturing Industry,0.685308,0.0,0.685308,CEADs 2022 30-province emission inventory
+2022,Liaoning,Scrap and waste,0.031696,0.0,0.031696,CEADs 2022 30-province emission inventory
+2022,Liaoning,"Production and Supply of Electric Power, Steam and Hot Water",240.725898,0.0,240.725898,CEADs 2022 30-province emission inventory
+2022,Liaoning,Production and Supply of Gas,2.079668,0.0,2.079668,CEADs 2022 30-province emission inventory
+2022,Liaoning,Production and Supply of Tap Water,0.013936,0.0,0.013936,CEADs 2022 30-province emission inventory
+2022,Liaoning,Construction,0.211699,0.0,0.211699,CEADs 2022 30-province emission inventory
+2022,Liaoning,"Transportation, Storage, Post and Telecommunication Services",32.182436,0.0,32.182436,CEADs 2022 30-province emission inventory
+2022,Liaoning,"Wholesale, Retail Trade and Catering Services",1.485701,0.0,1.485701,CEADs 2022 30-province emission inventory
+2022,Liaoning,Others,9.970853,0.0,9.970853,CEADs 2022 30-province emission inventory
+2022,Liaoning,Urban,12.456151,0.0,12.456151,CEADs 2022 30-province emission inventory
+2022,Liaoning,Rural,5.240086,0.0,5.240086,CEADs 2022 30-province emission inventory
+2022,Chongqing,TotalEmissions,162.055223,15.449894,146.605329,CEADs 2022 30-province emission inventory
+2022,Chongqing,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",2.076242,0.0,2.076242,CEADs 2022 30-province emission inventory
+2022,Chongqing,Coal Mining and Dressing,2.250685,0.0,2.250685,CEADs 2022 30-province emission inventory
+2022,Chongqing,Petroleum and Natural Gas Extraction,1.116434,0.0,1.116434,CEADs 2022 30-province emission inventory
+2022,Chongqing,Ferrous Metals Mining and Dressing,0.397303,0.0,0.397303,CEADs 2022 30-province emission inventory
+2022,Chongqing,Nonferrous Metals Mining and Dressing,0.000248,0.0,0.000248,CEADs 2022 30-province emission inventory
+2022,Chongqing,Nonmetal Minerals Mining and Dressing,0.329128,0.0,0.329128,CEADs 2022 30-province emission inventory
+2022,Chongqing,Other Minerals Mining and Dressing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Chongqing,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Chongqing,Food Processing,0.221547,0.0,0.221547,CEADs 2022 30-province emission inventory
+2022,Chongqing,Food Production,0.198336,0.0,0.198336,CEADs 2022 30-province emission inventory
+2022,Chongqing,Beverage Production,0.092425,0.0,0.092425,CEADs 2022 30-province emission inventory
+2022,Chongqing,Tobacco Processing,0.017243,0.0,0.017243,CEADs 2022 30-province emission inventory
+2022,Chongqing,Textile Industry,0.054972,0.0,0.054972,CEADs 2022 30-province emission inventory
+2022,Chongqing,Garments and Other Fiber Products,0.008712,0.0,0.008712,CEADs 2022 30-province emission inventory
+2022,Chongqing,"Leather, Furs, Down and Related Products",0.006835,0.0,0.006835,CEADs 2022 30-province emission inventory
+2022,Chongqing,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.011398,0.0,0.011398,CEADs 2022 30-province emission inventory
+2022,Chongqing,Furniture Manufacturing,0.004052,0.0,0.004052,CEADs 2022 30-province emission inventory
+2022,Chongqing,Papermaking and Paper Products,1.045749,0.0,1.045749,CEADs 2022 30-province emission inventory
+2022,Chongqing,Printing and Record Medium Reproduction,0.028416,0.0,0.028416,CEADs 2022 30-province emission inventory
+2022,Chongqing,"Cultural, Educational and Sports Articles",0.005215,0.0,0.005215,CEADs 2022 30-province emission inventory
+2022,Chongqing,Petroleum Processing and Coking,0.155933,0.0,0.155933,CEADs 2022 30-province emission inventory
+2022,Chongqing,Raw Chemical Materials and Chemical Products,3.839449,0.0,3.839449,CEADs 2022 30-province emission inventory
+2022,Chongqing,Medical and Pharmaceutical Products,0.066241,0.0,0.066241,CEADs 2022 30-province emission inventory
+2022,Chongqing,Chemical Fiber,0.013342,0.0,0.013342,CEADs 2022 30-province emission inventory
+2022,Chongqing,Rubber Products,0.028515,0.0,0.028515,CEADs 2022 30-province emission inventory
+2022,Chongqing,Plastic Products,0.026395,0.0,0.026395,CEADs 2022 30-province emission inventory
+2022,Chongqing,Nonmetal Mineral Products,21.282102,15.449894,5.832208,CEADs 2022 30-province emission inventory
+2022,Chongqing,Smelting and Pressing of Ferrous Metals,14.655397,0.0,14.655397,CEADs 2022 30-province emission inventory
+2022,Chongqing,Smelting and Pressing of Nonferrous Metals,2.301323,0.0,2.301323,CEADs 2022 30-province emission inventory
+2022,Chongqing,Metal Products,0.147673,0.0,0.147673,CEADs 2022 30-province emission inventory
+2022,Chongqing,Ordinary Machinery,0.145064,0.0,0.145064,CEADs 2022 30-province emission inventory
+2022,Chongqing,Equipment for Special Purposes,0.032724,0.0,0.032724,CEADs 2022 30-province emission inventory
+2022,Chongqing,Transportation Equipment,0.686356,0.0,0.686356,CEADs 2022 30-province emission inventory
+2022,Chongqing,Electric Equipment and Machinery,0.154298,0.0,0.154298,CEADs 2022 30-province emission inventory
+2022,Chongqing,Electronic and Telecommunications Equipment,0.177102,0.0,0.177102,CEADs 2022 30-province emission inventory
+2022,Chongqing,"Instruments, Meters, Cultural and Office Machinery",0.009263,0.0,0.009263,CEADs 2022 30-province emission inventory
+2022,Chongqing,Other Manufacturing Industry,0.010288,0.0,0.010288,CEADs 2022 30-province emission inventory
+2022,Chongqing,Scrap and waste,0.026678,0.0,0.026678,CEADs 2022 30-province emission inventory
+2022,Chongqing,"Production and Supply of Electric Power, Steam and Hot Water",76.539043,0.0,76.539043,CEADs 2022 30-province emission inventory
+2022,Chongqing,Production and Supply of Gas,1.254172,0.0,1.254172,CEADs 2022 30-province emission inventory
+2022,Chongqing,Production and Supply of Tap Water,0.004832,0.0,0.004832,CEADs 2022 30-province emission inventory
+2022,Chongqing,Construction,1.908616,0.0,1.908616,CEADs 2022 30-province emission inventory
+2022,Chongqing,"Transportation, Storage, Post and Telecommunication Services",14.176616,0.0,14.176616,CEADs 2022 30-province emission inventory
+2022,Chongqing,"Wholesale, Retail Trade and Catering Services",3.406978,0.0,3.406978,CEADs 2022 30-province emission inventory
+2022,Chongqing,Others,1.030956,0.0,1.030956,CEADs 2022 30-province emission inventory
+2022,Chongqing,Urban,9.752054,0.0,9.752054,CEADs 2022 30-province emission inventory
+2022,Chongqing,Rural,2.358874,0.0,2.358874,CEADs 2022 30-province emission inventory
+2022,Shaanxi,TotalEmissions,365.526129,18.915881,346.610249,CEADs 2022 30-province emission inventory
+2022,Shaanxi,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",1.861654,0.0,1.861654,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Coal Mining and Dressing,25.803782,0.0,25.803782,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Petroleum and Natural Gas Extraction,4.944741,0.0,4.944741,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Ferrous Metals Mining and Dressing,0.020509,0.0,0.020509,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Nonferrous Metals Mining and Dressing,0.057383,0.0,0.057383,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Nonmetal Minerals Mining and Dressing,0.080473,0.0,0.080473,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Other Minerals Mining and Dressing,0.214866,0.0,0.214866,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Food Processing,0.154948,0.0,0.154948,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Food Production,0.288456,0.0,0.288456,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Beverage Production,0.082576,0.0,0.082576,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Tobacco Processing,0.023376,0.0,0.023376,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Textile Industry,0.018962,0.0,0.018962,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Garments and Other Fiber Products,0.001906,0.0,0.001906,CEADs 2022 30-province emission inventory
+2022,Shaanxi,"Leather, Furs, Down and Related Products",0.006074,0.0,0.006074,CEADs 2022 30-province emission inventory
+2022,Shaanxi,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.003507,0.0,0.003507,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Furniture Manufacturing,0.003059,0.0,0.003059,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Papermaking and Paper Products,0.038636,0.0,0.038636,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Printing and Record Medium Reproduction,0.028668,0.0,0.028668,CEADs 2022 30-province emission inventory
+2022,Shaanxi,"Cultural, Educational and Sports Articles",0.006725,0.0,0.006725,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Petroleum Processing and Coking,17.883769,0.0,17.883769,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Raw Chemical Materials and Chemical Products,0.433616,0.0,0.433616,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Medical and Pharmaceutical Products,0.01457,0.0,0.01457,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Chemical Fiber,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Rubber Products,0.00622,0.0,0.00622,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Plastic Products,0.00622,0.0,0.00622,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Nonmetal Mineral Products,22.473358,18.915881,3.557477,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Smelting and Pressing of Ferrous Metals,24.183186,0.0,24.183186,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Smelting and Pressing of Nonferrous Metals,6.284391,0.0,6.284391,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Metal Products,0.036247,0.0,0.036247,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Ordinary Machinery,0.55051,0.0,0.55051,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Equipment for Special Purposes,0.063484,0.0,0.063484,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Transportation Equipment,0.30561,0.0,0.30561,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Electric Equipment and Machinery,0.117957,0.0,0.117957,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Electronic and Telecommunications Equipment,0.112794,0.0,0.112794,CEADs 2022 30-province emission inventory
+2022,Shaanxi,"Instruments, Meters, Cultural and Office Machinery",0.022976,0.0,0.022976,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Other Manufacturing Industry,0.046396,0.0,0.046396,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Scrap and waste,0.008109,0.0,0.008109,CEADs 2022 30-province emission inventory
+2022,Shaanxi,"Production and Supply of Electric Power, Steam and Hot Water",225.463989,0.0,225.463989,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Production and Supply of Gas,5.290422,0.0,5.290422,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Production and Supply of Tap Water,0.016719,0.0,0.016719,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Construction,1.605542,0.0,1.605542,CEADs 2022 30-province emission inventory
+2022,Shaanxi,"Transportation, Storage, Post and Telecommunication Services",10.580088,0.0,10.580088,CEADs 2022 30-province emission inventory
+2022,Shaanxi,"Wholesale, Retail Trade and Catering Services",3.112408,0.0,3.112408,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Others,1.388321,0.0,1.388321,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Urban,7.825449,0.0,7.825449,CEADs 2022 30-province emission inventory
+2022,Shaanxi,Rural,4.05348,0.0,4.05348,CEADs 2022 30-province emission inventory
+2022,Qinghai,TotalEmissions,55.333434,2.834309,52.499125,CEADs 2022 30-province emission inventory
+2022,Qinghai,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0.324864,0.0,0.324864,CEADs 2022 30-province emission inventory
+2022,Qinghai,Coal Mining and Dressing,0.316235,0.0,0.316235,CEADs 2022 30-province emission inventory
+2022,Qinghai,Petroleum and Natural Gas Extraction,4.221526,0.0,4.221526,CEADs 2022 30-province emission inventory
+2022,Qinghai,Ferrous Metals Mining and Dressing,0.048022,0.0,0.048022,CEADs 2022 30-province emission inventory
+2022,Qinghai,Nonferrous Metals Mining and Dressing,0.058365,0.0,0.058365,CEADs 2022 30-province emission inventory
+2022,Qinghai,Nonmetal Minerals Mining and Dressing,0.083405,0.0,0.083405,CEADs 2022 30-province emission inventory
+2022,Qinghai,Other Minerals Mining and Dressing,0.000176,0.0,0.000176,CEADs 2022 30-province emission inventory
+2022,Qinghai,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Qinghai,Food Processing,0.027422,0.0,0.027422,CEADs 2022 30-province emission inventory
+2022,Qinghai,Food Production,0.01391,0.0,0.01391,CEADs 2022 30-province emission inventory
+2022,Qinghai,Beverage Production,0.008327,0.0,0.008327,CEADs 2022 30-province emission inventory
+2022,Qinghai,Tobacco Processing,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Qinghai,Textile Industry,0.00761,0.0,0.00761,CEADs 2022 30-province emission inventory
+2022,Qinghai,Garments and Other Fiber Products,0.010769,0.0,0.010769,CEADs 2022 30-province emission inventory
+2022,Qinghai,"Leather, Furs, Down and Related Products",0.000505,0.0,0.000505,CEADs 2022 30-province emission inventory
+2022,Qinghai,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Qinghai,Furniture Manufacturing,0.00018,0.0,0.00018,CEADs 2022 30-province emission inventory
+2022,Qinghai,Papermaking and Paper Products,0.002842,0.0,0.002842,CEADs 2022 30-province emission inventory
+2022,Qinghai,Printing and Record Medium Reproduction,0.003999,0.0,0.003999,CEADs 2022 30-province emission inventory
+2022,Qinghai,"Cultural, Educational and Sports Articles",0.005268,0.0,0.005268,CEADs 2022 30-province emission inventory
+2022,Qinghai,Petroleum Processing and Coking,0.231037,0.0,0.231037,CEADs 2022 30-province emission inventory
+2022,Qinghai,Raw Chemical Materials and Chemical Products,4.594597,0.0,4.594597,CEADs 2022 30-province emission inventory
+2022,Qinghai,Medical and Pharmaceutical Products,0.011339,0.0,0.011339,CEADs 2022 30-province emission inventory
+2022,Qinghai,Chemical Fiber,0.123284,0.0,0.123284,CEADs 2022 30-province emission inventory
+2022,Qinghai,Rubber Products,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Qinghai,Plastic Products,7.8e-05,0.0,7.8e-05,CEADs 2022 30-province emission inventory
+2022,Qinghai,Nonmetal Mineral Products,5.390215,2.834309,2.555906,CEADs 2022 30-province emission inventory
+2022,Qinghai,Smelting and Pressing of Ferrous Metals,7.317268,0.0,7.317268,CEADs 2022 30-province emission inventory
+2022,Qinghai,Smelting and Pressing of Nonferrous Metals,0.678754,0.0,0.678754,CEADs 2022 30-province emission inventory
+2022,Qinghai,Metal Products,0.021205,0.0,0.021205,CEADs 2022 30-province emission inventory
+2022,Qinghai,Ordinary Machinery,0.024937,0.0,0.024937,CEADs 2022 30-province emission inventory
+2022,Qinghai,Equipment for Special Purposes,0.002328,0.0,0.002328,CEADs 2022 30-province emission inventory
+2022,Qinghai,Transportation Equipment,0.000193,0.0,0.000193,CEADs 2022 30-province emission inventory
+2022,Qinghai,Electric Equipment and Machinery,0.001486,0.0,0.001486,CEADs 2022 30-province emission inventory
+2022,Qinghai,Electronic and Telecommunications Equipment,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Qinghai,"Instruments, Meters, Cultural and Office Machinery",0.0018,0.0,0.0018,CEADs 2022 30-province emission inventory
+2022,Qinghai,Other Manufacturing Industry,0.003871,0.0,0.003871,CEADs 2022 30-province emission inventory
+2022,Qinghai,Scrap and waste,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Qinghai,"Production and Supply of Electric Power, Steam and Hot Water",18.54754,0.0,18.54754,CEADs 2022 30-province emission inventory
+2022,Qinghai,Production and Supply of Gas,0.000293,0.0,0.000293,CEADs 2022 30-province emission inventory
+2022,Qinghai,Production and Supply of Tap Water,0.018872,0.0,0.018872,CEADs 2022 30-province emission inventory
+2022,Qinghai,Construction,0.774429,0.0,0.774429,CEADs 2022 30-province emission inventory
+2022,Qinghai,"Transportation, Storage, Post and Telecommunication Services",4.941314,0.0,4.941314,CEADs 2022 30-province emission inventory
+2022,Qinghai,"Wholesale, Retail Trade and Catering Services",1.368329,0.0,1.368329,CEADs 2022 30-province emission inventory
+2022,Qinghai,Others,2.21206,0.0,2.21206,CEADs 2022 30-province emission inventory
+2022,Qinghai,Urban,2.178054,0.0,2.178054,CEADs 2022 30-province emission inventory
+2022,Qinghai,Rural,1.756728,0.0,1.756728,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,TotalEmissions,273.293396,5.404288,267.889108,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,"Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",12.664902,0.0,12.664902,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Coal Mining and Dressing,3.804407,0.0,3.804407,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Petroleum and Natural Gas Extraction,2.87125,0.0,2.87125,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Ferrous Metals Mining and Dressing,0.024414,0.0,0.024414,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Nonferrous Metals Mining and Dressing,0.029659,0.0,0.029659,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Nonmetal Minerals Mining and Dressing,0.036739,0.0,0.036739,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Other Minerals Mining and Dressing,0.102761,0.0,0.102761,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Logging and Transport of Wood and Bamboo,0.0,0.0,0.0,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Food Processing,2.353726,0.0,2.353726,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Food Production,0.694404,0.0,0.694404,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Beverage Production,0.703932,0.0,0.703932,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Tobacco Processing,0.037859,0.0,0.037859,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Textile Industry,0.05049,0.0,0.05049,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Garments and Other Fiber Products,0.004015,0.0,0.004015,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,"Leather, Furs, Down and Related Products",0.00276,0.0,0.00276,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,"Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.107748,0.0,0.107748,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Furniture Manufacturing,0.017117,0.0,0.017117,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Papermaking and Paper Products,0.076567,0.0,0.076567,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Printing and Record Medium Reproduction,0.014634,0.0,0.014634,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,"Cultural, Educational and Sports Articles",0.043315,0.0,0.043315,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Petroleum Processing and Coking,7.827547,0.0,7.827547,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Raw Chemical Materials and Chemical Products,1.605665,0.0,1.605665,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Medical and Pharmaceutical Products,0.380998,0.0,0.380998,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Chemical Fiber,0.0031,0.0,0.0031,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Rubber Products,0.037715,0.0,0.037715,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Plastic Products,0.037715,0.0,0.037715,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Nonmetal Mineral Products,8.24068,5.404288,2.836392,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Smelting and Pressing of Ferrous Metals,12.659804,0.0,12.659804,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Smelting and Pressing of Nonferrous Metals,2.787743,0.0,2.787743,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Metal Products,0.041071,0.0,0.041071,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Ordinary Machinery,0.092552,0.0,0.092552,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Equipment for Special Purposes,3.587443,0.0,3.587443,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Transportation Equipment,0.44519,0.0,0.44519,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Electric Equipment and Machinery,0.038398,0.0,0.038398,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Electronic and Telecommunications Equipment,0.00427,0.0,0.00427,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,"Instruments, Meters, Cultural and Office Machinery",0.003797,0.0,0.003797,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Other Manufacturing Industry,0.024578,0.0,0.024578,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Scrap and waste,0.000882,0.0,0.000882,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,"Production and Supply of Electric Power, Steam and Hot Water",172.414949,0.0,172.414949,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Production and Supply of Gas,0.083887,0.0,0.083887,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Production and Supply of Tap Water,0.0056,0.0,0.0056,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Construction,0.290603,0.0,0.290603,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,"Transportation, Storage, Post and Telecommunication Services",17.015396,0.0,17.015396,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,"Wholesale, Retail Trade and Catering Services",8.04184,0.0,8.04184,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Others,6.769018,0.0,6.769018,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Urban,5.002882,0.0,5.002882,CEADs 2022 30-province emission inventory
+2022,Heilongjiang,Rural,2.209376,0.0,2.209376,CEADs 2022 30-province emission inventory

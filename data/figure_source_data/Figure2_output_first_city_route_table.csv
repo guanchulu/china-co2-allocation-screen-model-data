@@ -1,0 +1,10 @@
+city,pathway_label,category,allocated,allocated_mtco2_per_year,other_mtco2_per_year,durable,profit_busd,main_share_percent
+Hami,Storage,geological_storage,1.85,1.5,0.3500000000000001,1.85,0.426639,81.08108108108108
+Fuyang,Mineralization,mineral_products,2.593,2.593,0.0,2.593,0.956826,100.0
+Dezhou,Mineralization,mineral_products,3.128,3.128,0.0,3.128,1.148759,100.0
+Yulin,Mineralization,mineral_products,4.407,4.407,0.0,4.407,1.61797,100.0
+Shenzhen,RWGS-CO,chemicals,12.8,7.141,5.659000000000001,5.659,8.239462999999999,55.7890625
+Haixi,E-formate,chemicals,13.042,7.306,5.736,1.955,12.804956,56.01901548842202
+Yinchuan,Storage,geological_storage,13.536,5.679,7.856999999999999,13.536,2.962824,41.954787234042556
+Zaozhuang,Mineralization,mineral_products,14.872,14.872,0.0,14.872,5.475789,100.0
+Ordos,RWGS-CO,chemicals,19.977,7.141,12.836,6.617,16.082568,35.746108024227865

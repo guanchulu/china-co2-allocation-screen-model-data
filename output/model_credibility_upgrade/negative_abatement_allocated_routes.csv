@@ -1,0 +1,2 @@
+year,scenario,objective,climate_constraint,durable_target_mtco2_per_year,source_id,destination_id,category,pathway,product,allocated_mtco2_per_year,net_avoided_tco2e_per_tco2,no_allocated_negative_abatement_routes,reason,run_id,generated_at,source_lp_summary_hash,source_lp_allocations_hash,source_final_matrix_hash
+,,,,,,,,,,0.0,,1,Final LP allocations contain no selected negative-net-avoided routes.,model_credibility_upgrade_20260512222156,2026-05-12T22:21:56,69691763fdd2e4d2,694c3abc6d066c56,76f194447241fdc2

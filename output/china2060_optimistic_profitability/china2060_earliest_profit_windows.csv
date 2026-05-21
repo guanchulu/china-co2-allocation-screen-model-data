@@ -1,0 +1,13 @@
+technology_family,pathway,product,first_profitable_year,first_profitable_margin_usd_per_tco2,first_profitable_city,best_year,best_margin_usd_per_tco2,best_city,best_product_price_usd_per_kg,best_break_even_product_price_usd_per_kg,interpretation
+electrochemical,electrolysis_to_co,carbon_monoxide,2060,37.3205051285737,哈密市,2060,37.3205051285737,哈密市,2.6,2.4491820504054544,profitable_in_effort_case
+electrochemical,electrolysis_to_ethylene,ethylene,,,,2060,-719.971562925567,哈密市,4.5,16.222716710709783,not_profitable_even_by_2060_effort_case
+electrochemical,electrolysis_to_formate,formic_acid_equivalent,2040,204.70037491295636,海西蒙古族藏族自治州,2060,904.7909773938361,哈密市,4.7,1.9690601178715958,profitable_in_effort_case
+mineralization,mineralization,carbonate_product,2035,1.8296230118982635,阜阳市,2060,312.27778192735457,阜阳市,0.165,0.0,profitable_in_effort_case
+photochemical,photocatalytic_to_co,carbon_monoxide,,,,2060,-267.4956008069189,哈密市,2.6,5.842973633417356,not_profitable_even_by_2060_effort_case
+photochemical,photoelectrochemical_to_formate,formic_acid_equivalent,2050,113.43326596709426,哈密市,2060,292.7218664182778,哈密市,4.7,2.93294917976448,profitable_in_effort_case
+storage,geological_storage,none,2050,26.972866021131665,兰州市,2060,113.07503248026822,兰州市,0.0,inf,profitable_in_effort_case
+thermochemical,co2_h2_ft_saf,sustainable_aviation_fuel,2040,559.359066860929,深圳市,2060,1906.1588402091224,深圳市,14.0,2.2826322804084684,profitable_in_effort_case
+thermochemical,co2_methanol_to_jet_saf,sustainable_aviation_fuel,2040,67.92667096289074,深圳市,2060,1171.0618457971912,深圳市,14.0,4.491229812739973,profitable_in_effort_case
+thermochemical,co2_to_methane,methane,2045,156.57888380507654,深圳市,2060,627.2042390536325,深圳市,4.1,2.1526479343111085,profitable_in_effort_case
+thermochemical,co2_to_methanol,methanol,2040,12.452615203591222,鄂尔多斯市,2060,570.6664314441293,鄂尔多斯市,2.1,1.1532592694279036,profitable_in_effort_case
+thermochemical,rwgs_to_co,carbon_monoxide,2040,177.19980817922362,海西蒙古族藏族自治州,2060,785.2964816542717,哈密市,2.6,1.0570594516147283,profitable_in_effort_case
