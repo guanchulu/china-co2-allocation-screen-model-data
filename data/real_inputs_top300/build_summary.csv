@@ -1,0 +1,2 @@
+source_year,top_sources,capture_rate,exchange_rate_cny_per_usd,storage_horizon_years,source_calibration_path,source_count,source_available_mtpa,destination_count,storage_destination_count,total_destination_capacity_mtpa,hourly_profile_rows,hub_count,carbon_price_usd_per_tco2,durable_removal_credit_usd_per_tco2
+2024,300,0.9,7.2,20,data\processed\co2_sources\source_inventory_calibration_fallback.csv,300,2963.097401,27,23,594.417296,271560,8,10.776389,11.591667

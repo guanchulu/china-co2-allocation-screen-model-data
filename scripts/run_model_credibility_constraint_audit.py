@@ -1,4 +1,4 @@
-"""Audit whether credibility upgrades are active in the dynamic model.
+﻿"""Audit whether credibility upgrades are active in the dynamic model.
 
 This is a reviewer-side gate. It does not judge whether every proxy is perfect;
 it checks that each claimed upgrade has machine-readable outputs and that the
@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OPT = ROOT / "output" / "china2060_deployment_optimization"
 CRED = ROOT / "output" / "model_credibility_upgrade"
 CHINA = ROOT / "output" / "china2060_optimistic_profitability"
-DOCS = ROOT / "docs" / "joule_submission"
+DOCS = ROOT / "docs" / "release_20260530" / "model_generated_docs"
 
 
 def f(value: Any, default: float = math.nan) -> float:

@@ -14,10 +14,11 @@ Set the package path before running scripts directly:
 $env:PYTHONPATH = "src"
 ```
 
-Run tests:
+Run the lightweight checks:
 
 ```powershell
-py -3 -m pytest -q
+py -3 -m compileall -q src scripts
+py -3 -m pytest -q tests
 ```
 
 ## Core Scripts
@@ -29,29 +30,68 @@ py -3 scripts/run_annual_optimistic_proxy_pipeline.py
 py -3 scripts/run_china2060_optimistic_profitability.py
 py -3 scripts/run_model_credibility_constraint_audit.py
 py -3 scripts/run_c_grade_recycled_premium_sensitivity_20260516.py
-py -3 scripts/validate_manuscript_conclusions.py
+py -3 scripts/validate_current_model_release.py
+```
+
+Interactive-map data are produced or updated by:
+
+```powershell
+py -3 scripts/build_interactive_map_data.py
+py -3 scripts/build_interactive_map_release.py
+py -3 scripts/update_interactive_map_from_final_regression.py
 ```
 
 The plotting and source-data scripts are included to preserve the figure-data interface, but the GitHub repository is primarily a model/data release. High-resolution submission figures and manuscript layout files remain outside this repository.
 
 ## Expected Headline Values
 
-The current manuscript-facing 2060 policy-supported values are:
+The current manuscript-facing 2060 policy-supported, climate-constrained LP values are:
 
 ```text
-managed CO2:            86.2 MtCO2 yr-1
-durable CO2:            54.6 MtCO2 yr-1
-net avoided emissions:  72.2 MtCO2e yr-1
-profit:                 49.7 BUSD yr-1
+managed CO2:            86.204 MtCO2 yr-1
+durable CO2:            54.617 MtCO2 yr-1
+net avoided emissions:  72.157 MtCO2e yr-1
+profit:                 49.716 BUSD yr-1
+negative-net selected:   0.000 MtCO2 yr-1
+climate-negative profit: 0.000 MtCO2 yr-1
 ```
 
-Use the CSV files in `data/figure_source_data/`, `output/conclusion_validation/`, `output/c_grade_recycled_premium_sensitivity_20260516/` and `output/model_credibility_upgrade/` to trace rounded manuscript values back to generated source data.
+Use these files to trace rounded manuscript values:
+
+```text
+output/china2060_deployment_optimization/lp_deployment_summary.csv
+output/china2060_deployment_optimization/uncertainty_positive_probability.csv
+output/c_grade_recycled_premium_sensitivity_20260516/
+output/final_multiscenario_regression/
+output/ai_enhancement_layer_optimistic_proxy_v2/
+docs/release_20260530/github_sync_validation_20260601.md
+```
+
+## Interactive Map Consistency
+
+The map repository uses the same synchronized JSON files as the model release. The required map files are:
+
+```text
+annual_lp_summary_2030_2060.json
+city_boundaries.geojson
+city_metrics.json
+city_names_en.json
+city_overlay.json
+expanded_chain_delta.json
+expanded_chain_summary.json
+final_dynamic_map_summary.json
+route_links.json
+summary.json
+supporting_tables.json
+```
+
+The release check verifies that the model and static-site copies are byte-identical and parse as valid JSON.
 
 ## Known Non-Reproducible-From-GitHub Items
 
 This GitHub repository excludes:
 
-- raw third-party datasets;
+- raw third-party datasets that cannot be redistributed cleanly;
 - large annual hourly electricity files;
 - large full scenario allocation matrices;
 - high-resolution submission figures;

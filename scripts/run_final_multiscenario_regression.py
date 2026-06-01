@@ -1,4 +1,4 @@
-"""Final multi-scenario regression gate for the dynamic CO2 model.
+﻿"""Final multi-scenario regression gate for the dynamic CO2 model.
 
 The goal is not to prove one favorable case. This script checks that the final
 model is internally consistent across policy, market, energy, source, transport,
@@ -24,7 +24,7 @@ OPT = ROOT / "output" / "china2060_deployment_optimization"
 STRESS = ROOT / "output" / "china2060_market_stress"
 CRED = ROOT / "output" / "model_credibility_upgrade"
 MAP = ROOT / "docs" / "interactive_map" / "data"
-DOCS = ROOT / "docs" / "joule_submission"
+DOCS = ROOT / "docs" / "release_20260530" / "model_generated_docs"
 OUT = ROOT / "output" / "final_multiscenario_regression"
 AI = ROOT / "output" / "ai_enhancement_layer_optimistic_proxy_v2"
 REAL_SUPPLEMENTS = ROOT / "data" / "processed" / "real_data_supplements"

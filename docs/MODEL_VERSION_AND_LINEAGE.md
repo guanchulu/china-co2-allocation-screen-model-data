@@ -4,13 +4,9 @@
 
 This repository contains the current 2030-2060 dynamic China CO2 allocation screening model and its lightweight reproducibility data package.
 
-It was assembled from the current submission package:
+It was assembled from the current local upload-ready reproducibility package.
 
-```text
-G:\co2 project joule 1\co2_joule_submission_package_20260516
-```
-
-The release is intentionally curated. It contains model code, selected current scripts, model-ready inputs, processed derivatives, figure source data, lightweight output summaries and audit files. It does not contain the complete local working package.
+The release is intentionally curated. It contains model code, selected current scripts, model-ready inputs, processed derivatives, lightweight output summaries and audit files. It does not contain the complete local working package, manuscript files, SI documents, PowerPoint files or submission artwork.
 
 ## What Counts as the New Model
 

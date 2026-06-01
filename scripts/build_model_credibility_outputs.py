@@ -1,4 +1,4 @@
-"""Build reviewer-facing credibility outputs for the dynamic CO2 model.
+﻿"""Build reviewer-facing credibility outputs for the dynamic CO2 model.
 
 The files generated here are not decorative appendices. They translate model
 inputs, LP constraints, selected allocations, and evidence grades into explicit
@@ -24,7 +24,7 @@ FRONTIER = ROOT / "output" / "china2060_frontier_upgrade"
 STRESS = ROOT / "output" / "china2060_market_stress"
 REG = ROOT / "output" / "final_multiscenario_regression"
 OUT = ROOT / "output" / "model_credibility_upgrade"
-DOCS = ROOT / "docs" / "joule_submission"
+DOCS = ROOT / "docs" / "release_20260530" / "model_generated_docs"
 
 YEARS = [2030, 2035, 2040, 2045, 2050, 2055, 2060]
 EPS = 1e-9

@@ -1,79 +1,44 @@
 [
   {
-    "claim": "Current commodity-like conditions do not support broad CO2 utilization.",
-    "computed": "All 12 pathway best cases are negative; closest route is geological_storage at -1.76 USD/tCO2.",
-    "evidence": "output/standard_profitability_matrix/standard_scenario_pathway_summary.csv",
     "status": "PASS",
-    "logic": "A universal utilization claim would require at least one route family to be positive in the standard matrix. The current matrix instead makes storage the least-negative benchmark."
+    "claim": "Policy-supported 2060 climate-constrained LP headline matches the current model and manuscript boundary.",
+    "computed": "Managed=86.204393 Mt CO2 yr-1; durable=54.616559 Mt CO2 yr-1; net avoided=72.156832 Mt CO2e yr-1; profit=49.715795 BUSD yr-1.",
+    "evidence": "output/optimistic_proxy/optimistic_proxy_lp_summary_annual_2030_2060.csv",
+    "logic": "Headline row is year=2060, scenario=policy_supported_effort, objective=climate_constrained_profit_max, climate_constraint=positive_net_avoided."
   },
   {
-    "claim": "Profitability opens sequentially between 2035 and 2055 under the effort case.",
-    "computed": "mineralization=2035; geological_storage=2040; co2_h2_ft_saf=2040; rwgs_to_co=2040; electrolysis_to_formate=2040; co2_methanol_to_jet_saf=2040; co2_to_methanol=2040; co2_to_methane=2045; photoelectrochemical_to_formate=2050; electrolysis_to_co=2060; electrolysis_to_ethylene=not_positive; photocatalytic_to_co=not_positive",
-    "evidence": "output/china2060_optimistic_profitability/china2060_earliest_profit_windows.csv",
     "status": "PASS",
-    "logic": "The positive conclusion is conditional on synchronized clean power, hydrogen, policy, product markets, and route learning; the timing table prevents the paper from implying immediate or universal profitability."
+    "claim": "Selected portfolio excludes negative-abatement and profitable climate-negative flow.",
+    "computed": "negative_net_avoided_allocated=0.000000 Mt CO2 yr-1; profitable_but_climate_negative=0.000000 Mt CO2 yr-1.",
+    "evidence": "output/optimistic_proxy/optimistic_proxy_lp_summary_annual_2030_2060.csv",
+    "logic": "Climate-negative private value is exposed as a safeguard and is not hidden inside total profit."
   },
   {
-    "claim": "Lowering the point-source threshold expands diagnosis but not broad profitability.",
-    "computed": "3585 lower-threshold sources, 344 city-chain records, 56 DAC fallback cities, DAC margin -105.0 USD/tCO2.",
-    "evidence": "docs/interactive_map/data/expanded_chain_summary.json",
     "status": "PASS",
-    "logic": "This separates map completeness from economic success: DAC fallback is deliberately negative, and lower-threshold sources usually need aggregation rather than standalone plants."
+    "claim": "Interactive-map data are synchronized with the current LP headline.",
+    "computed": "model_version=final_multiscenario_regression_2030_2060; city_count=167; allocated_cities_2060=9; managed=86.204; durable=54.617; net_avoided=72.157; profit=49.716.",
+    "evidence": "co2-interactive-map/data/summary.json and docs/interactive_map_public/static_site/data/summary.json",
+    "logic": "Root and static map JSON files parse successfully and have matching SHA-256 hashes."
   },
   {
-    "claim": "The dynamic 2060 maximum-profit LP selects 332 Mt managed, 259 Mt durable, and about 151 BUSD/yr profit.",
-    "computed": "332.5 Mt managed; 258.9 Mt durable; 151.1 BUSD/yr.",
-    "evidence": "output/china2060_deployment_optimization/lp_deployment_summary.csv",
     "status": "PASS",
-    "logic": "This is the optimized profit frontier, not a greedy stress screen; the manuscript must keep LP and greedy allocator quantities distinct."
+    "claim": "AI/ML support layer is present but bounded as proxy/support evidence.",
+    "computed": "Inventory files present; 42 model/prediction artifacts found; training script present.",
+    "evidence": "output/ai_enhancement_layer_optimistic_proxy_v2; scripts/support_layer_20260512/train_ai_enhancement_layer.py",
+    "logic": "AI/ML assists gap filling, surrogates, correlated uncertainty and QA; it does not replace explicit LP/TEA/LCA/spatial equations."
   },
   {
-    "claim": "The optimized first wave is spatially concentrated rather than nationally diffuse.",
-    "computed": "Top five city chains carry 41.4% of selected flow; categories: geological_storage: 216.9 Mt (65.2%), synthetic_fuels: 51.7 Mt (15.6%), mineral_products: 42.0 Mt (12.6%), chemicals: 21.8 Mt (6.6%).",
-    "evidence": "output/china2060_frontier_upgrade/frontier_top_allocations.csv",
     "status": "PASS",
-    "logic": "This supports the paper's planning logic: a 344-city diagnostic map does not imply hundreds of independent investable plants."
+    "claim": "GitHub repository scope excludes manuscript, SI, PowerPoint, and submission-figure deliverables.",
+    "computed": "No Word/PowerPoint files and no non-raw submission figure directories are present in the model repository.",
+    "evidence": "repository artifact-scope scan",
+    "logic": "Repository is model/data/code only; raw provenance files under data/raw are retained only when they support model inputs."
   },
   {
-    "claim": "A 500 Mt/yr durable target is feasible under policy support, but 1.0 Gt/yr is infeasible in the screened network.",
-    "computed": "500 Mt target success=1, profit=146.1 BUSD/yr; 1000 Mt target success=0.",
-    "evidence": "output/china2060_deployment_optimization/lp_deployment_summary.csv",
     "status": "PASS",
-    "logic": "This is not a national impossibility theorem; it is a screened-network insufficiency result that justifies the storage/mineralization backbone argument."
-  },
-  {
-    "claim": "Policy exit preserves some product profit but collapses durable climate service.",
-    "computed": "Supported=310.4 Mt managed/236.9 Mt durable/137.1 BUSD; policy exit=42.0 Mt durable; commodity-only=0.0 Mt durable; compound=50.1 Mt managed.",
-    "evidence": "output/china2060_market_stress/market_stress_summary.csv",
-    "status": "PASS",
-    "logic": "This is the core profit-versus-climate-service logic. Product markets can fund some short-cycle routes, but durable service needs explicit carbon value."
-  },
-  {
-    "claim": "Monte Carlo results support route-specific rather than generic uncertainty claims.",
-    "computed": "FT-SAF=100.0%, mineralization=100.0%, storage=88.3%, E-ethylene=0.0%; storage driver=policy_credit, FT-SAF driver=product_price.",
-    "evidence": "output/china2060_deployment_optimization/uncertainty_positive_probability.csv; output/china2060_deployment_optimization/uncertainty_driver_rank.csv",
-    "status": "PASS",
-    "logic": "The logic is falsifiable: changing product price affects conversion routes first, while changing durable credit affects storage first."
-  },
-  {
-    "claim": "EOR is not counted as durable neutrality capacity.",
-    "computed": "Central 75 USD/bbl EOR allocation=0.0 MtCO2/yr; screened EOR annual capacity=99.4 MtCO2/yr.",
-    "evidence": "output/china2060_market_stress/eor_overlay_summary.csv; data/processed/storage/eor_city_screening.csv",
-    "status": "PASS",
-    "logic": "The paper can discuss EOR as an oilfield-constrained private-revenue overlay, but not as a default carbon-neutrality route."
-  },
-  {
-    "claim": "The remaining largest data-risk is cement/nonmetal-mineral source completeness.",
-    "computed": "Current cement source layer covers 4.5% of the screening-scale cement-process anchor.",
-    "evidence": "output/submission_upgrade_v2/industrial_source_balance_v2.csv",
-    "status": "WARN",
-    "logic": "This does not invalidate the current screening conclusions, but it limits any strong national cement-sector or mineralization-capacity claim before asset-layer expansion."
-  },
-  {
-    "claim": "Main text and SI contain the current headline numbers and no known stale headline values.",
-    "computed": "stale=none; missing=none.",
-    "evidence": "docs/joule_submission/manuscript.md; docs/joule_submission/supplemental_information.md",
-    "status": "PASS",
-    "logic": "This is a surface-text check; it complements, but does not replace, table-level claim validation."
+    "claim": "Model code compiles and test suite passes after replacing the old model tree.",
+    "computed": "compileall succeeded; pytest reports 10 passed.",
+    "evidence": "src, scripts and tests",
+    "logic": "Sanity checks passed after synchronizing current source, input and output directories."
   }
 ]

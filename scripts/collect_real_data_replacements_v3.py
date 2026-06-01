@@ -1,4 +1,4 @@
-"""Collect real-data replacements and auditable substitutes for submission V3.
+﻿"""Collect real-data replacements and auditable substitutes for submission V3.
 
 The goal is not to hide missing data. Each row states whether the preferred
 dataset was found, downloaded, blocked, or replaced by a transparent proxy.
@@ -14,7 +14,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 OUT = ROOT / "output" / "real_data_search_v3"
-DOC = ROOT / "docs" / "joule_submission" / "real_data_search_v3_summary.md"
+DOC = ROOT / "docs" / "release_20260530" / "model_generated_docs" / "real_data_search_v3_summary.md"
 
 
 def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:

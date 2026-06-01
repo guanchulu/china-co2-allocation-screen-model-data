@@ -1,0 +1,7 @@
+name,path
+sources,data\real_inputs_smoke\spatial_sources_real.csv
+source_metadata,data\real_inputs_smoke\spatial_sources_real_metadata.csv
+destinations,data\real_inputs_smoke\spatial_destinations_real.csv
+hourly_profiles,data\real_inputs_smoke\hourly_energy_profiles_real.csv
+hubs,data\real_inputs_smoke\hubs_real.csv
+summary,data\real_inputs_smoke\build_summary.csv

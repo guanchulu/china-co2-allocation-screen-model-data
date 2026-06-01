@@ -1,7 +1,0 @@
-route_group,metric,value,share_percent,color
-B durable,Managed,54.617,63.357113856504846,#4C9A6A
-B durable,Profit,15.525,31.227999597706933,#4C9A6A
-B durable,Durable,54.617,100.0,#4C9A6A
-C recycled,Managed,31.588,36.642886143495154,#E09A3A
-C recycled,Profit,34.19,68.77200040229307,#E09A3A
-C recycled,Durable,0.0,0.0,#E09A3A

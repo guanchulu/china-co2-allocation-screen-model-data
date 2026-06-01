@@ -1,0 +1,3 @@
+input_file,system_rows,selected_for_main_emulator
+H:\chatgpt\co2_allocation_model\output\monte_carlo_summary.csv,2000,True
+H:\chatgpt\co2_allocation_model\output\expanded_monte_carlo_top300_target450.csv,10,False

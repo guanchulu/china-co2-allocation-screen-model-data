@@ -1,8 +1,0 @@
-product,label,capacity,value,selected_product,evidence,class
-formic_acid_equivalent,Formate,110.83235241867936,45.1656,4.48086090001088,C,Electro/CO
-methanol,Methanol,298.621615208256,216.0,0.0,B,C1 chemicals
-carbon_monoxide,CO,432.8077110941595,41.590500000000006,9.1934662338671,C,Electro/CO
-carbonate_product,Carbonate,469.2058272093258,68.42500000000001,42.89162417205376,C,Mineral
-sustainable_aviation_fuel,SAF,617.1036455720342,430.464,0.0,B,SAF/fuels
-ethylene,Ethylene,747.3527077029939,97.308,0.0,C,Electro/CO
-methane,Methane,1086.684656372085,665.0,0.0,C,C1 chemicals

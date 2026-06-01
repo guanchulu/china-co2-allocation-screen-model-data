@@ -1,0 +1,121 @@
+source_id,climatetrace_source_id,source_name,sector,subsector,source_type_raw,year,emissions_tco2,province_abbr,province_name,capture_rate_assumed
+CT_48193118,48193118,Baise Prefecture City,manufacturing,aluminum,Refinery,2024,33057794.450900715,GX,Guangxi,0.9
+CT_1566610,1566610,Angang Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,31049504.26068237,LN,Liaoning,0.9
+CT_25451405,25451405,Togtoh power station,power,electricity-generation,coal,2024,27893000.0,NM,Inner Mongolia,0.9
+CT_1566560,1566560,Wuhan Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,25916032.84179696,HB,Hubei,0.9
+CT_38089178,38089178,Maanshan Iron and Steel Co Ltd,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,25389837.30984637,JS,Jiangsu,0.9
+CT_1567260,1567260,Inner Mongolia BaoTou Steel Union Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,25167414.710258085,NM,Inner Mongolia,0.9
+CT_32440567,32440567,Baoshan Iron and Steel Co Ltd Headquarters,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,23974640.59474437,SH,Shanghai,0.9
+CT_25453357,25453357,Changshu-2 power station,power,electricity-generation,coal,2024,23766000.0,SH,Shanghai,0.9
+CT_25452549,25452549,Jiaxing power station,power,electricity-generation,coal,2024,22682000.0,SH,Shanghai,0.9
+CT_25450976,25450976,Taishan power station,power,electricity-generation,coal,2024,22285000.0,GD,Guangdong,0.9
+CT_32440512,32440512,Zhangjiagang Hongchang Steel Co Ltd,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,21886763.585368775,SH,Shanghai,0.9
+CT_1566515,1566515,Shougang Jingtang United Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,21766329.832287293,TJ,Tianjin,0.9
+CT_447565,447565,Fengcheng power station,power,electricity-generation,coal,2024,21329000.0,JX,Jiangxi,0.9
+CT_25452546,25452546,Beilun power station,power,electricity-generation,coal,2024,21045000.0,SH,Shanghai,0.9
+CT_452326,452326,East Hope Metals Wucaiwan power station,power,electricity-generation,coal,2024,20924000.0,XJ,Xinjiang,0.9
+CT_25454315,25454315,Fugu Qingshuichuan power station,power,electricity-generation,coal,2024,20742000.0,NM,Inner Mongolia,0.9
+CT_25454598,25454598,Yangxi Zhujiang power station,power,electricity-generation,coal,2024,20365000.0,HI,Hainan,0.9
+CT_25452033,25452033,Waigaoqiao power station,power,electricity-generation,coal,2024,19772000.0,SH,Shanghai,0.9
+CT_45257094,45257094,Golmud (Qarhan) Chemical Complex,manufacturing,chemicals,ammonia,2024,19583306.604715418,QH,Qinghai,0.9
+CT_25453234,25453234,Ninghai power station,power,electricity-generation,coal,2024,19466000.0,ZJ,Zhejiang,0.9
+CT_1566628,1566628,Rizhao Steel Holding Group Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,19273890.749419264,SD,Shandong,0.9
+CT_25450220,25450220,Pingwei power station,power,electricity-generation,coal,2024,19182000.0,AH,Anhui,0.9
+CT_25453086,25453086,Houshi power station,power,electricity-generation,coal,2024,18939000.0,FJ,Fujian,0.9
+CT_32440544,32440544,Bengang Steel Plates Co Ltd,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,18600996.16925433,LN,Liaoning,0.9
+CT_25454092,25454092,Huadian Laizhou power station,power,electricity-generation,coal,2024,18490000.0,SD,Shandong,0.9
+CT_25451402,25451402,Dalate power station,power,electricity-generation,coal,2024,18383000.0,NM,Inner Mongolia,0.9
+CT_447793,447793,Shanghai Shidongkou power station,power,electricity-generation,"coal, gas",2024,18099000.0,SH,Shanghai,0.9
+CT_25454545,25454545,Jurong power station,power,electricity-generation,coal,2024,18060000.0,JS,Jiangsu,0.9
+CT_25453164,25453164,Yuhuan power station,power,electricity-generation,coal,2024,17894000.0,ZJ,Zhejiang,0.9
+CT_25453911,25453911,Taizhou power station,power,electricity-generation,coal,2024,17773000.0,JS,Jiangsu,0.9
+CT_25455866,25455866,Guoneng Shanghaimiao power station,power,electricity-generation,coal,2024,17707000.0,NX,Ningxia,0.9
+CT_25451015,25451015,Qinbei power station,power,electricity-generation,coal,2024,17528000.0,HA,Henan,0.9
+CT_25454834,25454834,Guazhou Changle power station,power,electricity-generation,coal,2024,17177000.0,QH,Qinghai,0.9
+CT_25452028,25452028,Zouxian power station,power,electricity-generation,coal,2024,17127000.0,SD,Shandong,0.9
+CT_25451063,25451063,Hubei Ezhou power station,power,electricity-generation,coal,2024,17073000.0,HB,Hubei,0.9
+CT_25450166,25450166,Suizhong power station,power,electricity-generation,coal,2024,16958000.0,TJ,Tianjin,0.9
+CT_25453828,25453828,Tianjin Beijiang power station,power,electricity-generation,coal,2024,16780000.0,TJ,Tianjin,0.9
+CT_25454807,25454807,Wujiaqu power station,power,electricity-generation,coal,2024,16689000.0,XJ,Xinjiang,0.9
+CT_32440535,32440535,Xinyu Iron and Steel Group Co Ltd,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,16560214.783591054,JX,Jiangxi,0.9
+CT_25453295,25453295,Shangdu power station,power,electricity-generation,coal,2024,16443000.0,BJ,Beijing,0.9
+CT_25455924,25455924,Shandong Xinfa Xinyuan power station,power,electricity-generation,coal,2024,16057000.0,SD,Shandong,0.9
+CT_25457222,25457222,Weiqiao Zouping-1 power station,power,electricity-generation,coal,2024,15914000.0,SD,Shandong,0.9
+CT_25451058,25451058,Yimin power station,power,electricity-generation,coal,2024,15766000.0,JL,Jilin,0.9
+CT_25454362,25454362,Yuanyang Lake power station,power,electricity-generation,coal,2024,15535000.0,NX,Ningxia,0.9
+CT_1566584,1566584,Nanjing Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,15424939.042381708,JS,Jiangsu,0.9
+CT_33999052,33999052,CHN-Yinchuan_methanol,manufacturing,chemicals,methanol,2024,15325876.896000002,NX,Ningxia,0.9
+CT_1566499,1566499,Baosteel Zhanjiang Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,15197703.098231671,HI,Hainan,0.9
+CT_1566505,1566505,Liuzhou Iron and Steel Co Ltd Liuzhou Base,manufacturing,iron-and-steel,BF/BOF,2024,15096828.26289179,GX,Guangxi,0.9
+CT_25454094,25454094,Jiangsu Sheyanggang power station,power,electricity-generation,coal,2024,14971000.0,JS,Jiangsu,0.9
+CT_25453196,25453196,Ningxia Lingwu power station,power,electricity-generation,coal,2024,14971000.0,NX,Ningxia,0.9
+CT_25453930,25453930,Fuzhou Kemen power station,power,electricity-generation,coal,2024,14970000.0,FJ,Fujian,0.9
+CT_25452505,25452505,Ligang power station,power,electricity-generation,coal,2024,14913000.0,JS,Jiangsu,0.9
+CT_25453720,25453720,Jinjie power station,power,electricity-generation,coal,2024,14794000.0,SX,Shanxi,0.9
+CT_25453372,25453372,Chaozhou Sanbaimen power station,power,electricity-generation,coal,2024,14737000.0,FJ,Fujian,0.9
+CT_25454155,25454155,Zhangjiagang Shazhou power station,power,electricity-generation,coal,2024,14699000.0,SH,Shanghai,0.9
+CT_25454308,25454308,Zheneng Yueqing power station,power,electricity-generation,coal,2024,14648000.0,ZJ,Zhejiang,0.9
+CT_25452514,25452514,Yangcheng power station,power,electricity-generation,coal,2024,14431000.0,HA,Henan,0.9
+CT_32440568,32440568,Shanxi Taigang Stainless Steel Co Ltd,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,14249763.497957237,SX,Shanxi,0.9
+CT_1566527,1566527,Hebei Donghai Special Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,14154252.578901898,TJ,Tianjin,0.9
+CT_25450361,25450361,Hanchuan power station,power,electricity-generation,coal,2024,14123600.0,HB,Hubei,0.9
+CT_1566684,1566684,Shandong Iron and Steel Group Rizhao Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,14094119.462258283,SD,Shandong,0.9
+CT_25451041,25451041,Qinzhou power station,power,electricity-generation,coal,2024,14094000.0,GX,Guangxi,0.9
+CT_25453946,25453946,Datong-2 power station,power,electricity-generation,coal,2024,14070000.0,NM,Inner Mongolia,0.9
+CT_25452688,25452688,Xishan Gujiao power station,power,electricity-generation,coal,2024,14070000.0,SX,Shanxi,0.9
+CT_25454596,25454596,Fujian Hongshan power station,power,electricity-generation,coal,2024,14044000.0,FJ,Fujian,0.9
+CT_25453816,25453816,Haimen power station,power,electricity-generation,coal,2024,13989000.0,GD,Guangdong,0.9
+CT_3672990,3672990,"Zouping, Shandong aluminium plant",manufacturing,aluminum,Smelting,2024,13600883.924674954,SD,Shandong,0.9
+CT_25454218,25454218,Xuzhou Pengcheng power station,power,electricity-generation,coal,2024,13491100.0,SD,Shandong,0.9
+CT_25453439,25453439,Heyuan power station,power,electricity-generation,coal,2024,13340200.0,GD,Guangdong,0.9
+CT_38467505,38467505,"Guangxi Huili New Materials Technology Co., Ltd.",manufacturing,lime,Manufacturer | Lime | Quick Lime,2024,13104191.212135924,GX,Guangxi,0.9
+CT_25451574,25451574,Daba power station,power,electricity-generation,coal,2024,12974400.0,NX,Ningxia,0.9
+CT_32440516,32440516,Lianfeng Steel Zhangjiagang Co Ltd,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,12952046.802195475,SH,Shanghai,0.9
+CT_25452916,25452916,Anqing power station,power,electricity-generation,coal,2024,12699500.0,AH,Anhui,0.9
+CT_1566683,1566683,Hebei Zongheng Group Fengnan Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,12606504.326676136,TJ,Tianjin,0.9
+CT_25451326,25451326,Meizhouwan power station,power,electricity-generation,coal,2024,12563700.0,FJ,Fujian,0.9
+CT_32440450,32440450,Hebei Yanshan Iron and Steel Group Co Ltd,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,12483914.928481676,TJ,Tianjin,0.9
+CT_32440428,32440428,SGIS Songshan Co Ltd,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,12187395.438319992,GD,Guangdong,0.9
+CT_25451055,25451055,Jiangsu Nantong power station,power,electricity-generation,coal,2024,12176100.0,SH,Shanghai,0.9
+CT_25455250,25455250,Huaibei Pingshan power station,power,electricity-generation,coal,2024,12114700.0,AH,Anhui,0.9
+CT_48193105,48193105,Zhengzhou Prefecture City,manufacturing,aluminum,Refinery,2024,12071666.51296936,HA,Henan,0.9
+CT_25450591,25450591,Jianbi power station,power,electricity-generation,coal,2024,11995100.0,JS,Jiangsu,0.9
+CT_1566601,1566601,Shanghai Meishan Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,11904537.46420886,JS,Jiangsu,0.9
+CT_25454746,25454746,Shenhua Guoneng Hami power station,power,electricity-generation,coal,2024,11857300.0,XJ,Xinjiang,0.9
+CT_25453943,25453943,Lusigang power station,power,electricity-generation,coal,2024,11662000.0,SH,Shanghai,0.9
+CT_450553,450553,Fenyi power station,power,electricity-generation,coal,2024,11647000.0,JX,Jiangxi,0.9
+CT_1566514,1566514,Chengde Iron and Steel Group Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,11627441.744661069,TJ,Tianjin,0.9
+CT_25453561,25453561,Datang Sanmenxia power station,power,electricity-generation,coal,2024,11602300.0,SN,Shaanxi,0.9
+CT_25453435,25453435,Huainan Tianji power station,power,electricity-generation,coal,2024,11540200.0,AH,Anhui,0.9
+CT_1566573,1566573,Hunan Valin Lianyuan Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,11495735.85609902,HN,Hunan,0.9
+CT_1566507,1566507,Guangxi Shenglong Metallurgical Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,11380513.01398,GX,Guangxi,0.9
+CT_25451572,25451572,Guodian Baoji-2 power station,power,electricity-generation,coal,2024,11363300.0,SN,Shaanxi,0.9
+CT_25455961,25455961,Tongmei Tashan power station,power,electricity-generation,coal,2024,11363300.0,NM,Inner Mongolia,0.9
+CT_25452780,25452780,Zhanjiang power station,power,electricity-generation,coal,2024,11363300.0,HI,Hainan,0.9
+CT_25452965,25452965,Zheneng Wenzhou power station,power,electricity-generation,coal,2024,11363300.0,ZJ,Zhejiang,0.9
+CT_25453514,25453514,Guangdong Huilai power station,power,electricity-generation,coal,2024,11305400.0,GD,Guangdong,0.9
+CT_25452019,25452019,Huaneng Laiwu power station,power,electricity-generation,"coal, gas, other_fossil",2024,11294400.0,SD,Shandong,0.9
+CT_1566756,1566756,Hebei Anfeng Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,11279495.050638705,TJ,Tianjin,0.9
+CT_25453560,25453560,Ningde power station,power,electricity-generation,coal,2024,11218400.0,FJ,Fujian,0.9
+CT_1566611,1566611,Angang Steel Co Ltd Bayuquan branch,manufacturing,iron-and-steel,BF/BOF,2024,11136333.188690228,LN,Liaoning,0.9
+CT_1566623,1566623,Shaanxi Longmen Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,11124201.8120966,SN,Shaanxi,0.9
+CT_25453794,25453794,Huainan Fengtai power station,power,electricity-generation,coal,2024,11120300.0,AH,Anhui,0.9
+CT_25451532,25451532,Daihai power station,power,electricity-generation,coal,2024,11093700.0,NM,Inner Mongolia,0.9
+CT_25453996,25453996,Anhui Bengbu power station,power,electricity-generation,coal,2024,10935400.0,AH,Anhui,0.9
+CT_451089,451089,Ruijin power station,power,electricity-generation,coal,2024,10928000.0,JX,Jiangxi,0.9
+CT_25455926,25455926,Changzhi power station,power,electricity-generation,coal,2024,10912600.0,SX,Shanxi,0.9
+CT_25453351,25453351,Dingzhou power station,power,electricity-generation,coal,2024,10902100.0,HE,Hebei,0.9
+CT_1566516,1566516,Shougang Qian an Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,10836635.694422754,TJ,Tianjin,0.9
+CT_25455150,25455150,Shentou power station,power,electricity-generation,coal,2024,10815800.0,NM,Inner Mongolia,0.9
+CT_451854,451854,Huolinhe Zhanute power station,power,electricity-generation,coal,2024,10732400.0,LN,Liaoning,0.9
+CT_25453201,25453201,Shenhua Hequ power station,power,electricity-generation,coal,2024,10725500.0,NM,Inner Mongolia,0.9
+CT_25453548,25453548,Xinhai power station,power,electricity-generation,coal,2024,10696500.0,JS,Jiangsu,0.9
+CT_25453267,25453267,Hebei Cangdong power station,power,electricity-generation,coal,2024,10682400.0,TJ,Tianjin,0.9
+CT_25454219,25454219,Guohua Taicang power station,power,electricity-generation,coal,2024,10630600.0,SH,Shanghai,0.9
+CT_453137,453137,Henan Xinmi power station,power,electricity-generation,coal,2024,10604700.0,HA,Henan,0.9
+CT_25452703,25452703,Pingliang power station,power,electricity-generation,coal,2024,10576100.0,SN,Shaanxi,0.9
+CT_1566572,1566572,Hunan Valin Xiangtan Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,10541772.58936978,HN,Hunan,0.9
+CT_25452029,25452029,Huaneng Dezhou power station,power,electricity-generation,coal,2024,10534100.0,SD,Shandong,0.9
+CT_450661,450661,Wujing cogen power station,power,electricity-generation,coal,2024,10521500.0,SH,Shanghai,0.9
+CT_449701,449701,Yangluo power station,power,electricity-generation,"coal, oil, other_fossil",2024,10483100.0,HB,Hubei,0.9
+CT_25454323,25454323,China Resources Caofeidian power station,power,electricity-generation,coal,2024,10405100.0,TJ,Tianjin,0.9

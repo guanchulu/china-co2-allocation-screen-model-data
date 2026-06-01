@@ -1,0 +1,21 @@
+source_id,climatetrace_source_id,source_name,sector,subsector,source_type_raw,year,emissions_tco2,province_abbr,province_name,capture_rate_assumed
+CT_48193118,48193118,Baise Prefecture City,manufacturing,aluminum,Refinery,2024,33057794.450900715,GX,Guangxi,0.9
+CT_1566610,1566610,Angang Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,31049504.26068237,LN,Liaoning,0.9
+CT_25451405,25451405,Togtoh power station,power,electricity-generation,coal,2024,27893000.0,NM,Inner Mongolia,0.9
+CT_1566560,1566560,Wuhan Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,25916032.84179696,HB,Hubei,0.9
+CT_38089178,38089178,Maanshan Iron and Steel Co Ltd,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,25389837.30984637,JS,Jiangsu,0.9
+CT_1567260,1567260,Inner Mongolia BaoTou Steel Union Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,25167414.710258085,NM,Inner Mongolia,0.9
+CT_32440567,32440567,Baoshan Iron and Steel Co Ltd Headquarters,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,23974640.59474437,SH,Shanghai,0.9
+CT_25453357,25453357,Changshu-2 power station,power,electricity-generation,coal,2024,23766000.0,SH,Shanghai,0.9
+CT_25452549,25452549,Jiaxing power station,power,electricity-generation,coal,2024,22682000.0,SH,Shanghai,0.9
+CT_25450976,25450976,Taishan power station,power,electricity-generation,coal,2024,22285000.0,GD,Guangdong,0.9
+CT_32440512,32440512,Zhangjiagang Hongchang Steel Co Ltd,manufacturing,iron-and-steel,"BF/BOF,EAF",2024,21886763.585368775,SH,Shanghai,0.9
+CT_1566515,1566515,Shougang Jingtang United Iron and Steel Co Ltd,manufacturing,iron-and-steel,BF/BOF,2024,21766329.832287293,TJ,Tianjin,0.9
+CT_447565,447565,Fengcheng power station,power,electricity-generation,coal,2024,21329000.0,JX,Jiangxi,0.9
+CT_25452546,25452546,Beilun power station,power,electricity-generation,coal,2024,21045000.0,SH,Shanghai,0.9
+CT_452326,452326,East Hope Metals Wucaiwan power station,power,electricity-generation,coal,2024,20924000.0,XJ,Xinjiang,0.9
+CT_25454315,25454315,Fugu Qingshuichuan power station,power,electricity-generation,coal,2024,20742000.0,NM,Inner Mongolia,0.9
+CT_25454598,25454598,Yangxi Zhujiang power station,power,electricity-generation,coal,2024,20365000.0,HI,Hainan,0.9
+CT_25452033,25452033,Waigaoqiao power station,power,electricity-generation,coal,2024,19772000.0,SH,Shanghai,0.9
+CT_45257094,45257094,Golmud (Qarhan) Chemical Complex,manufacturing,chemicals,ammonia,2024,19583306.604715418,QH,Qinghai,0.9
+CT_25453234,25453234,Ninghai power station,power,electricity-generation,coal,2024,19466000.0,ZJ,Zhejiang,0.9

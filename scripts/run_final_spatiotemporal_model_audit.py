@@ -1,4 +1,4 @@
-"""Final model-level audit for the dynamic CO2 allocation package.
+﻿"""Final model-level audit for the dynamic CO2 allocation package.
 
 This gate is intentionally narrower than the legacy manuscript/figure gate. It
 checks whether the final model update is actually time- and space-varying, and
@@ -19,7 +19,7 @@ CHINA = ROOT / "output" / "china2060_optimistic_profitability"
 OPT = ROOT / "output" / "china2060_deployment_optimization"
 CRED = ROOT / "output" / "model_credibility_upgrade"
 MAP = ROOT / "docs" / "interactive_map" / "data"
-DOCS = ROOT / "docs" / "joule_submission"
+DOCS = ROOT / "docs" / "release_20260530" / "model_generated_docs"
 
 
 def f(value: Any, default: float = math.nan) -> float:

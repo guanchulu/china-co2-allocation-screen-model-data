@@ -1,0 +1,7 @@
+target,selected_model,r2,mae
+allocated_mtco2_per_year,extra_trees,0.999902530300569,0.009493893093297618
+annual_net_cost_musd_per_year,xgb_gpu,0.9510638627141409,429.85873691697054
+annual_net_avoided_mtco2e_per_year,xgb_gpu,0.9702728463660426,0.3005618819004956
+weighted_net_cost_usd_per_tco2,xgb_gpu,0.9602607508677863,5.105755739766997
+weighted_net_avoided_tco2e_per_tco2,xgb_gpu,0.9518416140760171,0.0026697331319345853
+annual_water_m3_per_year,extra_trees,0.9988624908985269,7351.44131563402

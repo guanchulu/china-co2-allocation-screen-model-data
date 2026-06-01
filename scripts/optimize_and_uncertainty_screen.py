@@ -1,4 +1,4 @@
-"""Formal LP deployment optimization and uncertainty screen for the Joule draft.
+﻿"""Formal LP deployment optimization and uncertainty screen for the Joule draft.
 
 The spatial profitability matrix scores each source-destination-pathway route.
 This post-processor adds two reviewer-facing checks:
@@ -47,7 +47,7 @@ from temporal_scenario import city_non_dac_cap_factor  # noqa: E402
 
 CHINA = ROOT / "output" / "china2060_optimistic_profitability"
 OUT = ROOT / "output" / "china2060_deployment_optimization"
-FIG_OUT = ROOT / "docs" / "joule_submission" / "figures_composite"
+FIG_OUT = ROOT / "docs" / "release_20260530" / "model_generated_docs" / "figures_composite"
 CEADS_CITY_CAPS = ROOT / "data" / "processed" / "co2_sources" / "ceads_city_emission_lp_caps.csv"
 
 
