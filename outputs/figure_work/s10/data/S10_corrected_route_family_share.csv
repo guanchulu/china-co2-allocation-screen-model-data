@@ -1,0 +1,19 @@
+category,count,stage,share
+geological_storage,745,Diagnostic sample,0.6610470275066548
+synthetic_fuels,302,Diagnostic sample,0.26796805678793256
+chemicals,71,Diagnostic sample,0.06299911268855368
+mineral_products,9,Diagnostic sample,0.007985803016858917
+synthetic_fuels,301,Sample margin > 0,0.5084459459459459
+geological_storage,220,Sample margin > 0,0.3716216216216216
+chemicals,62,Sample margin > 0,0.10472972972972973
+mineral_products,9,Sample margin > 0,0.015202702702702704
+synthetic_fuels,301,Sample margin > 0 and P >= 0.9,0.6056338028169014
+geological_storage,132,Sample margin > 0 and P >= 0.9,0.2655935613682093
+chemicals,55,Sample margin > 0 and P >= 0.9,0.11066398390342053
+mineral_products,9,Sample margin > 0 and P >= 0.9,0.018108651911468814
+geological_storage,142,Final LP selected,0.7759562841530054
+chemicals,31,Final LP selected,0.16939890710382513
+mineral_products,8,Final LP selected,0.04371584699453552
+synthetic_fuels,2,Final LP selected,0.01092896174863388
+geological_storage,142,Final LP selected durable,0.9466666666666667
+mineral_products,8,Final LP selected durable,0.05333333333333334

@@ -1,0 +1,8 @@
+﻿parameter,value_2030,value_2060,log10_ratio
+capturable_source_pool,6911.598,960.647,-0.8570146394533885
+destination_capacity_pool,139.286,666.517,0.6799037643433761
+electricity_price_usd_per_mwh,28.0,8.0,-0.5440680443502757
+grid_emissions_kgco2e_per_mwh,120.0,5.0,-1.3802112417116061
+h2_price_usd_per_kg,2.2,0.52,-0.626419337187407
+carbon_price_usd_per_tco2,60.0,360.0,0.7781512503836436
+durable_removal_credit_usd_per_tco2,120.0,480.0,0.6020599913279624

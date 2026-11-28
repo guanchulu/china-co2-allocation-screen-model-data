@@ -1,0 +1,7 @@
+group,object_type,count
+Source records,records,5511
+Records >0.25 Mt/yr,records,3585
+Screened source cities,cities,338
+Tier-2 cities,cities,52
+DAC fallback cities,cities,56
+Selected source cities,cities,97

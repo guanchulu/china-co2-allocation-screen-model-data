@@ -1,0 +1,101 @@
+﻿year,scenario,objective,climate_constraint,constraint_type,constraint_key,unit,resource_limit,resource_used,slack,binding_or_not
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Anhui,MtH2 yr-1,0.55,0.0,0.55,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Anhui,MtCO2 yr-1,25.0,8.0,17.0,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Anhui,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Anhui,screening pressure index yr-1,0.35,0.35,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Beijing,MtH2 yr-1,0.25,0.0,0.25,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Beijing,MtCO2 yr-1,25.0,0.047,24.953,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Beijing,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Beijing,screening pressure index yr-1,0.35,0.047,0.303,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Chongqing,MtH2 yr-1,0.55,0.0,0.55,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Chongqing,MtCO2 yr-1,25.0,0.02,24.98,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Chongqing,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Chongqing,screening pressure index yr-1,0.35,0.02,0.32999999999999996,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Gansu,MtH2 yr-1,4.5,0.0,4.5,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Gansu,MtCO2 yr-1,25.0,1.7599999999999998,23.240000000000002,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Gansu,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Gansu,screening pressure index yr-1,0.35,0.35,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Guangdong,MtH2 yr-1,1.0,0.9999999999999999,1.1102230246251565e-16,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Guangdong,MtCO2 yr-1,25.0,17.9856504,7.014349599999999,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Guangdong,Mt SAF yr-1,3.0,0.3630387907480114,2.6369612092519885,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Guangdong,screening pressure index yr-1,0.35,0.0,0.35,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Guizhou,MtH2 yr-1,0.55,0.0,0.55,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Guizhou,MtCO2 yr-1,25.0,0.02,24.98,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Guizhou,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Guizhou,screening pressure index yr-1,0.35,0.02,0.32999999999999996,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Hebei,MtH2 yr-1,1.6,0.0,1.6,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Hebei,MtCO2 yr-1,25.0,25.0,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Hebei,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Hebei,screening pressure index yr-1,1.6,1.6,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Heilongjiang,MtH2 yr-1,0.55,0.0,0.55,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Heilongjiang,MtCO2 yr-1,25.0,16.65,8.350000000000001,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Heilongjiang,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Heilongjiang,screening pressure index yr-1,1.1,1.0999999999999996,4.440892098500626e-16,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Henan,MtH2 yr-1,0.55,0.0,0.55,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Henan,MtCO2 yr-1,25.0,7.999999999999999,17.0,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Henan,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Henan,screening pressure index yr-1,0.35,0.35,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Hubei,MtH2 yr-1,0.55,0.0,0.55,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Hubei,MtCO2 yr-1,25.0,25.0,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Hubei,Mt SAF yr-1,0.7,0.0,0.7,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Hubei,screening pressure index yr-1,0.35,0.0,0.35,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Hunan,MtH2 yr-1,0.55,0.0,0.55,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Hunan,MtCO2 yr-1,25.0,0.05,24.95,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Hunan,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Hunan,screening pressure index yr-1,0.35,0.05,0.3,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Inner Mongolia,MtH2 yr-1,8.5,0.0,8.5,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Inner Mongolia,MtCO2 yr-1,25.0,6.480000000000001,18.52,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Inner Mongolia,Mt SAF yr-1,0.5,0.0,0.5,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Inner Mongolia,screening pressure index yr-1,2.1,2.1,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Jiangsu,MtH2 yr-1,1.1,0.0,1.1,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Jiangsu,MtCO2 yr-1,25.0,22.5,2.5,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Jiangsu,Mt SAF yr-1,2.1,0.0,2.1,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Jiangsu,screening pressure index yr-1,0.9,0.9000000000000001,-1.1102230246251565e-16,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Jilin,MtH2 yr-1,0.55,0.0,0.55,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Jilin,MtCO2 yr-1,25.0,11.780000000000001,13.219999999999999,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Jilin,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Jilin,screening pressure index yr-1,1.2,1.2,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Liaoning,MtH2 yr-1,0.55,0.0,0.55,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Liaoning,MtCO2 yr-1,25.0,22.891,2.1090000000000018,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Liaoning,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Liaoning,screening pressure index yr-1,1.2,1.2,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Ningxia,MtH2 yr-1,2.4,0.0,2.4,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Ningxia,MtCO2 yr-1,25.0,1.16,23.84,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Ningxia,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Ningxia,screening pressure index yr-1,0.35,0.35,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Qinghai,MtH2 yr-1,3.5,0.28399647354977975,3.21600352645022,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Qinghai,MtCO2 yr-1,25.0,25.0,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Qinghai,Mt SAF yr-1,0.28,0.28,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Qinghai,screening pressure index yr-1,0.35,0.0,0.35,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Shaanxi,MtH2 yr-1,2.2,0.0,2.2,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Shaanxi,MtCO2 yr-1,25.0,1.52,23.48,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Shaanxi,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Shaanxi,screening pressure index yr-1,2.0,1.52,0.48,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Shandong,MtH2 yr-1,1.6,0.0,1.6,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Shandong,MtCO2 yr-1,25.0,25.000000000000004,-3.552713678800501e-15,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Shandong,Mt SAF yr-1,2.4,0.0,2.4,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Shandong,screening pressure index yr-1,1.8,1.8000000000000005,-4.440892098500626e-16,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Shanghai,MtH2 yr-1,0.35,0.35,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Shanghai,MtCO2 yr-1,25.0,19.48101222163348,5.518987778366519,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Shanghai,Mt SAF yr-1,2.3,0.0,2.3,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Shanghai,screening pressure index yr-1,0.35,0.0,0.35,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Shanxi,MtH2 yr-1,1.8,0.0,1.8,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Shanxi,MtCO2 yr-1,25.0,0.11,24.89,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Shanxi,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Shanxi,screening pressure index yr-1,0.35,0.11,0.24,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Sichuan,MtH2 yr-1,0.55,0.0,0.55,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Sichuan,MtCO2 yr-1,25.0,0.3,24.7,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Sichuan,Mt SAF yr-1,0.9,0.0,0.9,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Sichuan,screening pressure index yr-1,1.0,0.3,0.7,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Tianjin,MtH2 yr-1,0.35,0.0,0.35,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Tianjin,MtCO2 yr-1,25.0,8.0,17.0,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Tianjin,Mt SAF yr-1,1.1,0.0,1.1,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Tianjin,screening pressure index yr-1,0.35,0.35,0.0,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Xinjiang,MtH2 yr-1,8.0,0.0,8.0,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Xinjiang,MtCO2 yr-1,25.0,8.368888137667994,16.631111862332006,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Xinjiang,Mt SAF yr-1,0.4,0.0,0.4,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Xinjiang,screening pressure index yr-1,1.5,1.4999999999999998,2.220446049250313e-16,1
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_green_h2_supply,Yunnan,MtH2 yr-1,0.55,0.0,0.55,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,regional_mrv_capacity,Yunnan,MtCO2 yr-1,25.0,0.02,24.98,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,saf_refinery_integration_capacity,Yunnan,Mt SAF yr-1,0.28,0.0,0.28,0
+2060,policy_supported_effort,climate_constrained_profit_max,positive_net_avoided,storage_pressure_risk_budget,Yunnan,screening pressure index yr-1,0.35,0.02,0.32999999999999996,0

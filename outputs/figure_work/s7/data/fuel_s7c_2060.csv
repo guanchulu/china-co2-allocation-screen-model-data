@@ -1,0 +1,14 @@
+year,outlet_type,pathway,result_evidence_grade,candidate_count,best_margin_usd_per_tco2
+2060,durable_sink,geological_storage,B,31903,391.3770730111267
+2060,durable_sink,mineralization,B,1745,495.15704670974606
+2060,recycled_carbon_product,co2_h2_ft_saf,C,1996,1632.8662201296784
+2060,recycled_carbon_product,co2_methanol_to_jet_saf,C,1996,1090.8683035561512
+2060,recycled_carbon_product,co2_to_methane,C,1996,1286.2583228105289
+2060,recycled_carbon_product,co2_to_methanol,C,4688,1239.59506253053
+2060,recycled_carbon_product,electrolysis_to_co,C,3557,414.443874121739
+2060,recycled_carbon_product,electrolysis_to_ethylene,C,3557,-94.3024364025461
+2060,recycled_carbon_product,electrolysis_to_formate,C,3557,1421.1955577289104
+2060,recycled_carbon_product,photocatalytic_to_co,D,865,-77.12895157579337
+2060,recycled_carbon_product,photoelectrochemical_to_formate,D,865,554.4988001653444
+2060,recycled_carbon_product,rwgs_to_co,C,4688,1185.9290695330683
+2060,transition_revenue_overlay,geological_storage,B,111332,-73.86092554263301

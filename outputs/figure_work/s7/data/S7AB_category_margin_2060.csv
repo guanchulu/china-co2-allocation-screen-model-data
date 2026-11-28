@@ -1,0 +1,17 @@
+stress_id,category,feed_mtco2_per_year,annual_margin_busd,c_recycled_margin_busd
+baseline,chemicals,67.26383255825363,81.57198216827638,76.78288857179317
+baseline,geological_storage,167.67688813766802,61.47378583624495,0.0
+baseline,mineral_products,25.0,12.181282653675764,0.0
+baseline,synthetic_fuels,3.952830063379869,6.252085301602055,6.252085301602055
+explicit_premium_removed,chemicals,67.26383255825363,81.57198216827638,76.78288857179317
+explicit_premium_removed,geological_storage,167.67688813766802,61.47378583624495,0.0
+explicit_premium_removed,mineral_products,25.0,12.181282653675764,0.0
+explicit_premium_removed,synthetic_fuels,3.952830063379869,6.252085301602055,6.252085301602055
+c_recycled_product_revenue_50pct,chemicals,67.26383255825363,39.97988128904767,30.927675438230203
+c_recycled_product_revenue_50pct,geological_storage,175.67688813766802,64.34049131785916,0.0
+c_recycled_product_revenue_50pct,mineral_products,25.0,12.181282653675764,0.0
+c_recycled_product_revenue_50pct,synthetic_fuels,3.9528300633798685,2.9442937619942846,2.9442937619942846
+c_recycled_product_revenue_removed,chemicals,33.75,18.303857756645705,0.0
+c_recycled_product_revenue_removed,geological_storage,175.67688813766802,64.34573603002936,0.0
+c_recycled_product_revenue_removed,mineral_products,25.0,12.181282653675764,0.0
+c_recycled_product_revenue_removed,synthetic_fuels,0.0,0.0,0.0

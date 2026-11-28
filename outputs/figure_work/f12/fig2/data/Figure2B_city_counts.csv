@@ -1,0 +1,10 @@
+﻿group,count,color,share_of_338_percent
+"Lower-threshold
+source cities",338,#2E7FA5,100.0
+"Micro-source
+cities",228,#6F7F87,67.45562130177515
+"Tier-2 priority
+cities",52,#8D6BB8,15.384615384615385
+"DAC fallback
+cities",56,#BC5C67,16.568047337278106
+Selected source cities,97,#4C9A6A,28.698224852071007

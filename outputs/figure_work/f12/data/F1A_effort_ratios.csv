@@ -1,0 +1,8 @@
+indicator,2030,2060,ratio_2060_to_2030
+capturable_source_pool,6911.598,960.647,0.13899057786636318
+destination_capacity_pool,139.286,666.517,4.78524044053243
+electricity_price_usd_per_mwh,28.0,8.0,0.2857142857142857
+grid_emissions_kgco2e_per_mwh,120.0,5.0,0.041666666666666664
+h2_price_usd_per_kg,2.2,0.52,0.23636363636363636
+carbon_price_usd_per_tco2,60.0,360.0,6.0
+durable_removal_credit_usd_per_tco2,120.0,480.0,4.0

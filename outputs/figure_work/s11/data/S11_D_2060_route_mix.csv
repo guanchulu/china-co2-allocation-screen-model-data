@@ -1,0 +1,17 @@
+scenario,display_label,category,allocated_mtco2_per_year
+commodity_only_no_support,Commodity only,chemicals,68.98502330704015
+commodity_only_no_support,Commodity only,geological_storage,0.0
+commodity_only_no_support,Commodity only,mineral_products,24.999999999999996
+commodity_only_no_support,Commodity only,synthetic_fuels,2.231639314593327
+compound_stress_no_support,Compound stress,chemicals,50.42805203744636
+compound_stress_no_support,Compound stress,geological_storage,0.0
+compound_stress_no_support,Compound stress,mineral_products,18.275
+compound_stress_no_support,Compound stress,synthetic_fuels,1.6313283389677216
+policy_exit_green_premium,Policy exit,chemicals,68.98502330704014
+policy_exit_green_premium,Policy exit,geological_storage,0.0
+policy_exit_green_premium,Policy exit,mineral_products,24.999999999999996
+policy_exit_green_premium,Policy exit,synthetic_fuels,2.2316393145933255
+policy_supported_effort,Policy,chemicals,67.26383255825361
+policy_supported_effort,Policy,geological_storage,167.67688813766804
+policy_supported_effort,Policy,mineral_products,25.0
+policy_supported_effort,Policy,synthetic_fuels,3.952830063379869

@@ -1,0 +1,9 @@
+scenario,display_label,allocated_mtco2_per_year,durable_allocated_mtco2_per_year,profit_busd_per_year,rank_A,rank_B,rank_C
+policy_supported_effort,Policy,263.8935507593015,192.67688813766804,161.47913595979915,1,1,1
+weak_product_markets,Weak markets,253.41535418562245,185.04735806885435,133.60308540388144,2,2,2
+pandemic_demand_slump,Pandemic,233.86202915600887,170.7640660732416,119.31589900898621,3,3,3
+earthquake_pipeline_disruption,Pipeline shock,201.3233993215015,147.0563024038167,119.25925909805164,4,4,4
+strict_storage_pressure_slow_wells,Strict storage,164.22901322027994,120.07468239486724,98.63365830705702,5,5,5
+policy_exit_green_premium,Policy exit,96.21666262163347,24.999999999999996,89.6230011307647,6,6,6
+commodity_only_no_support,Commodity only,96.21666262163347,24.999999999999996,44.759647811761305,7,7,7
+compound_stress_no_support,Compound stress,70.33438037641407,18.275,20.19592796914142,8,8,8

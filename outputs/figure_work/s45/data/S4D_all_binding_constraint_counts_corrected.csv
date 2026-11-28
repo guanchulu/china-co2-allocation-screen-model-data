@@ -1,0 +1,10 @@
+constraint_type,binding_count
+source_availability,141
+destination_capacity,16
+storage_pressure_risk_budget,13
+regional_mrv_capacity,4
+storage_well_drilling_capacity,4
+regional_green_h2_supply,2
+regional_low_carbon_power,1
+saf_refinery_integration_capacity,1
+transport_corridor_capacity,1

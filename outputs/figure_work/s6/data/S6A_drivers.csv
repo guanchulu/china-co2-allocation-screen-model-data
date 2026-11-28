@@ -1,0 +1,8 @@
+﻿driver,label,pathway_count,total_pathways,ranks_per_pathway
+policy_credit,Policy credit,12,12,4
+product_price,Product price,12,12,4
+shock_extra,Shock cost,9,12,4
+h2_price,H₂ price,7,12,4
+capture_energy_cost,Capture energy cost,4,12,4
+reliability_cost,Reliability cost,2,12,4
+transport_cost,Transport cost,2,12,4

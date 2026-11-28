@@ -1,0 +1,18 @@
+{
+  "plot_C": "26_s10_redesign_candidate_20260528/redraw_s10_candidate.py::panel_b; marker area = 5.2 * square root of candidate count (pt^2), abscissa best margin, ordinate raw candidate count on log scale.",
+  "plot_D": "26_s10_redesign_candidate_20260528/redraw_s10_candidate.py::panel_d; minimum across all regional fuel-pathway records before fuel indicator, climate or LP selection; comparison line is 89 gCO2e/MJ.",
+  "aggregation": "04_model_code/scripts/build_model_credibility_outputs.py::outlet_type_ledger_rows and saf_certification_audit_rows",
+  "sample": "S7C all corrected 2060 scan records (including EOR overlay); S7D seven original five-year knots 2030 through 2060; policy-supported scenario high prices, model route-screen data. Counts include logistics variants; they are not plants or selected LP columns.",
+  "archived_independent_csv_2060_checks": {
+    "candidate_rows": 172745,
+    "groups_C": 13,
+    "groups_D": 4,
+    "candidate_count_and_extrema_matched": true
+  },
+  "corrected_independent_csv_2060_checks": {
+    "candidate_rows": 172745,
+    "groups_C": 13,
+    "groups_D": 4,
+    "candidate_count_and_extrema_matched": true
+  }
+}

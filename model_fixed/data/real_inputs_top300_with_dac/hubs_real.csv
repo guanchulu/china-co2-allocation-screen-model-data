@@ -1,0 +1,9 @@
+hub_id,region,latitude,longitude,capacity_mtco2_per_year,compression_cost_usd_per_tco2,compression_emissions_kgco2e_per_tco2
+PORT_TIANJIN,TJ,39.033333,117.2,40.0,5.0,7.0
+PORT_QINGDAO,SD,36.05,120.316667,35.0,5.0,7.0
+PORT_SHANGHAI,SH,31.233333,121.5,45.0,5.0,7.0
+PORT_NINGBO,ZJ,29.866667,121.55,40.0,5.0,7.0
+PORT_SHENZHEN,GD,22.55,114.116667,35.0,5.0,7.0
+PORT_DALIAN,LN,38.916667,121.6,30.0,5.0,7.0
+INLAND_ORDOS,Inner Mongolia,39.6086,109.7816,50.0,4.0,5.0
+INLAND_NW_RENEW,Northwest China,38.0,100.0,40.0,4.0,5.0

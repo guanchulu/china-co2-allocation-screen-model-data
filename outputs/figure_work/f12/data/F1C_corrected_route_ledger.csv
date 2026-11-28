@@ -1,0 +1,8 @@
+pathway,display_name,grade,records,co2_feed_mt,durable_route_feed_mt,margin_busd
+geological_storage,Storage,B,142,167.676888137668,167.676888137668,61.47378583624494
+mineralization,Mineralization,B,8,25.0,25.0,12.181282653675765
+rwgs_to_co,RWGS-CO,C,16,24.481587345209384,0.0,28.871158776330102
+electrolysis_to_formate,E-formate,C,11,34.032245213044234,0.0,47.91172979546306
+photoelectrochemical_to_formate,PEC-formate,D,4,8.749999999999998,0.0,4.789093596483207
+co2_h2_ft_saf,FT-SAF,C,2,3.952830063379869,0.0,6.2520853016020554
+co2_methanol_to_jet_saf,MTJ-SAF,C,0,0.0,0.0,0.0

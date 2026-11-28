@@ -1,0 +1,13 @@
+year,technology_family,pathway,pathway_label,product,best_city,base_margin_usd_per_tco2,probability_positive,margin_p05_usd_per_tco2,margin_p50_usd_per_tco2,margin_p95_usd_per_tco2
+2060,thermochemical,co2_h2_ft_saf,FT-SAF,sustainable_aviation_fuel,江门市,1632.8662201296784,1.0,879.8102841897165,1496.6483722577998,2504.7923856565976
+2060,thermochemical,co2_methanol_to_jet_saf,MTJ-SAF,sustainable_aviation_fuel,江门市,1090.8683035561512,1.0,502.03883217595285,986.2865299821508,1777.9313974650045
+2060,thermochemical,co2_to_methane,Methane,methane,江门市,1286.2583228105289,1.0,679.4351989393396,1182.582091307351,2008.5811887391103
+2060,thermochemical,co2_to_methanol,Methanol,methanol,江门市,1239.59506253053,1.0,654.2483797019859,1137.6484503023144,1945.8666316953488
+2060,electrochemical,electrolysis_to_co,E-CO,carbon_monoxide,上海市,414.443874121739,1.0,172.69754542690504,393.0906210265973,743.183892204962
+2060,electrochemical,electrolysis_to_formate,E-formate,formic_acid_equivalent,上海市,1421.1955577289104,1.0,769.780348699986,1336.876418137231,2295.284367502
+2060,mineralization,mineralization,Mineralization,carbonate_product,鄂州市,495.15704670974606,1.0,236.28772958203322,413.3693018983407,623.64099375951
+2060,photochemical,photoelectrochemical_to_formate,PEC-formate,formic_acid_equivalent,白银市,554.4988001653444,1.0,248.06173461755603,530.3783813968322,989.5332545968535
+2060,thermochemical,rwgs_to_co,RWGS-CO,carbon_monoxide,江门市,1185.9290695330683,1.0,637.8152080882455,1090.9554342827073,1838.7304581917979
+2060,storage,geological_storage,Storage,none,呼和浩特市,391.3770730111267,0.9772,39.38928053327851,282.86747891970913,425.43003953112657
+2060,photochemical,photocatalytic_to_co,PCO,carbon_monoxide,白银市,-77.12895157579337,0.2358,-145.27094052823307,-53.88206777547117,79.3145202409943
+2060,electrochemical,electrolysis_to_ethylene,E-ethylene,ethylene,白银市,-94.3024364025461,0.2346,-187.66949969832567,-68.14817275967019,101.9595876164943

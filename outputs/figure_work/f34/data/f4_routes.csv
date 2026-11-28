@@ -1,0 +1,7 @@
+pathway,category,result_evidence_grade,selected_rows,managed_mtco2_per_year,durable_route_feed_mtco2_per_year,gross_retained_mtco2_per_year,net_avoided_mtco2e_per_year,profit_busd_per_year,recycled_mtco2_per_year,end_of_life_mtco2_per_year,pathway_label
+geological_storage,geological_storage,B,142,167.676888137668,167.676888137668,166.83850369697964,162.20256518539819,61.47378583624494,0.0,0.0,Storage
+electrolysis_to_formate,chemicals,C,11,34.032245213044234,0.0,0.0,19.013612638179033,47.91172979546307,11.979350314991573,11.979350314991573,E-formate
+mineralization,mineral_products,B,8,25.0,25.0,20.5,20.599089922402598,12.181282653675765,5.100230036924366,0.0,Mineralization
+rwgs_to_co,chemicals,C,16,24.481587345209384,0.0,0.0,19.632101739957484,28.871158776330105,20.393162258559418,20.393162258559418,RWGS-CO
+photoelectrochemical_to_formate,chemicals,D,4,8.75,0.0,0.0,2.3243165362569167,4.789093596483207,1.54,1.54,PEC-formate
+co2_h2_ft_saf,synthetic_fuels,C,2,3.952830063379869,0.0,0.0,1.7728129768075935,6.252085301602055,3.478490455774285,3.478490455774285,FT-SAF

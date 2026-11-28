@@ -1,0 +1,6 @@
+stage,chain_count,durable_chain_count,non_durable_chain_count,share_of_diagnostic_sample,co2_scale_mt_per_year,durable_scale_mt_per_year,non_durable_scale_mt_per_year,scale_basis
+Diagnostic sample,1127,238,889,1.0,2283.77047721,395.41743949999994,1888.35303771,deployable_mtco2_per_year
+Sample margin > 0,592,229,363,0.5252883762200532,1611.64016245,394.95862289999997,1216.6815395500003,deployable_mtco2_per_year
+Sample margin > 0 and P >= 0.9,497,141,356,0.4409937888198758,1557.2400358300001,343.07547600000004,1214.1645598300001,deployable_mtco2_per_year
+Final LP selected,183,150,33,0.16237799467613132,263.89355075930143,192.676888137668,71.21666262163347,selected_alloc_mtco2
+Final LP selected durable,150,150,0,0.13309671694764863,192.676888137668,192.676888137668,0.0,selected_alloc_mtco2

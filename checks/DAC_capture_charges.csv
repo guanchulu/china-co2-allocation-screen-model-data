@@ -1,0 +1,7 @@
+﻿source,region,2030_USD_per_tCO2,2060_factor,2060_USD_per_tCO2,boundary
+DAC_ORDOS,Inner Mongolia,260.0,0.48,124.8,capture charge excluding separately priced capture electricity
+DAC_HAMI,Xinjiang,250.0,0.48,120.0,capture charge excluding separately priced capture electricity
+DAC_JIUQUAN,Gansu,265.0,0.48,127.2,capture charge excluding separately priced capture electricity
+DAC_HAIXI,Qinghai,255.0,0.48,122.4,capture charge excluding separately priced capture electricity
+DAC_NINGXIA,Ningxia,270.0,0.48,129.6,capture charge excluding separately priced capture electricity
+DAC_GUANGDONG_PORT,Guangdong,330.0,0.48,158.4,capture charge excluding separately priced capture electricity

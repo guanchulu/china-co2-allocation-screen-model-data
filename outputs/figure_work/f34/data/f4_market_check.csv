@@ -1,0 +1,8 @@
+product,representative_pathway,marketable_yield_kg_per_tco2,volume_mt_product_per_year,base_price_usd_per_kg,original_feed_limit_mtco2_per_year,fixed_feed_limit_mtco2_per_year,original_market_value_busd,fixed_market_value_busd,matches_original_displayed_dimensions
+formic_acid_equivalent,photoelectrochemical_to_formate,184.0617793885411,18.36,2.46,110.83235241867936,99.74911717681141,45.1656,45.1656,False
+methanol,co2_to_methanol,615.0709125984163,180.0,1.2,298.621615208256,292.6491829040908,216.0,216.0,False
+carbon_monoxide,photocatalytic_to_co,85.9215283063884,35.7,1.165,432.8077110941595,415.49540265039315,41.590500000000006,41.590500000000006,False
+carbonate_product,mineralization,1864.8532248719027,805.0,0.085,469.2058272093258,431.66936103257973,68.42500000000001,68.42500000000001,False
+sustainable_aviation_fuel,co2_methanol_to_jet_saf,123.15597314216247,76.0,5.664,617.1036455720342,617.1036455720342,430.464,430.464,True
+ethylene,electrolysis_to_ethylene,65.3370045103898,45.9,2.12,747.3527077029939,702.5115452408144,97.308,97.308,False
+methane,co2_to_methane,328.6536301480362,350.0,1.9,1086.684656372085,1064.9509632446436,665.0,665.0,False

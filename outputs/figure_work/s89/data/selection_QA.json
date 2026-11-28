@@ -1,0 +1,32 @@
+{
+  "archive_n": 804,
+  "replay_n": 804,
+  "keys_overlap": 804,
+  "archive_only": [],
+  "replay_only": [],
+  "maximum_archive_difference_margin_usd_per_tco2": 4.547473508864641e-13,
+  "maximum_archive_difference_distance_km": 2.2737367544323206e-13,
+  "maximum_archive_difference_p_positive_margin": 0.0,
+  "maximum_archive_difference_deployable_mtco2_per_year": 7.105427357601002e-15,
+  "fixed_sample_n": 967,
+  "fixed_overlay_n": 183,
+  "fixed_sample_selected_lp_keys": 23,
+  "fixed_grey_n": 944,
+  "total_selected_mt": 263.89355075930143,
+  "diagnostic_margin_min": -326.49112817187284,
+  "diagnostic_margin_max": 1632.8662201296784,
+  "selected_margin_min": 239.77649526085486,
+  "selected_margin_max": 1624.7345396538879,
+  "fixed_status_counts": {
+    "geological_storage": 142,
+    "chemicals": 31,
+    "mineral_products": 8,
+    "synthetic_fuels": 2
+  },
+  "fixed_cloud_counts": {
+    "geological_storage": 615,
+    "synthetic_fuels": 302,
+    "chemicals": 47,
+    "mineral_products": 3
+  }
+}

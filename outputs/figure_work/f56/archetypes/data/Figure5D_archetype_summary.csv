@@ -1,0 +1,5 @@
+﻿code,archetype,color,symbol,city_count,positive_rows,managed_mtco2_per_year,durable_route_feed_mtco2_per_year,durable_feed_share_pct,gross_retained_mtco2_per_year,annual_margin_busd,median_city_average_margin_usd_per_tco2,weighted_pooled_margin_usd_per_tco2,top_three_cities_by_feed,historical_diagnostic_priority
+S,storage-adjacent,#2E7FA5,square,67,136,155.737252479121,155.075843079121,99.57530430935998,154.30046386372538,57.6514394152239,367.42742298289915,370.18400220559283,Yulin | Ordos | Tangshan,wellfield / storage
+M,mineral-market,#4C9A6A,circle,7,9,25.837393159999998,25.837393159999998,100.0,21.3332061942,12.448422659515158,490.161855585795,481.7987086556049,Zaozhuang | Wuhan | Ezhou,offtake / standards
+N,NW renewable chemical,#9C8C36,triangle,3,3,8.019581720000001,0.0,0.0,0.0,6.850260877042737,554.4988001653444,854.191791569241,Baiyin | Lanzhou | Wuzhong,hydrogen / clean power
+C,coastal/product chemical,#8D6BB8,diamond,20,35,74.29932340018048,11.763651898547,15.832784687940274,11.704833639054266,84.52901300801734,1178.1040105720679,1137.6821367906562,Shijiazhuang | Ma'anshan | Taiyuan,product offtake
