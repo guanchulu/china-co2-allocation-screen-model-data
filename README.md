@@ -1,5 +1,9 @@
 # China CO2 Allocation Screen Model and Data
 
+**November 2026 manuscript data.** [Download the versioned Data S1 release](https://github.com/guanchulu/china-co2-allocation-screen-model-data/releases/tag/data-s1-20261128) or [browse the corrected model, inputs and source data](https://github.com/guanchulu/china-co2-allocation-screen-model-data/tree/data-s1-20261128). The 2060 reference allocation in this release is 263.893551 Mt CO₂ per year.
+
+The model and results on the default branch below describe the earlier 86.204 Mt CO₂ per year allocation.
+
 This repository contains the current reduced-order, city-resolved CO2 allocation screening model and model-ready data used for the 2030-2060 China captured-CO2 route-choice analysis.
 
 This is a model and data reproducibility package. It is not the complete manuscript submission package. Manuscript Word files, Supplementary Information Word files, PowerPoint files, reviewer drafts, high-resolution submission figures and rollback figure folders are intentionally excluded.
